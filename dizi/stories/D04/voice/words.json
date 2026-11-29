@@ -1,0 +1,637 @@
+{
+ "words": [
+  {
+   "word": "Salı",
+   "start": 0.25,
+   "end": 0.65,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "öğlen.",
+   "start": 0.65,
+   "end": 1.05,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "Hiç",
+   "start": 1.61,
+   "end": 1.99,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "açmadığım",
+   "start": 1.99,
+   "end": 2.59,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "bir",
+   "start": 2.59,
+   "end": 2.69,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "uygulama.",
+   "start": 2.69,
+   "end": 3.19,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "Aile",
+   "start": 3.773,
+   "end": 4.213,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "konumu.",
+   "start": 4.213,
+   "end": 4.733,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "Nihat",
+   "start": 5.293,
+   "end": 5.833,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "kurmuştu,",
+   "start": 5.833,
+   "end": 6.454,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "bir",
+   "start": 6.753,
+   "end": 6.813,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "yıl",
+   "start": 6.813,
+   "end": 6.973,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "önce.",
+   "start": 6.973,
+   "end": 7.253,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "Mavi",
+   "start": 7.866,
+   "end": 8.146,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "nokta",
+   "start": 8.146,
+   "end": 8.526,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "benim.",
+   "start": 8.526,
+   "end": 8.746,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "Kırmızı",
+   "start": 9.306,
+   "end": 9.846,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "nokta",
+   "start": 9.846,
+   "end": 10.146,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "Nihat.",
+   "start": 10.146,
+   "end": 10.446,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "Ofisi",
+   "start": 11.036,
+   "end": 11.476,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "şehrin",
+   "start": 11.476,
+   "end": 12.016,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "öbür",
+   "start": 12.016,
+   "end": 12.296,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "ucunda.",
+   "start": 12.296,
+   "end": 12.656,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "Ama",
+   "start": 13.365,
+   "end": 13.565,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "kırmızı",
+   "start": 13.565,
+   "end": 14.245,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "nokta",
+   "start": 14.245,
+   "end": 14.545,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "ofiste",
+   "start": 14.545,
+   "end": 14.925,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "değildi.",
+   "start": 14.925,
+   "end": 15.665,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "Sahildeydi.",
+   "start": 16.085,
+   "end": 16.945,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "Dalga",
+   "start": 17.725,
+   "end": 18.065,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "Kafe.",
+   "start": 18.065,
+   "end": 18.385,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "Hayatım,",
+   "start": 18.997,
+   "end": 19.577,
+   "line": "L06",
+   "kim": "ayca"
+  },
+  {
+   "word": "neredesin?",
+   "start": 19.577,
+   "end": 20.197,
+   "line": "L06",
+   "kim": "ayca"
+  },
+  {
+   "word": "Ofisteyim,",
+   "start": 20.921,
+   "end": 21.481,
+   "line": "L07",
+   "kim": "nihat"
+  },
+  {
+   "word": "toplantı",
+   "start": 21.641,
+   "end": 22.241,
+   "line": "L07",
+   "kim": "nihat"
+  },
+  {
+   "word": "var.",
+   "start": 22.241,
+   "end": 22.381,
+   "line": "L07",
+   "kim": "nihat"
+  },
+  {
+   "word": "Sonra",
+   "start": 22.681,
+   "end": 22.921,
+   "line": "L07",
+   "kim": "nihat"
+  },
+  {
+   "word": "ararım.",
+   "start": 22.921,
+   "end": 23.301,
+   "line": "L07",
+   "kim": "nihat"
+  },
+  {
+   "word": "Deniz",
+   "start": 23.835,
+   "end": 24.135,
+   "line": "L08",
+   "kim": "ic"
+  },
+  {
+   "word": "kenarında",
+   "start": 24.135,
+   "end": 24.595,
+   "line": "L08",
+   "kim": "ic"
+  },
+  {
+   "word": "toplantı.",
+   "start": 24.595,
+   "end": 25.555,
+   "line": "L08",
+   "kim": "ic"
+  },
+  {
+   "word": "Ne",
+   "start": 25.555,
+   "end": 25.555,
+   "line": "L08",
+   "kim": "ic"
+  },
+  {
+   "word": "güzel.",
+   "start": 25.555,
+   "end": 26.215,
+   "line": "L08",
+   "kim": "ic"
+  },
+  {
+   "word": "Hırkamı",
+   "start": 26.96,
+   "end": 27.54,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "bile",
+   "start": 27.54,
+   "end": 27.66,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "çıkarmadan",
+   "start": 27.66,
+   "end": 28.28,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "taksiye",
+   "start": 28.28,
+   "end": 28.8,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "bindim.",
+   "start": 28.8,
+   "end": 29.12,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "Kafenin",
+   "start": 29.586,
+   "end": 29.946,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "önünde",
+   "start": 29.946,
+   "end": 30.306,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "arabası",
+   "start": 30.306,
+   "end": 30.746,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "duruyordu.",
+   "start": 30.746,
+   "end": 31.246,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "Plakasını",
+   "start": 31.892,
+   "end": 32.452,
+   "line": "L11",
+   "kim": "ic"
+  },
+  {
+   "word": "ezbere",
+   "start": 32.452,
+   "end": 32.899,
+   "line": "L11",
+   "kim": "ic"
+  },
+  {
+   "word": "bilirim.",
+   "start": 32.899,
+   "end": 33.422,
+   "line": "L11",
+   "kim": "ic"
+  },
+  {
+   "word": "Ön",
+   "start": 33.872,
+   "end": 34.072,
+   "line": "L12",
+   "kim": "ic"
+  },
+  {
+   "word": "koltukta",
+   "start": 34.072,
+   "end": 34.492,
+   "line": "L12",
+   "kim": "ic"
+  },
+  {
+   "word": "bir",
+   "start": 34.492,
+   "end": 34.612,
+   "line": "L12",
+   "kim": "ic"
+  },
+  {
+   "word": "palto",
+   "start": 34.612,
+   "end": 34.972,
+   "line": "L12",
+   "kim": "ic"
+  },
+  {
+   "word": "vardı.",
+   "start": 34.972,
+   "end": 35.312,
+   "line": "L12",
+   "kim": "ic"
+  },
+  {
+   "word": "Kırmızı.",
+   "start": 35.992,
+   "end": 36.692,
+   "line": "L12",
+   "kim": "ic"
+  },
+  {
+   "word": "Benim",
+   "start": 37.382,
+   "end": 37.622,
+   "line": "L13",
+   "kim": "ic"
+  },
+  {
+   "word": "kırmızı",
+   "start": 37.622,
+   "end": 38.082,
+   "line": "L13",
+   "kim": "ic"
+  },
+  {
+   "word": "paltom",
+   "start": 38.082,
+   "end": 38.382,
+   "line": "L13",
+   "kim": "ic"
+  },
+  {
+   "word": "yok.",
+   "start": 38.382,
+   "end": 38.582,
+   "line": "L13",
+   "kim": "ic"
+  },
+  {
+   "word": "Tam",
+   "start": 39.44,
+   "end": 39.62,
+   "line": "L14",
+   "kim": "ic"
+  },
+  {
+   "word": "o",
+   "start": 39.62,
+   "end": 39.84,
+   "line": "L14",
+   "kim": "ic"
+  },
+  {
+   "word": "an",
+   "start": 39.84,
+   "end": 40.08,
+   "line": "L14",
+   "kim": "ic"
+  },
+  {
+   "word": "kafenin",
+   "start": 40.08,
+   "end": 40.68,
+   "line": "L14",
+   "kim": "ic"
+  },
+  {
+   "word": "kapısı",
+   "start": 40.68,
+   "end": 41.06,
+   "line": "L14",
+   "kim": "ic"
+  },
+  {
+   "word": "açıldı.",
+   "start": 41.06,
+   "end": 41.44,
+   "line": "L14",
+   "kim": "ic"
+  },
+  {
+   "word": "O",
+   "start": 42.437,
+   "end": 42.577,
+   "line": "L15",
+   "kim": "ic"
+  },
+  {
+   "word": "paltonun",
+   "start": 42.577,
+   "end": 43.077,
+   "line": "L15",
+   "kim": "ic"
+  },
+  {
+   "word": "sahibi...",
+   "start": 43.077,
+   "end": 43.637,
+   "line": "L15",
+   "kim": "ic"
+  },
+  {
+   "word": "kimdi?",
+   "start": 43.637,
+   "end": 45.581,
+   "line": "L15",
+   "kim": "ic"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "kim": "ic",
+   "start": 0.25,
+   "end": 3.373,
+   "text": "Salı öğlen. Hiç açmadığım bir uygulama."
+  },
+  {
+   "id": "L02",
+   "kim": "ic",
+   "start": 3.773,
+   "end": 7.466,
+   "text": "Aile konumu. Nihat kurmuştu, bir yıl önce."
+  },
+  {
+   "id": "L03",
+   "kim": "ic",
+   "start": 7.866,
+   "end": 10.686,
+   "text": "Mavi nokta benim. Kırmızı nokta Nihat."
+  },
+  {
+   "id": "L04",
+   "kim": "ic",
+   "start": 11.036,
+   "end": 12.865,
+   "text": "Ofisi şehrin öbür ucunda."
+  },
+  {
+   "id": "L05",
+   "kim": "ic",
+   "start": 13.365,
+   "end": 18.547,
+   "text": "Ama kırmızı nokta ofiste değildi. Sahildeydi. Dalga Kafe."
+  },
+  {
+   "id": "L06",
+   "kim": "ayca",
+   "start": 18.997,
+   "end": 20.421,
+   "text": "Hayatım, neredesin?"
+  },
+  {
+   "id": "L07",
+   "kim": "nihat",
+   "start": 20.921,
+   "end": 23.335,
+   "text": "Ofisteyim, toplantı var. Sonra ararım."
+  },
+  {
+   "id": "L08",
+   "kim": "ic",
+   "start": 23.835,
+   "end": 26.41,
+   "text": "Deniz kenarında toplantı. Ne güzel."
+  },
+  {
+   "id": "L09",
+   "kim": "ic",
+   "start": 26.96,
+   "end": 29.236,
+   "text": "Hırkamı bile çıkarmadan taksiye bindim."
+  },
+  {
+   "id": "L10",
+   "kim": "ic",
+   "start": 29.586,
+   "end": 31.442,
+   "text": "Kafenin önünde arabası duruyordu."
+  },
+  {
+   "id": "L11",
+   "kim": "ic",
+   "start": 31.892,
+   "end": 33.422,
+   "text": "Plakasını ezbere bilirim."
+  },
+  {
+   "id": "L12",
+   "kim": "ic",
+   "start": 33.872,
+   "end": 36.782,
+   "text": "Ön koltukta bir palto vardı. Kırmızı."
+  },
+  {
+   "id": "L13",
+   "kim": "ic",
+   "start": 37.382,
+   "end": 38.84,
+   "text": "Benim kırmızı paltom yok."
+  },
+  {
+   "id": "L14",
+   "kim": "ic",
+   "start": 39.44,
+   "end": 41.637,
+   "text": "Tam o an kafenin kapısı açıldı."
+  },
+  {
+   "id": "L15",
+   "kim": "ic",
+   "start": 42.437,
+   "end": 45.581,
+   "text": "O paltonun sahibi... kimdi?"
+  }
+ ],
+ "dur": 45.981
+}
