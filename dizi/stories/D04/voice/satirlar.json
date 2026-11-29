@@ -1,0 +1,24 @@
+{
+ "sesler": {
+  "ic":    {"voice": "Vindemiatrix", "fx": "ic",  "tempo": 0.97},
+  "ayca":  {"voice": "Vindemiatrix", "fx": "oda", "tempo": 1.0},
+  "nihat": {"voice": "Algenib",      "fx": "oda", "tempo": 1.0}
+ },
+ "satirlar": [
+  {"id": "L01", "kim": "ic",    "metin": "Salı öğlen. Hiç açmadığım bir uygulama.", "ara": 0.35},
+  {"id": "L02", "kim": "ic",    "metin": "Aile konumu. Nihat kurmuştu, bir yıl önce.", "ara": 0.4},
+  {"id": "L03", "kim": "ic",    "metin": "Mavi nokta benim. Kırmızı nokta Nihat.", "ara": 0.4},
+  {"id": "L04", "kim": "ic",    "metin": "Ofisi şehrin öbür ucunda.", "ara": 0.35},
+  {"id": "L05", "kim": "ic",    "metin": "Ama kırmızı nokta ofiste değildi. Sahildeydi. Dalga Kafe.", "ara": 0.5},
+  {"id": "L06", "kim": "ayca",  "metin": "Hayatım, neredesin?", "ara": 0.45},
+  {"id": "L07", "kim": "nihat", "metin": "Ofisteyim, toplantı var. Sonra ararım.", "ara": 0.5},
+  {"id": "L08", "kim": "ic",    "metin": "Deniz kenarında toplantı. Ne güzel.", "ara": 0.5},
+  {"id": "L09", "kim": "ic",    "metin": "Hırkamı bile çıkarmadan taksiye bindim.", "ara": 0.55},
+  {"id": "L10", "kim": "ic",    "metin": "Kafenin önünde arabası duruyordu.", "ara": 0.35},
+  {"id": "L11", "kim": "ic",    "metin": "Plakasını ezbere bilirim.", "ara": 0.45},
+  {"id": "L12", "kim": "ic",    "metin": "Ön koltukta bir palto vardı. Kırmızı.", "ara": 0.45},
+  {"id": "L13", "kim": "ic",    "metin": "Benim kırmızı paltom yok.", "ara": 0.6},
+  {"id": "L14", "kim": "ic",    "metin": "Tam o an kafenin kapısı açıldı.", "ara": 0.6},
+  {"id": "L15", "kim": "ic",    "metin": "O paltonun sahibi... kimdi?", "ara": 0.8}
+ ]
+}
