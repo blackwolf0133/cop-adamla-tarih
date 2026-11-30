@@ -1,0 +1,23 @@
+{
+ "sesler": {
+  "ic":    {"voice": "Vindemiatrix", "fx": "ic",  "tempo": 0.97},
+  "ayca":  {"voice": "Vindemiatrix", "fx": "oda", "tempo": 1.0},
+  "nihat": {"voice": "Algenib",      "fx": "oda", "tempo": 1.0}
+ },
+ "satirlar": [
+  {"id": "L01", "kim": "ic",    "metin": "Kuru temizlemeden önce ceplerine baktım. Bir fiş.", "ara": 0.35},
+  {"id": "L02", "kim": "ic",    "metin": "Dalga Kafe. Salı, saat yirmi bir kırk.", "ara": 0.4},
+  {"id": "L03", "kim": "ic",    "metin": "O gece kapıdan bir garson çıkmıştı. Ben içeri giremedim.", "ara": 0.45},
+  {"id": "L04", "kim": "ic",    "metin": "İki kişilik masa. İki tiramisu.", "ara": 0.45},
+  {"id": "L05", "kim": "ic",    "metin": "Nihat tatlı sevmez. On iki yılda bir kaşık bile yemedi.", "ara": 0.5},
+  {"id": "L06", "kim": "ayca",  "metin": "Salı akşamı neredeydin, Nihat?", "ara": 0.4},
+  {"id": "L07", "kim": "nihat", "metin": "Ofisteydim hayatım. Proje yetişecekti.", "ara": 0.4},
+  {"id": "L08", "kim": "ayca",  "metin": "Projede tiramisu da var mıydı?", "ara": 0.45},
+  {"id": "L09", "kim": "nihat", "metin": "Ha, o fiş mi? Müşteriyle iş yemeği. Ben yemedim ki.", "ara": 0.45},
+  {"id": "L10", "kim": "ic",    "metin": "Fişi geri istemedi bile. Gülümseyip çıktı.", "ara": 0.5},
+  {"id": "L11", "kim": "ic",    "metin": "Fişi katlarken arkasını gördüm.", "ara": 0.4},
+  {"id": "L12", "kim": "ic",    "metin": "Kırmızı kalemle yazılmış bir telefon numarası.", "ara": 0.45},
+  {"id": "L13", "kim": "ic",    "metin": "Altında tek bir harf. K.", "ara": 0.6},
+  {"id": "L14", "kim": "ic",    "metin": "Bu numarayı arasam... kim açacak?", "ara": 0.8}
+ ]
+}
