@@ -1,0 +1,651 @@
+{
+ "words": [
+  {
+   "word": "Fişteki",
+   "start": 0.25,
+   "end": 0.75,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "numaranın",
+   "start": 0.75,
+   "end": 1.41,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "iki",
+   "start": 1.41,
+   "end": 1.63,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "rakamı",
+   "start": 1.63,
+   "end": 2.09,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "silikti.",
+   "start": 2.09,
+   "end": 2.59,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "Tahmin",
+   "start": 3.105,
+   "end": 3.485,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "ederek",
+   "start": 3.485,
+   "end": 3.905,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "yedi",
+   "start": 3.905,
+   "end": 4.165,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "kere",
+   "start": 4.165,
+   "end": 4.545,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "aradım.",
+   "start": 4.545,
+   "end": 4.885,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "Bir",
+   "start": 5.544,
+   "end": 5.684,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "berber,",
+   "start": 5.684,
+   "end": 6.224,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "bir",
+   "start": 6.684,
+   "end": 6.904,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "kuaför,",
+   "start": 6.904,
+   "end": 7.484,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "beş",
+   "start": 8.064,
+   "end": 8.304,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "kapalı",
+   "start": 8.304,
+   "end": 8.764,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "telefon.",
+   "start": 8.764,
+   "end": 9.064,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "Sonra",
+   "start": 9.726,
+   "end": 10.046,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "Nihat'ın",
+   "start": 10.046,
+   "end": 10.586,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "ofisini",
+   "start": 10.586,
+   "end": 10.906,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "aradım.",
+   "start": 10.906,
+   "end": 11.306,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "Merhaba,",
+   "start": 11.916,
+   "end": 12.376,
+   "line": "L05",
+   "kim": "ayca"
+  },
+  {
+   "word": "Nihat",
+   "start": 12.776,
+   "end": 13.156,
+   "line": "L05",
+   "kim": "ayca"
+  },
+  {
+   "word": "Bey'e",
+   "start": 13.156,
+   "end": 13.436,
+   "line": "L05",
+   "kim": "ayca"
+  },
+  {
+   "word": "bağlar",
+   "start": 13.436,
+   "end": 13.796,
+   "line": "L05",
+   "kim": "ayca"
+  },
+  {
+   "word": "mısınız?",
+   "start": 13.796,
+   "end": 14.136,
+   "line": "L05",
+   "kim": "ayca"
+  },
+  {
+   "word": "Nihat",
+   "start": 14.911,
+   "end": 15.231,
+   "line": "L06",
+   "kim": "sekreter"
+  },
+  {
+   "word": "Bey",
+   "start": 15.231,
+   "end": 15.471,
+   "line": "L06",
+   "kim": "sekreter"
+  },
+  {
+   "word": "bugün",
+   "start": 15.471,
+   "end": 15.931,
+   "line": "L06",
+   "kim": "sekreter"
+  },
+  {
+   "word": "izinli",
+   "start": 15.931,
+   "end": 16.351,
+   "line": "L06",
+   "kim": "sekreter"
+  },
+  {
+   "word": "efendim.",
+   "start": 16.351,
+   "end": 16.551,
+   "line": "L06",
+   "kim": "sekreter"
+  },
+  {
+   "word": "İzinli.",
+   "start": 17.35,
+   "end": 17.89,
+   "line": "L07",
+   "kim": "ic"
+  },
+  {
+   "word": "Sabah",
+   "start": 17.89,
+   "end": 18.354,
+   "line": "L07",
+   "kim": "ic"
+  },
+  {
+   "word": "yedide",
+   "start": 18.354,
+   "end": 18.91,
+   "line": "L07",
+   "kim": "ic"
+  },
+  {
+   "word": "kravatını",
+   "start": 18.91,
+   "end": 19.745,
+   "line": "L07",
+   "kim": "ic"
+  },
+  {
+   "word": "bağlayıp",
+   "start": 19.745,
+   "end": 20.488,
+   "line": "L07",
+   "kim": "ic"
+  },
+  {
+   "word": "çıkan",
+   "start": 20.488,
+   "end": 20.952,
+   "line": "L07",
+   "kim": "ic"
+  },
+  {
+   "word": "adam.",
+   "start": 20.952,
+   "end": 21.323,
+   "line": "L07",
+   "kim": "ic"
+  },
+  {
+   "word": "Bütün",
+   "start": 21.873,
+   "end": 22.253,
+   "line": "L08",
+   "kim": "ic"
+  },
+  {
+   "word": "gün",
+   "start": 22.253,
+   "end": 22.493,
+   "line": "L08",
+   "kim": "ic"
+  },
+  {
+   "word": "bir",
+   "start": 22.493,
+   "end": 22.733,
+   "line": "L08",
+   "kim": "ic"
+  },
+  {
+   "word": "kere",
+   "start": 22.733,
+   "end": 23.033,
+   "line": "L08",
+   "kim": "ic"
+  },
+  {
+   "word": "bile",
+   "start": 23.033,
+   "end": 23.213,
+   "line": "L08",
+   "kim": "ic"
+  },
+  {
+   "word": "aramadı.",
+   "start": 23.213,
+   "end": 23.713,
+   "line": "L08",
+   "kim": "ic"
+  },
+  {
+   "word": "Akşam",
+   "start": 24.301,
+   "end": 24.661,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "sekizde",
+   "start": 24.661,
+   "end": 25.241,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "kapıda",
+   "start": 25.241,
+   "end": 25.741,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "anahtar",
+   "start": 25.741,
+   "end": 26.281,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "sesi.",
+   "start": 26.281,
+   "end": 26.742,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "Off,",
+   "start": 27.142,
+   "end": 27.502,
+   "line": "L10",
+   "kim": "nihat"
+  },
+  {
+   "word": "çok",
+   "start": 27.502,
+   "end": 27.862,
+   "line": "L10",
+   "kim": "nihat"
+  },
+  {
+   "word": "yoruldum.",
+   "start": 27.862,
+   "end": 28.622,
+   "line": "L10",
+   "kim": "nihat"
+  },
+  {
+   "word": "Toplantıdan",
+   "start": 28.862,
+   "end": 29.582,
+   "line": "L10",
+   "kim": "nihat"
+  },
+  {
+   "word": "toplantıya",
+   "start": 29.582,
+   "end": 30.242,
+   "line": "L10",
+   "kim": "nihat"
+  },
+  {
+   "word": "koştum.",
+   "start": 30.242,
+   "end": 30.682,
+   "line": "L10",
+   "kim": "nihat"
+  },
+  {
+   "word": "Bütün",
+   "start": 31.12,
+   "end": 31.38,
+   "line": "L11",
+   "kim": "ayca"
+  },
+  {
+   "word": "gün",
+   "start": 31.38,
+   "end": 31.56,
+   "line": "L11",
+   "kim": "ayca"
+  },
+  {
+   "word": "ofisteydin",
+   "start": 31.56,
+   "end": 32.28,
+   "line": "L11",
+   "kim": "ayca"
+  },
+  {
+   "word": "yani?",
+   "start": 32.28,
+   "end": 32.46,
+   "line": "L11",
+   "kim": "ayca"
+  },
+  {
+   "word": "Tabii",
+   "start": 33.135,
+   "end": 33.355,
+   "line": "L12",
+   "kim": "nihat"
+  },
+  {
+   "word": "hayatım.",
+   "start": 33.355,
+   "end": 33.895,
+   "line": "L12",
+   "kim": "nihat"
+  },
+  {
+   "word": "Nerede",
+   "start": 33.995,
+   "end": 34.135,
+   "line": "L12",
+   "kim": "nihat"
+  },
+  {
+   "word": "olacaktım?",
+   "start": 34.135,
+   "end": 34.735,
+   "line": "L12",
+   "kim": "nihat"
+  },
+  {
+   "word": "Ayakkabılarını",
+   "start": 35.355,
+   "end": 36.075,
+   "line": "L13",
+   "kim": "ic"
+  },
+  {
+   "word": "çıkardı.",
+   "start": 36.075,
+   "end": 36.695,
+   "line": "L13",
+   "kim": "ic"
+  },
+  {
+   "word": "Yere",
+   "start": 37.075,
+   "end": 37.575,
+   "line": "L13",
+   "kim": "ic"
+  },
+  {
+   "word": "ince,",
+   "start": 37.575,
+   "end": 38.275,
+   "line": "L13",
+   "kim": "ic"
+  },
+  {
+   "word": "ıslak",
+   "start": 38.275,
+   "end": 39.035,
+   "line": "L13",
+   "kim": "ic"
+  },
+  {
+   "word": "bir",
+   "start": 39.035,
+   "end": 39.175,
+   "line": "L13",
+   "kim": "ic"
+  },
+  {
+   "word": "kum",
+   "start": 39.175,
+   "end": 39.495,
+   "line": "L13",
+   "kim": "ic"
+  },
+  {
+   "word": "döküldü.",
+   "start": 39.495,
+   "end": 40.015,
+   "line": "L13",
+   "kim": "ic"
+  },
+  {
+   "word": "İzinli",
+   "start": 40.85,
+   "end": 41.31,
+   "line": "L14",
+   "kim": "ic"
+  },
+  {
+   "word": "bir",
+   "start": 41.31,
+   "end": 41.43,
+   "line": "L14",
+   "kim": "ic"
+  },
+  {
+   "word": "adamı...",
+   "start": 41.43,
+   "end": 42.27,
+   "line": "L14",
+   "kim": "ic"
+  },
+  {
+   "word": "bütün",
+   "start": 42.27,
+   "end": 42.55,
+   "line": "L14",
+   "kim": "ic"
+  },
+  {
+   "word": "gün",
+   "start": 42.55,
+   "end": 42.85,
+   "line": "L14",
+   "kim": "ic"
+  },
+  {
+   "word": "ne",
+   "start": 42.85,
+   "end": 43.07,
+   "line": "L14",
+   "kim": "ic"
+  },
+  {
+   "word": "yormuştu?",
+   "start": 43.07,
+   "end": 43.71,
+   "line": "L14",
+   "kim": "ic"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "kim": "ic",
+   "start": 0.25,
+   "end": 2.755,
+   "text": "Fişteki numaranın iki rakamı silikti."
+  },
+  {
+   "id": "L02",
+   "kim": "ic",
+   "start": 3.105,
+   "end": 5.094,
+   "text": "Tahmin ederek yedi kere aradım."
+  },
+  {
+   "id": "L03",
+   "kim": "ic",
+   "start": 5.544,
+   "end": 9.326,
+   "text": "Bir berber, bir kuaför, beş kapalı telefon."
+  },
+  {
+   "id": "L04",
+   "kim": "ic",
+   "start": 9.726,
+   "end": 11.516,
+   "text": "Sonra Nihat'ın ofisini aradım."
+  },
+  {
+   "id": "L05",
+   "kim": "ayca",
+   "start": 11.916,
+   "end": 14.361,
+   "text": "Merhaba, Nihat Bey'e bağlar mısınız?"
+  },
+  {
+   "id": "L06",
+   "kim": "sekreter",
+   "start": 14.911,
+   "end": 16.85,
+   "text": "Nihat Bey bugün izinli efendim."
+  },
+  {
+   "id": "L07",
+   "kim": "ic",
+   "start": 17.35,
+   "end": 21.323,
+   "text": "İzinli. Sabah yedide kravatını bağlayıp çıkan adam."
+  },
+  {
+   "id": "L08",
+   "kim": "ic",
+   "start": 21.873,
+   "end": 23.901,
+   "text": "Bütün gün bir kere bile aramadı."
+  },
+  {
+   "id": "L09",
+   "kim": "ic",
+   "start": 24.301,
+   "end": 26.742,
+   "text": "Akşam sekizde kapıda anahtar sesi."
+  },
+  {
+   "id": "L10",
+   "kim": "nihat",
+   "start": 27.142,
+   "end": 30.72,
+   "text": "Off, çok yoruldum. Toplantıdan toplantıya koştum."
+  },
+  {
+   "id": "L11",
+   "kim": "ayca",
+   "start": 31.12,
+   "end": 32.635,
+   "text": "Bütün gün ofisteydin yani?"
+  },
+  {
+   "id": "L12",
+   "kim": "nihat",
+   "start": 33.135,
+   "end": 34.755,
+   "text": "Tabii hayatım. Nerede olacaktım?"
+  },
+  {
+   "id": "L13",
+   "kim": "ic",
+   "start": 35.355,
+   "end": 40.05,
+   "text": "Ayakkabılarını çıkardı. Yere ince, ıslak bir kum döküldü."
+  },
+  {
+   "id": "L14",
+   "kim": "ic",
+   "start": 40.85,
+   "end": 43.795,
+   "text": "İzinli bir adamı... bütün gün ne yormuştu?"
+  }
+ ],
+ "dur": 44.195
+}
