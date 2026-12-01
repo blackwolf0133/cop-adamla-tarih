@@ -1,0 +1,24 @@
+{
+ "sesler": {
+  "ic":       {"voice": "Vindemiatrix", "fx": "ic",  "tempo": 0.97},
+  "ayca":     {"voice": "Vindemiatrix", "fx": "oda", "tempo": 1.0},
+  "nihat":    {"voice": "Algenib",      "fx": "oda", "tempo": 1.0},
+  "sekreter": {"voice": "Despina",      "fx": "oda", "tempo": 1.02}
+ },
+ "satirlar": [
+  {"id": "L01", "kim": "ic",       "metin": "Fişteki numaranın iki rakamı silikti.", "ara": 0.35},
+  {"id": "L02", "kim": "ic",       "metin": "Tahmin ederek yedi kere aradım.", "ara": 0.35},
+  {"id": "L03", "kim": "ic",       "metin": "Bir berber, bir kuaför, beş kapalı telefon.", "ara": 0.45},
+  {"id": "L04", "kim": "ic",       "metin": "Sonra Nihat'ın ofisini aradım.", "ara": 0.4},
+  {"id": "L05", "kim": "ayca",     "metin": "Merhaba, Nihat Bey'e bağlar mısınız?", "ara": 0.4},
+  {"id": "L06", "kim": "sekreter", "metin": "Nihat Bey bugün izinli efendim.", "ara": 0.55},
+  {"id": "L07", "kim": "ic",       "metin": "İzinli. Sabah yedide kravatını bağlayıp çıkan adam.", "ara": 0.5},
+  {"id": "L08", "kim": "ic",       "metin": "Bütün gün bir kere bile aramadı.", "ara": 0.55},
+  {"id": "L09", "kim": "ic",       "metin": "Akşam sekizde kapıda anahtar sesi.", "ara": 0.4},
+  {"id": "L10", "kim": "nihat",    "metin": "Off, çok yoruldum. Toplantıdan toplantıya koştum.", "ara": 0.4},
+  {"id": "L11", "kim": "ayca",     "metin": "Bütün gün ofisteydin yani?", "ara": 0.4},
+  {"id": "L12", "kim": "nihat",    "metin": "Tabii hayatım. Nerede olacaktım?", "ara": 0.5},
+  {"id": "L13", "kim": "ic",       "metin": "Ayakkabılarını çıkardı. Yere ince, ıslak bir kum döküldü.", "ara": 0.6},
+  {"id": "L14", "kim": "ic",       "metin": "İzinli bir adamı... bütün gün ne yormuştu?", "ara": 0.8}
+ ]
+}
