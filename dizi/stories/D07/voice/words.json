@@ -1,0 +1,693 @@
+{
+ "words": [
+  {
+   "word": "O",
+   "start": 0.25,
+   "end": 0.35,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "gece",
+   "start": 0.35,
+   "end": 0.57,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "ceketini",
+   "start": 0.57,
+   "end": 1.31,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "asarken",
+   "start": 1.31,
+   "end": 1.87,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "cebi",
+   "start": 1.87,
+   "end": 2.37,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "ağır",
+   "start": 2.37,
+   "end": 2.73,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "geldi.",
+   "start": 2.73,
+   "end": 2.91,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "Kırmızı",
+   "start": 3.523,
+   "end": 4.963,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "kadife,",
+   "start": 4.963,
+   "end": 5.423,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "küçücük",
+   "start": 5.703,
+   "end": 6.183,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "bir",
+   "start": 6.183,
+   "end": 6.303,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "kutu.",
+   "start": 6.303,
+   "end": 6.703,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "İçinde",
+   "start": 7.241,
+   "end": 7.841,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "altın",
+   "start": 7.841,
+   "end": 8.401,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "bir",
+   "start": 8.401,
+   "end": 8.521,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "bilezik.",
+   "start": 8.521,
+   "end": 9.101,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "İnce,",
+   "start": 9.541,
+   "end": 10.061,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "burgulu.",
+   "start": 10.061,
+   "end": 11.057,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "Cuma",
+   "start": 11.507,
+   "end": 11.967,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "günü",
+   "start": 11.967,
+   "end": 12.367,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "on",
+   "start": 12.367,
+   "end": 12.513,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "ikinci",
+   "start": 12.513,
+   "end": 12.951,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "yıldönümümüz.",
+   "start": 12.951,
+   "end": 13.826,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "Kumu",
+   "start": 14.276,
+   "end": 14.596,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "da,",
+   "start": 14.596,
+   "end": 14.836,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "izni",
+   "start": 15.116,
+   "end": 15.436,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "de",
+   "start": 15.436,
+   "end": 15.556,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "unuttum.",
+   "start": 15.556,
+   "end": 16.076,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "Demek",
+   "start": 16.576,
+   "end": 17.056,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "sürpriz",
+   "start": 17.056,
+   "end": 17.476,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "hazırlıyordu.",
+   "start": 17.476,
+   "end": 18.176,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "Kutuyu",
+   "start": 18.932,
+   "end": 19.492,
+   "line": "L06",
+   "kim": "ic"
+  },
+  {
+   "word": "cebine",
+   "start": 19.492,
+   "end": 19.952,
+   "line": "L06",
+   "kim": "ic"
+  },
+  {
+   "word": "geri",
+   "start": 19.952,
+   "end": 20.132,
+   "line": "L06",
+   "kim": "ic"
+  },
+  {
+   "word": "koydum.",
+   "start": 20.132,
+   "end": 21.092,
+   "line": "L06",
+   "kim": "ic"
+  },
+  {
+   "word": "Hiçbir",
+   "start": 21.112,
+   "end": 21.452,
+   "line": "L06",
+   "kim": "ic"
+  },
+  {
+   "word": "şey",
+   "start": 21.452,
+   "end": 21.632,
+   "line": "L06",
+   "kim": "ic"
+  },
+  {
+   "word": "görmemiş",
+   "start": 21.632,
+   "end": 22.172,
+   "line": "L06",
+   "kim": "ic"
+  },
+  {
+   "word": "gibi.",
+   "start": 22.172,
+   "end": 22.312,
+   "line": "L06",
+   "kim": "ic"
+  },
+  {
+   "word": "Cuma",
+   "start": 22.957,
+   "end": 23.417,
+   "line": "L07",
+   "kim": "ic"
+  },
+  {
+   "word": "akşamı",
+   "start": 23.417,
+   "end": 23.917,
+   "line": "L07",
+   "kim": "ic"
+  },
+  {
+   "word": "mumları",
+   "start": 23.917,
+   "end": 24.357,
+   "line": "L07",
+   "kim": "ic"
+  },
+  {
+   "word": "yaktım.",
+   "start": 24.357,
+   "end": 24.937,
+   "line": "L07",
+   "kim": "ic"
+  },
+  {
+   "word": "Bekledim.",
+   "start": 25.137,
+   "end": 25.837,
+   "line": "L07",
+   "kim": "ic"
+  },
+  {
+   "word": "Yıldönümümüz",
+   "start": 26.329,
+   "end": 27.069,
+   "line": "L08",
+   "kim": "nihat"
+  },
+  {
+   "word": "kutlu",
+   "start": 27.069,
+   "end": 27.489,
+   "line": "L08",
+   "kim": "nihat"
+  },
+  {
+   "word": "olsun,",
+   "start": 27.489,
+   "end": 27.749,
+   "line": "L08",
+   "kim": "nihat"
+  },
+  {
+   "word": "hayatım!",
+   "start": 27.749,
+   "end": 28.269,
+   "line": "L08",
+   "kim": "nihat"
+  },
+  {
+   "word": "Elinde",
+   "start": 28.807,
+   "end": 29.367,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "bir",
+   "start": 29.367,
+   "end": 29.547,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "hediye",
+   "start": 29.547,
+   "end": 29.907,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "paketi",
+   "start": 29.907,
+   "end": 30.247,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "vardı.",
+   "start": 30.247,
+   "end": 30.587,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "Kutudan",
+   "start": 30.987,
+   "end": 31.507,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "büyük.",
+   "start": 31.507,
+   "end": 31.747,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "İçinden",
+   "start": 32.542,
+   "end": 33.202,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "lila",
+   "start": 33.202,
+   "end": 33.822,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "bir",
+   "start": 33.822,
+   "end": 33.942,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "eşarp",
+   "start": 33.942,
+   "end": 34.382,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "çıktı.",
+   "start": 34.382,
+   "end": 34.602,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "Çok",
+   "start": 35.297,
+   "end": 35.437,
+   "line": "L11",
+   "kim": "ayca"
+  },
+  {
+   "word": "güzel.",
+   "start": 35.437,
+   "end": 35.797,
+   "line": "L11",
+   "kim": "ayca"
+  },
+  {
+   "word": "Başka",
+   "start": 36.197,
+   "end": 36.677,
+   "line": "L11",
+   "kim": "ayca"
+  },
+  {
+   "word": "bir",
+   "start": 36.677,
+   "end": 36.757,
+   "line": "L11",
+   "kim": "ayca"
+  },
+  {
+   "word": "şey...",
+   "start": 36.757,
+   "end": 36.957,
+   "line": "L11",
+   "kim": "ayca"
+  },
+  {
+   "word": "yok",
+   "start": 36.957,
+   "end": 37.757,
+   "line": "L11",
+   "kim": "ayca"
+  },
+  {
+   "word": "mu?",
+   "start": 37.757,
+   "end": 37.977,
+   "line": "L11",
+   "kim": "ayca"
+  },
+  {
+   "word": "Daha",
+   "start": 38.617,
+   "end": 38.897,
+   "line": "L12",
+   "kim": "nihat"
+  },
+  {
+   "word": "ne",
+   "start": 38.897,
+   "end": 39.057,
+   "line": "L12",
+   "kim": "nihat"
+  },
+  {
+   "word": "olsun",
+   "start": 39.057,
+   "end": 39.317,
+   "line": "L12",
+   "kim": "nihat"
+  },
+  {
+   "word": "hayatım?",
+   "start": 39.317,
+   "end": 39.797,
+   "line": "L12",
+   "kim": "nihat"
+  },
+  {
+   "word": "Beğenmedin",
+   "start": 39.797,
+   "end": 40.417,
+   "line": "L12",
+   "kim": "nihat"
+  },
+  {
+   "word": "mi?",
+   "start": 40.417,
+   "end": 40.537,
+   "line": "L12",
+   "kim": "nihat"
+  },
+  {
+   "word": "Gece",
+   "start": 41.159,
+   "end": 41.699,
+   "line": "L13",
+   "kim": "ic"
+  },
+  {
+   "word": "ceketinin",
+   "start": 41.699,
+   "end": 42.299,
+   "line": "L13",
+   "kim": "ic"
+  },
+  {
+   "word": "cebine",
+   "start": 42.299,
+   "end": 42.679,
+   "line": "L13",
+   "kim": "ic"
+  },
+  {
+   "word": "yeniden",
+   "start": 42.679,
+   "end": 43.099,
+   "line": "L13",
+   "kim": "ic"
+  },
+  {
+   "word": "baktım.",
+   "start": 43.099,
+   "end": 43.479,
+   "line": "L13",
+   "kim": "ic"
+  },
+  {
+   "word": "Boştu.",
+   "start": 43.999,
+   "end": 44.619,
+   "line": "L13",
+   "kim": "ic"
+  },
+  {
+   "word": "O",
+   "start": 45.554,
+   "end": 45.674,
+   "line": "L14",
+   "kim": "ic"
+  },
+  {
+   "word": "bilezik...",
+   "start": 45.674,
+   "end": 46.294,
+   "line": "L14",
+   "kim": "ic"
+  },
+  {
+   "word": "şimdi",
+   "start": 46.654,
+   "end": 47.254,
+   "line": "L14",
+   "kim": "ic"
+  },
+  {
+   "word": "kimin",
+   "start": 47.254,
+   "end": 47.694,
+   "line": "L14",
+   "kim": "ic"
+  },
+  {
+   "word": "bileğinde?",
+   "start": 47.694,
+   "end": 48.254,
+   "line": "L14",
+   "kim": "ic"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "kim": "ic",
+   "start": 0.25,
+   "end": 3.123,
+   "text": "O gece ceketini asarken cebi ağır geldi."
+  },
+  {
+   "id": "L02",
+   "kim": "ic",
+   "start": 3.523,
+   "end": 6.791,
+   "text": "Kırmızı kadife, küçücük bir kutu."
+  },
+  {
+   "id": "L03",
+   "kim": "ic",
+   "start": 7.241,
+   "end": 11.057,
+   "text": "İçinde altın bir bilezik. İnce, burgulu."
+  },
+  {
+   "id": "L04",
+   "kim": "ic",
+   "start": 11.507,
+   "end": 13.826,
+   "text": "Cuma günü on ikinci yıldönümümüz."
+  },
+  {
+   "id": "L05",
+   "kim": "ic",
+   "start": 14.276,
+   "end": 18.332,
+   "text": "Kumu da, izni de unuttum. Demek sürpriz hazırlıyordu."
+  },
+  {
+   "id": "L06",
+   "kim": "ic",
+   "start": 18.932,
+   "end": 22.557,
+   "text": "Kutuyu cebine geri koydum. Hiçbir şey görmemiş gibi."
+  },
+  {
+   "id": "L07",
+   "kim": "ic",
+   "start": 22.957,
+   "end": 25.929,
+   "text": "Cuma akşamı mumları yaktım. Bekledim."
+  },
+  {
+   "id": "L08",
+   "kim": "nihat",
+   "start": 26.329,
+   "end": 28.357,
+   "text": "Yıldönümümüz kutlu olsun, hayatım!"
+  },
+  {
+   "id": "L09",
+   "kim": "ic",
+   "start": 28.807,
+   "end": 32.042,
+   "text": "Elinde bir hediye paketi vardı. Kutudan büyük."
+  },
+  {
+   "id": "L10",
+   "kim": "ic",
+   "start": 32.542,
+   "end": 34.897,
+   "text": "İçinden lila bir eşarp çıktı."
+  },
+  {
+   "id": "L11",
+   "kim": "ayca",
+   "start": 35.297,
+   "end": 38.017,
+   "text": "Çok güzel. Başka bir şey... yok mu?"
+  },
+  {
+   "id": "L12",
+   "kim": "nihat",
+   "start": 38.617,
+   "end": 40.559,
+   "text": "Daha ne olsun hayatım? Beğenmedin mi?"
+  },
+  {
+   "id": "L13",
+   "kim": "ic",
+   "start": 41.159,
+   "end": 44.754,
+   "text": "Gece ceketinin cebine yeniden baktım. Boştu."
+  },
+  {
+   "id": "L14",
+   "kim": "ic",
+   "start": 45.554,
+   "end": 48.411,
+   "text": "O bilezik... şimdi kimin bileğinde?"
+  }
+ ],
+ "dur": 48.811
+}
