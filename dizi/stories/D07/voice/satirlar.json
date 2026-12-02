@@ -1,0 +1,23 @@
+{
+ "sesler": {
+  "ic":    {"voice": "Vindemiatrix", "fx": "ic",  "tempo": 0.97},
+  "ayca":  {"voice": "Vindemiatrix", "fx": "oda", "tempo": 1.0},
+  "nihat": {"voice": "Algenib",      "fx": "oda", "tempo": 1.0}
+ },
+ "satirlar": [
+  {"id": "L01", "kim": "ic",    "metin": "O gece ceketini asarken cebi ağır geldi.", "ara": 0.35},
+  {"id": "L02", "kim": "ic",    "metin": "Kırmızı kadife, küçücük bir kutu.", "ara": 0.4},
+  {"id": "L03", "kim": "ic",    "metin": "İçinde altın bir bilezik. İnce, burgulu.", "ara": 0.45},
+  {"id": "L04", "kim": "ic",    "metin": "Cuma günü on ikinci yıldönümümüz.", "ara": 0.45},
+  {"id": "L05", "kim": "ic",    "metin": "Kumu da, izni de unuttum. Demek sürpriz hazırlıyordu.", "ara": 0.45},
+  {"id": "L06", "kim": "ic",    "metin": "Kutuyu cebine geri koydum. Hiçbir şey görmemiş gibi.", "ara": 0.6},
+  {"id": "L07", "kim": "ic",    "metin": "Cuma akşamı mumları yaktım. Bekledim.", "ara": 0.4},
+  {"id": "L08", "kim": "nihat", "metin": "Yıldönümümüz kutlu olsun, hayatım!", "ara": 0.4},
+  {"id": "L09", "kim": "ic",    "metin": "Elinde bir hediye paketi vardı. Kutudan büyük.", "ara": 0.45},
+  {"id": "L10", "kim": "ic",    "metin": "İçinden lila bir eşarp çıktı.", "ara": 0.5},
+  {"id": "L11", "kim": "ayca",  "metin": "Çok güzel. Başka bir şey... yok mu?", "ara": 0.4},
+  {"id": "L12", "kim": "nihat", "metin": "Daha ne olsun hayatım? Beğenmedin mi?", "ara": 0.6},
+  {"id": "L13", "kim": "ic",    "metin": "Gece ceketinin cebine yeniden baktım. Boştu.", "ara": 0.6},
+  {"id": "L14", "kim": "ic",    "metin": "O bilezik... şimdi kimin bileğinde?", "ara": 0.8}
+ ]
+}
