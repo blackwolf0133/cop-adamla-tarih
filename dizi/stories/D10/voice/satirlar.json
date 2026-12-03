@@ -1,0 +1,24 @@
+{
+ "sesler": {
+  "ic":   {"voice": "Vindemiatrix", "fx": "ic",  "tempo": 0.97},
+  "ayca": {"voice": "Vindemiatrix", "fx": "oda", "tempo": 1.0},
+  "kaan": {"voice": "Leda",         "fx": "oda", "tempo": 0.95}
+ },
+ "satirlar": [
+  {"id": "L01", "kim": "ic",   "metin": "Telefon çalıyordu. Ekranda yine o isim.", "ara": 0.35},
+  {"id": "L02", "kim": "ic",   "metin": "Kaan. Kırmızı kalp. Dördüncü arama.", "ara": 0.4},
+  {"id": "L03", "kim": "ic",   "metin": "Parmağım yeşil düğmenin üstünde bekledi.", "ara": 0.45},
+  {"id": "L04", "kim": "ic",   "metin": "Nefesimi tuttum. Sonra bastım.", "ara": 0.4},
+  {"id": "L05", "kim": "ic",   "metin": "Telefonu kulağıma götürdüm ama tek kelime edemedim.", "ara": 0.5},
+  {"id": "L06", "kim": "ic",   "metin": "Karşıda önce bir sessizlik, sonra bir nefes vardı.", "ara": 0.5},
+  {"id": "L07", "kim": "kaan", "metin": "Alo? Nihat?", "ara": 0.6},
+  {"id": "L08", "kim": "ic",   "metin": "O ses. O gün telefonu açan kadının sesi.", "ara": 0.4},
+  {"id": "L09", "kim": "kaan", "metin": "Neden cevap vermiyorsun? Nihat, sen misin?", "ara": 0.6},
+  {"id": "L10", "kim": "ic",   "metin": "Boğazım düğümlendi. Ses çıkaramadım.", "ara": 0.45},
+  {"id": "L11", "kim": "kaan", "metin": "Nihat? Karın biliyor mu?", "ara": 0.6},
+  {"id": "L12", "kim": "ic",   "metin": "Karın. Yani ben.", "ara": 0.5},
+  {"id": "L13", "kim": "ic",   "metin": "Bu kadın beni biliyordu.", "ara": 0.45},
+  {"id": "L14", "kim": "ic",   "metin": "Ben ise onu hiç tanımıyordum.", "ara": 0.45},
+  {"id": "L15", "kim": "ic",   "metin": "Peki Nihat bana neyi saklıyordu?", "ara": 0.8}
+ ]
+}

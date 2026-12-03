@@ -655,6 +655,12 @@ function phoneMissed(c, { mode = 'off', pulse = 0 } = {}) {
   g.fillStyle = D('#ffffff'); g.textAlign = 'center'; g.font = `600 ${w * .26}px Poppins, sans-serif`; g.fillText('21:40', w / 2, h * .2);
   const heart = (cx, cy, s, col) => { g.fillStyle = col; g.beginPath(); g.moveTo(cx, cy + s * .9); g.bezierCurveTo(cx - s * 1.5, cy - s * .1, cx - s * .7, cy - s * 1.1, cx, cy - s * .35);
     g.bezierCurveTo(cx + s * .7, cy - s * 1.1, cx + s * 1.5, cy - s * .1, cx, cy + s * .9); g.fill(); };
+  if (mode === 'call') {
+    g.fillStyle = D('#ffffff'); g.font = `700 ${w * .15}px Poppins, sans-serif`; g.fillText('Kaan', w / 2 - w * .06, h * .42); heart(w / 2 + w * .25, h * .4, w * .045, D('#ff3a4a'));
+    g.font = `600 ${w * .075}px Poppins, sans-serif`; g.fillStyle = D('#bfffd0', .95); g.fillText('görüşme  00:' + String(Math.min(59, Math.floor(pulse))).padStart(2, '0'), w / 2, h * .5);
+    g.fillStyle = D('#e8393f'); g.beginPath(); g.arc(w / 2, h * .84, w * .11, 0, 6.29); g.fill();
+    return;
+  }
   if (mode === 'ring') {
     g.fillStyle = D('#ffffff'); g.font = `700 ${w * .15}px Poppins, sans-serif`; g.fillText('Kaan', w / 2 - w * .06, h * .42); heart(w / 2 + w * .25, h * .4, w * .045, D('#ff3a4a'));
     g.font = `500 ${w * .07}px Poppins, sans-serif`; g.fillStyle = D('#e8e8ff', .9); g.fillText('arıyor…', w / 2, h * .5);
