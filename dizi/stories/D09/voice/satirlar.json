@@ -1,0 +1,23 @@
+{
+ "sesler": {
+  "ic":   {"voice": "Vindemiatrix", "fx": "ic",  "tempo": 0.97},
+  "ayca": {"voice": "Vindemiatrix", "fx": "oda", "tempo": 1.0}
+ },
+ "satirlar": [
+  {"id": "L01", "kim": "ic",   "metin": "Nihat duştayken yedek anahtarı aldım.", "ara": 0.35},
+  {"id": "L02", "kim": "ic",   "metin": "Otoparka indim, arabanın bagajını açtım.", "ara": 0.4},
+  {"id": "L03", "kim": "ic",   "metin": "Bir torba, bir mont, katlanmış bir battaniye.", "ara": 0.4},
+  {"id": "L04", "kim": "ic",   "metin": "Bagaj zemini fazla yüksek duruyordu.", "ara": 0.45},
+  {"id": "L05", "kim": "ic",   "metin": "Kaldırdım. Altında yedek lastik vardı.", "ara": 0.4},
+  {"id": "L06", "kim": "ic",   "metin": "Lastiğin tam ortasında bir şey parlıyordu.", "ara": 0.5},
+  {"id": "L07", "kim": "ic",   "metin": "Bir telefon. Benim hiç görmediğim bir telefon.", "ara": 0.5},
+  {"id": "L08", "kim": "ayca", "metin": "İkinci telefon mu, Nihat?", "ara": 0.4},
+  {"id": "L09", "kim": "ic",   "metin": "Ekran yandı. Kilit ekranında bir isim vardı.", "ara": 0.4},
+  {"id": "L10", "kim": "ic",   "metin": "Kaan. Yanında kırmızı bir kalp.", "ara": 0.45},
+  {"id": "L11", "kim": "ic",   "metin": "Üç cevapsız arama.", "ara": 0.5},
+  {"id": "L12", "kim": "ic",   "metin": "O gün Kaan'ı aradığımda telefonu bir kadın açmıştı.", "ara": 0.45},
+  {"id": "L13", "kim": "ic",   "metin": "Kaan dediği kişi, bir kadın olabilir miydi?", "ara": 0.5},
+  {"id": "L14", "kim": "ic",   "metin": "Ekran bir kez daha yandı. Dördüncü arama geliyordu.", "ara": 0.5},
+  {"id": "L15", "kim": "ic",   "metin": "Açsam mı, açmasam mı?", "ara": 0.8}
+ ]
+}

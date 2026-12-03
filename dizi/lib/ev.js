@@ -644,3 +644,97 @@ export function asansor(scene) {
   return { g, L, key, doorL, doorR, kat, zemin, hemi, setFloor(t, ok) { floorDisplay(dc, t, ok); dTex.needsUpdate = true; },
     open(k) { doorL.position.x = X - .28 - .56 * k; doorR.position.x = X + .28 + .56 * k; } };
 }
+
+// ---------------------------------------------------------------- OTOPARK + AÇIK BAGAJ (x ≈ 600), D09 "Stepne"
+// Arabanın arkası kameraya (+z) bakar. Ana ışık: bagaj kapağına kıskaçla asılı sıcak çalışma lambası; soğuk karşıt: tavandaki floresan.
+export const OT = { x: 600, well: V(600.35, .66, -.55), ayca: V(601.05, 0, .35), keyPos: V(600.0, 1.0, .1) };
+function phoneMissed(c, { mode = 'off', pulse = 0 } = {}) {
+  const g = c.getContext('2d'), w = c.width, h = c.height;
+  if (mode === 'off') { g.fillStyle = '#0c0b12'; g.fillRect(0, 0, w, h); return; }
+  const gr = g.createLinearGradient(0, 0, w, h); gr.addColorStop(0, D('#1f2a5a')); gr.addColorStop(1, D('#5a2a6a')); g.fillStyle = gr; g.fillRect(0, 0, w, h);
+  g.fillStyle = D('#ffffff'); g.textAlign = 'center'; g.font = `600 ${w * .26}px Poppins, sans-serif`; g.fillText('21:40', w / 2, h * .2);
+  const heart = (cx, cy, s, col) => { g.fillStyle = col; g.beginPath(); g.moveTo(cx, cy + s * .9); g.bezierCurveTo(cx - s * 1.5, cy - s * .1, cx - s * .7, cy - s * 1.1, cx, cy - s * .35);
+    g.bezierCurveTo(cx + s * .7, cy - s * 1.1, cx + s * 1.5, cy - s * .1, cx, cy + s * .9); g.fill(); };
+  if (mode === 'ring') {
+    g.fillStyle = D('#ffffff'); g.font = `700 ${w * .15}px Poppins, sans-serif`; g.fillText('Kaan', w / 2 - w * .06, h * .42); heart(w / 2 + w * .25, h * .4, w * .045, D('#ff3a4a'));
+    g.font = `500 ${w * .07}px Poppins, sans-serif`; g.fillStyle = D('#e8e8ff', .9); g.fillText('arıyor…', w / 2, h * .5);
+    const r = w * .11 * (1 + .12 * Math.sin(pulse * 9));
+    g.fillStyle = D('#e8393f'); g.beginPath(); g.arc(w * .28, h * .84, r, 0, 6.29); g.fill();
+    g.fillStyle = D('#3fbf6a'); g.beginPath(); g.arc(w * .72, h * .84, r, 0, 6.29); g.fill();
+    return;
+  }
+  const bx = w * .06, by = h * .34, bw = w * .88, bh = h * .26;
+  g.fillStyle = D('#f6f4fb', .95); g.beginPath(); g.roundRect(bx, by, bw, bh, w * .06); g.fill();
+  if (pulse > 0) { g.strokeStyle = D('#ffcf5a', pulse); g.lineWidth = w * .018; g.stroke(); }
+  g.fillStyle = D('#3fbf6a'); g.beginPath(); g.roundRect(bx + w * .05, by + h * .035, w * .12, w * .12, w * .03); g.fill();
+  g.fillStyle = '#fff'; g.beginPath(); g.arc(bx + w * .11, by + h * .035 + w * .06, w * .035, 0, 6.29); g.fill();
+  g.textAlign = 'left'; g.fillStyle = D('#1a1630'); g.font = `800 ${w * .1}px Poppins, sans-serif`; g.fillText('Kaan', bx + w * .22, by + h * .085);
+  heart(bx + w * .22 + g.measureText('Kaan').width + w * .09, by + h * .066, w * .04, D('#ff3a4a'));
+  g.fillStyle = D('#c0242e'); g.font = `700 ${w * .075}px Poppins, sans-serif`; g.fillText('3 cevapsız arama', bx + w * .06, by + h * .19);
+}
+export { phoneMissed };
+export function otopark(scene) {
+  const g = new THREE.Group(); scene.add(g); const L = new THREE.Group(); scene.add(L);
+  const X = OT.x;
+  const fl = new THREE.Mesh(new THREE.PlaneGeometry(9, 9), painted(tileFloorTex({ a: '#6c6a78', b: '#646270', line: '#44424e', rep: [9, 9] }))); fl.rotation.x = -Math.PI / 2; fl.position.set(X, 0, -1); g.add(fl);
+  plane(10, 3.2, flat('#7e7c8c'), X, 1.6, -4.6, 0, g);
+  box(10, .22, .04, flat('#d8b030'), X, .35, -4.56, g); for (let i = -4; i <= 4; i++) { const s = box(.5, .22, .045, flat('#22202c'), X + i * 1.1, .35, -4.55, g); s.rotation.z = 0; }
+  box(.55, 3.2, .55, flat('#8a8898'), X - 2.6, 1.6, -3.6, g); box(.57, .5, .57, flat('#d8b030'), X - 2.6, .25, -3.6, g);
+  const ceil = new THREE.Mesh(new THREE.PlaneGeometry(10, 9), flat('#46445a')); ceil.rotation.x = Math.PI / 2; ceil.position.set(X, 3.1, -1); g.add(ceil);
+  const tube = new THREE.Mesh(new THREE.BoxGeometry(1.6, .05, .14), new THREE.MeshBasicMaterial({ color: HDR(.95, 1.25, 1.5) })); tube.position.set(X + 1.6, 3.04, -2.6); tube.layers.set(1); g.add(tube);
+  glow(g, [X + 1.6, 3.0, -2.6], '#a8c4ff', 1.1, .45);
+  const cool = new THREE.PointLight('#9ab8ff', 1.1, 0, 1.3); cool.position.set(X + 1.6, 2.7, -2.2); L.add(cool);
+  // ---- arabanın arkası
+  const car = new THREE.Group(); car.position.set(X, 0, 0); g.add(car);
+  const paint = flat('#4a66a8'), dark = flat('#1c2440'), carpet = flat('#3a3846'), liner = flat('#6a6878');
+  box(1.7, .5, .08, paint, 0, .55, 0, car); box(1.78, .17, .22, flat('#5e6276'), 0, .3, .08, car);
+  for (const s of [-1, 1]) { box(.34, .14, .05, new THREE.MeshLambertMaterial({ color: '#c8303a', emissive: '#4a0a10' }), s * .66, .72, .05, car); box(.1, .26, 1.6, paint, s * .8, .91, -.8, car); }
+  { const pl = new THREE.Mesh(new THREE.PlaneGeometry(.52, .114), new THREE.MeshBasicMaterial({ map: plateTex(), color: HDR(.95, .93, .9) })); pl.layers.set(1); pl.position.set(0, .5, .06); car.add(pl); }
+  box(1.6, .8, .08, flat('#4a3c4e'), 0, 1.18, -1.65, car);                                // arka koltuk sırtı
+  { const sh = new THREE.Shape(); sh.moveTo(-.75, -.775); sh.lineTo(.75, -.775); sh.lineTo(.75, .775); sh.lineTo(-.75, .775); sh.closePath();
+    const hole = new THREE.Path(); hole.absarc(OT.well.x - OT.x, -(OT.well.z + .85), .36, 0, Math.PI * 2, true); sh.holes.push(hole);
+    const fm = new THREE.Mesh(new THREE.ExtrudeGeometry(sh, { depth: .04, bevelEnabled: false, curveSegments: 32 }), flat('#46445a'));
+    fm.rotation.x = -Math.PI / 2; fm.position.set(0, .75, -.85); car.add(fm); }                                // bagaj tabanı (kalıcı katman)
+  // stepne yuvası: yuvarlak çukur + lastik + jant
+  const wx = OT.well.x - X, wz = OT.well.z;
+  const wellWall = new THREE.Mesh(new THREE.CylinderGeometry(.36, .36, .22, 32, 1, true), new THREE.MeshLambertMaterial({ color: '#2a2834', side: THREE.DoubleSide })); wellWall.position.set(wx, .66, wz); car.add(wellWall);
+  const tyre = new THREE.Mesh(new THREE.TorusGeometry(.26, .095, 14, 36), flat('#454058')); tyre.rotation.x = Math.PI / 2; tyre.position.set(wx, .64, wz); car.add(tyre);
+  const hub = new THREE.Mesh(new THREE.CylinderGeometry(.2, .2, .03, 28), flat('#a4a8bc')); hub.position.set(wx, .61, wz); car.add(hub);
+  const hub2 = new THREE.Mesh(new THREE.CylinderGeometry(.06, .06, .035, 16), flat('#6a6e84')); hub2.position.set(wx, .62, wz); car.add(hub2);
+  // ikinci telefon: yuvanın içinde, ekranı yukarı
+  const phone = new THREE.Group(); phone.position.set(OT.well.x, .66, wz); phone.rotation.y = .5; scene.add(phone);
+  const pb = new THREE.Mesh(new THREE.BoxGeometry(.074, .012, .15), flat('#1e1c26')); phone.add(pb);
+  const [pc] = cv(360, 720), pTex = texOf(pc); phoneMissed(pc, { mode: 'off' });
+  const ps = new THREE.Mesh(new THREE.PlaneGeometry(.066, .138), new THREE.MeshBasicMaterial({ map: pTex, color: HDR(1.1, 1.1, 1.1) })); ps.rotation.x = -Math.PI / 2; ps.position.y = .0065; ps.layers.set(1); phone.add(ps);
+  const pglow = glow(scene, [OT.well.x, .74, wz], '#a8c4ff', .5, 0);
+  // bagaj tabanı kapağı (kaldırılan panel): menteşe ön kenarda
+  const panelPivot = new THREE.Group(); panelPivot.position.set(X, .81, -1.58); scene.add(panelPivot);
+  const panel = box(1.46, .045, 1.5, carpet, 0, 0, .75, panelPivot);
+  const handle = box(.2, .03, .06, flat('#c8c0b0'), .35, .03, 1.2, panelPivot);
+  // eşyalar (panelin üstünde): torba, mont, battaniye
+  const items = new THREE.Group(); items.position.set(X, .84, -.8); scene.add(items);
+  { const b = soft(.5, .3, .34, .06, flat('#5a5a7a')); b.position.set(-.45, .15, .1); items.add(b);
+    const m = soft(.55, .16, .4, .05, flat('#6a4a4a')); m.position.set(.0, .08, -.2); m.rotation.y = .2; items.add(m);
+    const k = soft(.6, .12, .38, .04, flat('#6a6a64')); k.position.set(-.1, .06, .3); items.add(k); }
+  // kapak: ön kenardaki menteşeden yukarı; iç yüzü (+z) gri döşeme
+  const lidPivot = new THREE.Group(); lidPivot.position.set(X, .97, -1.58); scene.add(lidPivot);
+  const lidMats = [paint, paint, paint, liner, paint, paint];
+  const lid = new THREE.Mesh(new THREE.BoxGeometry(1.64, .05, 1.65), lidMats); lid.position.set(0, 0, .825); lidPivot.add(lid);
+  // sıcak çalışma lambası: kapağın iç yüzüne kıskaçlı, kafesli
+  const lampG = new THREE.Group(); scene.add(lampG);
+  const cage = new THREE.Mesh(new THREE.CylinderGeometry(.05, .05, .24, 12, 1, true), new THREE.MeshBasicMaterial({ color: '#2a2630', wireframe: true })); cage.rotation.z = Math.PI / 2; lampG.add(cage);
+  const bulb = new THREE.Mesh(new THREE.SphereGeometry(.045, 12, 8), new THREE.MeshBasicMaterial({ color: HDR(2.4, 1.8, 1.0) })); bulb.layers.set(1); lampG.add(bulb);
+  const lampGlow = glow(scene, [0, 0, 0], '#ffc070', .9, .55);
+  const key = keySpot('#ffc890', 7.0, [X - .5, 2.4, 1.0], [X + .15, .7, -.6], 52 * DEG, { penumbra: .8 }); L.add(key); L.add(key.target);
+  const warm = new THREE.PointLight('#ffb878', 1.3, 0, 1.4); L.add(warm);
+  const hemi = new THREE.HemisphereLight('#8a96d8', '#3a3040', 1.2); L.add(hemi);
+  const fill = new THREE.PointLight('#ffd8b0', 2.2, 0, 1.3); fill.position.set(X + .2, 1.5, .5); L.add(fill);
+  const wl = new THREE.PointLight('#ffe0b8', 3.0, 0, 1.4); wl.position.set(OT.well.x + .1, 1.35, OT.well.z + .55); L.add(wl);
+  shadows(g);
+  const api = { g, L, key, phone, pc, pTex, pglow, items, panelPivot, lidPivot, lampG, lampGlow, warm, hemi, lidAngle: 0,
+    setLid(a) { lidPivot.rotation.x = -a * 1.26; const ang = -a * 1.26; lampG.position.set(X - .35, .97 + Math.sin(-ang) * 1.3, -1.58 + Math.cos(-ang) * 1.3 - .08); lampGlow.position.copy(lampG.position); warm.position.copy(lampG.position).add(V(0, -.15, .4)); },
+    setPanel(k) { panelPivot.rotation.x = -k * 1.75; },
+    setScreen(o) { phoneMissed(pc, o); pTex.needsUpdate = true; } };
+  api.setLid(0); api.setPanel(0);
+  return api;
+}
