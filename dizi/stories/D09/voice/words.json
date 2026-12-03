@@ -1,0 +1,714 @@
+{
+ "words": [
+  {
+   "word": "Nihat",
+   "start": 0.25,
+   "end": 0.57,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "duştayken",
+   "start": 0.57,
+   "end": 1.33,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "yedek",
+   "start": 1.33,
+   "end": 1.75,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "anahtarı",
+   "start": 1.75,
+   "end": 2.23,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "aldım.",
+   "start": 2.23,
+   "end": 2.63,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "Otoparka",
+   "start": 3.146,
+   "end": 3.806,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "indim,",
+   "start": 3.806,
+   "end": 4.246,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "arabanın",
+   "start": 4.406,
+   "end": 4.886,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "bagajını",
+   "start": 4.886,
+   "end": 5.346,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "açtım.",
+   "start": 5.346,
+   "end": 5.726,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "Bir",
+   "start": 6.313,
+   "end": 6.413,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "torba,",
+   "start": 6.413,
+   "end": 7.013,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "bir",
+   "start": 7.333,
+   "end": 7.453,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "mont,",
+   "start": 7.453,
+   "end": 7.813,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "katlanmış",
+   "start": 8.113,
+   "end": 8.753,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "bir",
+   "start": 8.753,
+   "end": 8.893,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "battaniye.",
+   "start": 8.893,
+   "end": 9.613,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "Bagaj",
+   "start": 10.192,
+   "end": 10.584,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "zemini",
+   "start": 10.584,
+   "end": 11.054,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "fazla",
+   "start": 11.054,
+   "end": 11.446,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "yüksek",
+   "start": 11.446,
+   "end": 11.917,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "duruyordu.",
+   "start": 11.917,
+   "end": 12.622,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "Kaldırdım.",
+   "start": 13.022,
+   "end": 13.922,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "Altında",
+   "start": 13.922,
+   "end": 14.522,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "yedek",
+   "start": 14.522,
+   "end": 14.902,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "lastik",
+   "start": 14.902,
+   "end": 15.322,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "vardı.",
+   "start": 15.322,
+   "end": 15.502,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "Lastiğin",
+   "start": 16.427,
+   "end": 17.047,
+   "line": "L06",
+   "kim": "ic"
+  },
+  {
+   "word": "tam",
+   "start": 17.047,
+   "end": 17.247,
+   "line": "L06",
+   "kim": "ic"
+  },
+  {
+   "word": "ortasında",
+   "start": 17.247,
+   "end": 17.927,
+   "line": "L06",
+   "kim": "ic"
+  },
+  {
+   "word": "bir",
+   "start": 17.927,
+   "end": 18.147,
+   "line": "L06",
+   "kim": "ic"
+  },
+  {
+   "word": "şey",
+   "start": 18.147,
+   "end": 18.407,
+   "line": "L06",
+   "kim": "ic"
+  },
+  {
+   "word": "parlıyordu.",
+   "start": 18.407,
+   "end": 19.067,
+   "line": "L06",
+   "kim": "ic"
+  },
+  {
+   "word": "Bir",
+   "start": 19.884,
+   "end": 20.004,
+   "line": "L07",
+   "kim": "ic"
+  },
+  {
+   "word": "telefon.",
+   "start": 20.004,
+   "end": 20.444,
+   "line": "L07",
+   "kim": "ic"
+  },
+  {
+   "word": "Benim",
+   "start": 20.904,
+   "end": 21.364,
+   "line": "L07",
+   "kim": "ic"
+  },
+  {
+   "word": "hiç",
+   "start": 21.364,
+   "end": 21.684,
+   "line": "L07",
+   "kim": "ic"
+  },
+  {
+   "word": "görmediğim",
+   "start": 21.684,
+   "end": 22.404,
+   "line": "L07",
+   "kim": "ic"
+  },
+  {
+   "word": "bir",
+   "start": 22.404,
+   "end": 22.524,
+   "line": "L07",
+   "kim": "ic"
+  },
+  {
+   "word": "telefon.",
+   "start": 22.524,
+   "end": 22.884,
+   "line": "L07",
+   "kim": "ic"
+  },
+  {
+   "word": "İkinci",
+   "start": 23.619,
+   "end": 24.019,
+   "line": "L08",
+   "kim": "ayca"
+  },
+  {
+   "word": "telefon",
+   "start": 24.019,
+   "end": 24.399,
+   "line": "L08",
+   "kim": "ayca"
+  },
+  {
+   "word": "mu,",
+   "start": 24.399,
+   "end": 24.719,
+   "line": "L08",
+   "kim": "ayca"
+  },
+  {
+   "word": "Nihat?",
+   "start": 24.719,
+   "end": 25.219,
+   "line": "L08",
+   "kim": "ayca"
+  },
+  {
+   "word": "Ekran",
+   "start": 25.658,
+   "end": 26.058,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "yandı.",
+   "start": 26.058,
+   "end": 26.938,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "Kilit",
+   "start": 27.118,
+   "end": 27.438,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "ekranında",
+   "start": 27.438,
+   "end": 27.938,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "bir",
+   "start": 27.938,
+   "end": 28.078,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "isim",
+   "start": 28.078,
+   "end": 28.478,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "vardı.",
+   "start": 28.478,
+   "end": 28.698,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "Kaan.",
+   "start": 29.473,
+   "end": 30.133,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "Yanında",
+   "start": 30.133,
+   "end": 30.913,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "kırmızı",
+   "start": 30.913,
+   "end": 31.453,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "bir",
+   "start": 31.453,
+   "end": 31.513,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "kalp.",
+   "start": 31.513,
+   "end": 31.913,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "Üç",
+   "start": 32.591,
+   "end": 32.751,
+   "line": "L11",
+   "kim": "ic"
+  },
+  {
+   "word": "cevapsız",
+   "start": 32.751,
+   "end": 33.411,
+   "line": "L11",
+   "kim": "ic"
+  },
+  {
+   "word": "arama.",
+   "start": 33.411,
+   "end": 33.731,
+   "line": "L11",
+   "kim": "ic"
+  },
+  {
+   "word": "O",
+   "start": 34.351,
+   "end": 34.471,
+   "line": "L12",
+   "kim": "ic"
+  },
+  {
+   "word": "gün",
+   "start": 34.471,
+   "end": 34.671,
+   "line": "L12",
+   "kim": "ic"
+  },
+  {
+   "word": "Kaan'ı",
+   "start": 34.671,
+   "end": 35.191,
+   "line": "L12",
+   "kim": "ic"
+  },
+  {
+   "word": "aradığımda",
+   "start": 35.191,
+   "end": 35.831,
+   "line": "L12",
+   "kim": "ic"
+  },
+  {
+   "word": "telefonu",
+   "start": 35.831,
+   "end": 36.531,
+   "line": "L12",
+   "kim": "ic"
+  },
+  {
+   "word": "bir",
+   "start": 36.531,
+   "end": 36.591,
+   "line": "L12",
+   "kim": "ic"
+  },
+  {
+   "word": "kadın",
+   "start": 36.591,
+   "end": 36.871,
+   "line": "L12",
+   "kim": "ic"
+  },
+  {
+   "word": "açmıştı.",
+   "start": 36.871,
+   "end": 37.531,
+   "line": "L12",
+   "kim": "ic"
+  },
+  {
+   "word": "Kaan",
+   "start": 38.367,
+   "end": 38.767,
+   "line": "L13",
+   "kim": "ic"
+  },
+  {
+   "word": "dediği",
+   "start": 38.767,
+   "end": 39.167,
+   "line": "L13",
+   "kim": "ic"
+  },
+  {
+   "word": "kişi,",
+   "start": 39.167,
+   "end": 39.447,
+   "line": "L13",
+   "kim": "ic"
+  },
+  {
+   "word": "bir",
+   "start": 39.447,
+   "end": 39.887,
+   "line": "L13",
+   "kim": "ic"
+  },
+  {
+   "word": "kadın",
+   "start": 39.887,
+   "end": 40.187,
+   "line": "L13",
+   "kim": "ic"
+  },
+  {
+   "word": "olabilir",
+   "start": 40.187,
+   "end": 40.567,
+   "line": "L13",
+   "kim": "ic"
+  },
+  {
+   "word": "miydi?",
+   "start": 40.567,
+   "end": 41.067,
+   "line": "L13",
+   "kim": "ic"
+  },
+  {
+   "word": "Ekran",
+   "start": 41.895,
+   "end": 42.275,
+   "line": "L14",
+   "kim": "ic"
+  },
+  {
+   "word": "bir",
+   "start": 42.275,
+   "end": 42.435,
+   "line": "L14",
+   "kim": "ic"
+  },
+  {
+   "word": "kez",
+   "start": 42.435,
+   "end": 42.735,
+   "line": "L14",
+   "kim": "ic"
+  },
+  {
+   "word": "daha",
+   "start": 42.735,
+   "end": 42.895,
+   "line": "L14",
+   "kim": "ic"
+  },
+  {
+   "word": "yandı.",
+   "start": 42.895,
+   "end": 43.815,
+   "line": "L14",
+   "kim": "ic"
+  },
+  {
+   "word": "Dördüncü",
+   "start": 43.915,
+   "end": 44.475,
+   "line": "L14",
+   "kim": "ic"
+  },
+  {
+   "word": "arama",
+   "start": 44.475,
+   "end": 44.795,
+   "line": "L14",
+   "kim": "ic"
+  },
+  {
+   "word": "geliyordu.",
+   "start": 44.795,
+   "end": 45.275,
+   "line": "L14",
+   "kim": "ic"
+  },
+  {
+   "word": "Açsam",
+   "start": 46.26,
+   "end": 46.74,
+   "line": "L15",
+   "kim": "ic"
+  },
+  {
+   "word": "mı,",
+   "start": 46.74,
+   "end": 47.06,
+   "line": "L15",
+   "kim": "ic"
+  },
+  {
+   "word": "açmasam",
+   "start": 47.06,
+   "end": 47.967,
+   "line": "L15",
+   "kim": "ic"
+  },
+  {
+   "word": "mı?",
+   "start": 47.967,
+   "end": 48.226,
+   "line": "L15",
+   "kim": "ic"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "kim": "ic",
+   "start": 0.25,
+   "end": 2.746,
+   "text": "Nihat duştayken yedek anahtarı aldım."
+  },
+  {
+   "id": "L02",
+   "kim": "ic",
+   "start": 3.146,
+   "end": 5.913,
+   "text": "Otoparka indim, arabanın bagajını açtım."
+  },
+  {
+   "id": "L03",
+   "kim": "ic",
+   "start": 6.313,
+   "end": 9.742,
+   "text": "Bir torba, bir mont, katlanmış bir battaniye."
+  },
+  {
+   "id": "L04",
+   "kim": "ic",
+   "start": 10.192,
+   "end": 12.622,
+   "text": "Bagaj zemini fazla yüksek duruyordu."
+  },
+  {
+   "id": "L05",
+   "kim": "ic",
+   "start": 13.022,
+   "end": 15.927,
+   "text": "Kaldırdım. Altında yedek lastik vardı."
+  },
+  {
+   "id": "L06",
+   "kim": "ic",
+   "start": 16.427,
+   "end": 19.384,
+   "text": "Lastiğin tam ortasında bir şey parlıyordu."
+  },
+  {
+   "id": "L07",
+   "kim": "ic",
+   "start": 19.884,
+   "end": 23.219,
+   "text": "Bir telefon. Benim hiç görmediğim bir telefon."
+  },
+  {
+   "id": "L08",
+   "kim": "ayca",
+   "start": 23.619,
+   "end": 25.258,
+   "text": "İkinci telefon mu, Nihat?"
+  },
+  {
+   "id": "L09",
+   "kim": "ic",
+   "start": 25.658,
+   "end": 29.023,
+   "text": "Ekran yandı. Kilit ekranında bir isim vardı."
+  },
+  {
+   "id": "L10",
+   "kim": "ic",
+   "start": 29.473,
+   "end": 32.091,
+   "text": "Kaan. Yanında kırmızı bir kalp."
+  },
+  {
+   "id": "L11",
+   "kim": "ic",
+   "start": 32.591,
+   "end": 33.901,
+   "text": "Üç cevapsız arama."
+  },
+  {
+   "id": "L12",
+   "kim": "ic",
+   "start": 34.351,
+   "end": 37.867,
+   "text": "O gün Kaan'ı aradığımda telefonu bir kadın açmıştı."
+  },
+  {
+   "id": "L13",
+   "kim": "ic",
+   "start": 38.367,
+   "end": 41.395,
+   "text": "Kaan dediği kişi, bir kadın olabilir miydi?"
+  },
+  {
+   "id": "L14",
+   "kim": "ic",
+   "start": 41.895,
+   "end": 45.46,
+   "text": "Ekran bir kez daha yandı. Dördüncü arama geliyordu."
+  },
+  {
+   "id": "L15",
+   "kim": "ic",
+   "start": 46.26,
+   "end": 48.226,
+   "text": "Açsam mı, açmasam mı?"
+  }
+ ],
+ "dur": 48.626
+}
