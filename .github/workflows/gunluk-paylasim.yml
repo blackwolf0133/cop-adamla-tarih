@@ -27,6 +27,8 @@ jobs:
       git: ${{ steps.k.outputs.git }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # sıradaki çalışma bekleyince eski commit'i değil, en güncel kaydı görsün (çift paylaşım önlemi)
       - id: k
         env:
           FORCE: ${{ inputs.sadece_video && '1' || '' }}
@@ -42,6 +44,8 @@ jobs:
       skip: ${{ steps.uret.outputs.skip }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # sıradaki çalışma bekleyince eski commit'i değil, en güncel kaydı görsün (çift paylaşım önlemi)
 
       - uses: actions/setup-python@v5
         with:
@@ -178,6 +182,8 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # sıradaki çalışma bekleyince eski commit'i değil, en güncel kaydı görsün (çift paylaşım önlemi)
 
       - uses: actions/setup-python@v5
         with:
