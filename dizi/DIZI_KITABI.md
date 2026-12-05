@@ -5,7 +5,7 @@ Kanal: @cizgidendizi.tr (Instagram, eski @copadamlatarih). Her akşam **20.00**'
 yalnızca yapı dersi; hikâye, karakter, metin ASLA kopyalanmaz). Görsel motor: yumurta-stili (MIT, dizi/engine).
 
 ## Hikâye
-Ayça (34) ile Nihat (38) on iki yıllık evli. Ayça kocasının onu aldattığından şüpheleniyor; her bölüm bir ipucu bulur.
+Ayça (34) ile Nihat (38) on iki yıllık evli. Ayça kocasının onu aldattığını D10'da kesin anlar; bundan sonrası "ne yapacak?" hikâyesidir (aşağıdaki tempo kurallarına bak).
 Nihat gerçekten çapkın ama ustaca yalan söyler. Her bölüm "acaba mı?" duygusuyla, bir sonrakini bekletecek bir merakla biter.
 Anlatım: **Ayça'nın iç sesi** (sakin, alçak, düşünür gibi). Yüksek sesle söylenen satırlar ayrı (karakterin ağzı oynar).
 Ton: gerilim + hüzün + ara ara ince ironi. Müstehcenlik, şiddet, küfür YOK; aldatma ima edilir, gösterilmez.
@@ -30,8 +30,20 @@ Ton: gerilim + hüzün + ara ara ince ironi. Müstehcenlik, şiddet, küfür YOK
 | D08 | Asansör | Komşu Selin asansörde; bileğinde O bilezik. | Selin gülümser: "Nihat Bey çok kibar biri." |
 | D09 | Stepne | Arabanın stepne yuvasında ikinci telefon. | Ekranda: "Kaan ❤️ – 3 cevapsız arama" |
 | D10 | Ayça Cevap Verir | İkinci telefon çalar, Ayça açar, susar. | Karşıdaki ses: "Nihat? Karın biliyor mu?" |
-| D11 | Derya | Ayça her şeyi Derya'ya anlatır; Derya'nın tepkisi tuhaf. | Derya'nın telefonunda da "Kaan" diye bir kayıt… |
-| D12 | Sezon finali: Aynı Yer | Ayça "aynı yere" gider. | Kapıyı açan kişi… (2. sezon) |
+| D11 | Derya | Ayça pes etmez, ilk kez PLAN yapar: her şeyi Derya'ya anlatır; Derya'nın tepkisi fazla sakin. | Derya'nın telefonunda da "Kaan" diye bir kayıt… |
+| D12 | Tuzak | Ayça Derya'ya hiçbir şey söylemeden ikinci telefondan Nihat'a mesaj atar: "Yarın aynı yerde mi?" Cevap iki dakikada gelir, saati ve yeri verir. Ayça sakin, sesli not ve fotoğraf için hazırlanır. | Gelen yer: sahildeki Dalga Kafe… ama Derya da "bugün çıkamıyorum" diye yalan söyler. |
+| D13 | Aynı Yer | Ayça kafeye Nihat'tan ÖNCE varır, arka masaya oturur. Gelen Nihat DEĞİL, Selin ve Derya'dır; ikisi birbirini tanıyor. Ayça konuşmalarını kaydeder. | Selin: "Ayça'ya söylemeyecek misin?" Derya: "Önce Nihat'ın bitirmesi lazım." |
+| D14 | Kayıt | Ters köşe: asıl planlayan Nihat değil; Derya Nihat'ı kullanıyor (eski borç / kıskançlık), Selin sadece alet. Nihat'ın çapkınlığı gerçek ama Derya onu daha da sıkıştırıp Ayça'yı yalnız bırakmayı planlamış. Ayça kaydı dinler, titrer ama KARARLIDIR. | Nihat kapıdan girer: "Ayça, konuşmamız lazım." |
+| D15 | Yüzleşme | Ayça masaya kayıtları, fişi, bileziği, ikinci telefonu sırayla koyar. Nihat yalan söyleyemez. Ayça kimseye bağırmaz; kendi şartını söyler. | Nihat: "Peki ya sen? Sen de hiçbir şey söylemedin…" |
+| D16 | Sezon finali: Yeni Sayfa | Ayça kendi hayatını seçer (evden ayrılır, kendi işini kurar, Derya ile bağını koparır). Nihat'ın son hamlesi. | Ayça'nın kapısını çalan biri: "2. sezon". |
+
+### Hikâye temposu kuralları (5 Aralık: kullanıcı geri bildirimi — "dizi sıkmaya başladı")
+- Ayça artık "şüphelenen kadın" DEĞİL, **hamle yapan kadındır**. Bir ipucu bulup üzülerek bölümü bitirmek yok; her bölümde Ayça akıllıca bir şey YAPAR (planlar, kaydeder, ters köşeye yatırır, sessizce kanıt toplar, rol yapar).
+- Her bölüm bir önceki bölümün meraklı sonunu İLK 10 SANİYEDE cevaplar, sonra yeni bilgi verir (yeni kişi, yeni gerçek, yeni plan). Aynı soruyu iki bölüm üst üste sürükleme; "acaba mı?" döngüsü bitti, yerini "ne yapacak?" aldı.
+- Ayça zekidir: duygusunu belli etmez, Nihat'ı ve Derya'yı kendi oyunlarında yener. Ağlama sahnesi bölümde en fazla bir cümle.
+- Nihat'ın yalanları artık işlemez: her yalanı Ayça bir kanıtla çürütür (ama hemen yüzüne vurmaz).
+- Aynı bilgiyi (Kaan, telefon, bilezik, kırmızı palto) tekrar anlatma; yalnızca 1 cümlelik hatırlatma.
+- Son merak her bölümde BAMBAŞKA türden olsun (kişi / mekân / mesaj / ses / ters köşe), hep "telefon ekranı" olmasın.
 
 ## Bölüm üretim kuralları
 Klasör: `dizi/stories/Dxx/` (D01 örnek: story.js, voice/satirlar.json, bolum.json, SCRIPT.md).
