@@ -21,6 +21,6 @@ Tempo kuralı: Ayça hamle yapar (kapatır, numarayı fotoğraflar, telefonu yer
 | | (Derya) Acele etme. Numarayı bana ver. | Derya elini uzatır |
 | | Vermedim. Bu sakinlik tuhafıma gitti. | Ayça, bilmiş gülümseme |
 | Son | Tam o sırada Derya'nın telefonu titredi. | Yüksek açı ikili, telefon titrer |
-| | Ekranda tek bir isim vardı. Kaan. | Ekran yakın: "Kaan arıyor…" (kalpsiz) |
+| | Ekranda Kaan yazıyordu. | Ekran yakın: "Kaan arıyor…" (kalpsiz) |
 | | Derya telefonu hemen ters çevirdi. | Derya telefonu çevirir, zoraki sırıtış |
 | | En yakın arkadaşım... Kaan'ı nereden tanıyordu? | Ayça'nın yüzü; son kart: 12. bölüm |

@@ -128,7 +128,7 @@ export async function setup(ctx) {
   for (const id of ['L06', 'L07', 'L08', 'L10', 'L11', 'L12', 'L13', 'L14', 'L15']) cue(Lb(id) - .1, 'whoosh');
   cue(Wd('L09', 4), 'vurgu');
   cue(Wd('L13', 4), 'titresim', { dur: Le('L14') + .2 - Wd('L13', 4) });
-  cue(Wd('L14', 5), 'vurgu');
+  cue(Wd('L14', 1), 'vurgu');
   cue(Wd('L15', 2), 'kumas');
   cue(Lb('L16') - .15, 'whoosh'); cue(Lb('L16'), 'kalp', { dur: Le('L16') - Lb('L16') + .4 });
   cue(Le('L16') + .3, 'vurgu'); cue(DUR - END, 'son', { dur: END });
