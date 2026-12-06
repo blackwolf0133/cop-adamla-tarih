@@ -6,4 +6,6 @@ export const LOOK = {
   nihat: { id: 'nihat', hairStyle: 'slick', hair: '#1f1a22', sideburns: true, cloth: '#8a2a3a', clothDark: '#5a1626', chain: true, height: 1.78, headW: 282, headH: 262 },
   // Selin: alt kat komşusu (Daire 3), kısa sarı bob saç, kırmızı elbise, kirpik, allık; kokusu vanilya
   selin: { id: 'selin', hairStyle: 'bob', hair: '#e8c25a', part: 1, lashes: true, blush: true, cloth: '#c8303a', clothDark: '#86182a', collar: false, height: 1.66, headW: 262, headH: 248 },
+  // Derya: Ayça'nın en yakın arkadaşı (on beş yıllık); koyu kıvırcık saç (bob, koyu), sarı kazak, kirpik; sakin, fazla sakin
+  derya: { id: 'derya', hairStyle: 'bob', hair: '#1a1418', part: 1, lashes: true, cloth: '#e0b23a', clothDark: '#9a7418', collar: true, height: 1.62, headW: 274, headH: 254 },
 };

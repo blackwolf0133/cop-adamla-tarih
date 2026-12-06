@@ -1,4 +1,4 @@
-// ev.js — Ayça ile Nihat'ın evi: bölümlerin ortak setleri (yatak odası, antre, salon penceresi, merdiven, sahil kafe, asansör).
+// ev.js — Ayça ile Nihat'ın evi: bölümlerin ortak setleri (yatak odası, antre, salon penceresi, merdiven, sahil kafe, asansör, otopark, mutfak).
 // Kurallar (yumurta-stili): her sette görünen BİR ana ışık, sıcak-soğuk karşıtlığı, gerçek gölgeler, büyük duvarlarda desen,
 // hiçbir yüzey başka bir yüzeyle aynı düzlemde değil (titreme), saf siyah yok.
 import * as THREE from 'three';
@@ -743,4 +743,101 @@ export function otopark(scene) {
     setScreen(o) { phoneMissed(pc, o); pTex.needsUpdate = true; } };
   api.setLid(0); api.setPanel(0);
   return api;
+}
+
+// ---------------------------------------------------------------- MUTFAK (x ≈ 700), akşamüstü, D11 "Derya"
+// Ayça'nın mutfağı: arka duvar boyunca tezgâh + üst dolaplar, sağ arkada pencere (akşam şehri, soğuk), solda buzdolabı.
+// Önde bir ada tezgâh (üstü y = MT.top): karakterler adanın ARKASINDA durur, kamera önden bakar. Adanın üstünde iki çay bardağı,
+// kurabiye tabağı ve Derya'nın telefonu (ekranı yukarı; story ekranı kendi çizer: api.pc / api.pTex).
+// Ana ışık: adanın üstünde sarkan sıcak sarkıt lamba (görünür). Soğuk karşıt: pencereden akşam mavisi.
+export const MT = { x: 700, top: .91, ayca: V(700.45, 0, -1.12), derya: V(699.52, 0, -1.1), phone: V(699.6, .918, -.42),
+  glassA: V(700.72, .91, -.55), glassD: V(699.9, .91, -.56), lamp: V(700, 1.98, -.55) };
+function backsplashTex() {
+  const [c, g] = cv(512, 256); g.fillStyle = D('#eef0f2'); g.fillRect(0, 0, 512, 256);
+  const s = 64;
+  for (let y = 0; y < 256; y += s) for (let x = 0; x < 512; x += s) {
+    g.fillStyle = D((x / s + y / s) % 2 ? '#e4ecf4' : '#f4f2ec'); g.fillRect(x + 2, y + 2, s - 4, s - 4);
+    g.strokeStyle = D('#3a7aa8'); g.lineWidth = 4; g.beginPath(); g.arc(x + s / 2, y + s / 2, 14, 0, 6.29); g.stroke();
+    g.fillStyle = D('#3a7aa8'); for (const [dx, dy] of [[0, -22], [22, 0], [0, 22], [-22, 0]]) { g.beginPath(); g.arc(x + s / 2 + dx, y + s / 2 + dy, 4, 0, 6.29); g.fill(); }
+  }
+  g.strokeStyle = D('#a8b0bc'); g.lineWidth = 3; for (let x = 0; x <= 512; x += s) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, 256); g.stroke(); } for (let y = 0; y <= 256; y += s) { g.beginPath(); g.moveTo(0, y); g.lineTo(512, y); g.stroke(); }
+  return texOf(c, [3, 1]);
+}
+export function mutfak(scene) {
+  const g = new THREE.Group(); scene.add(g); const L = new THREE.Group(); scene.add(L);
+  const X = MT.x;
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(8, 7), painted(tileFloorTex({ a: '#d8c4a4', b: '#b88a6a', line: '#7a5a44', rep: [6, 5] }))); floor.rotation.x = -Math.PI / 2; floor.position.set(X, 0, -.5); g.add(floor);
+  // duvarlar: arka (pencere sağda), sol, sağ; üst kısım desenli duvar kâğıdı
+  const wp = wallpaperTex({ base: '#9ec2a8', motif: '#b8d6bf', line: '#5a8a6a', rep: [1 / .85, 1 / .85], seed: 71 });
+  const back = holedWall(8, 2.8, [1.1, 1.0, 2.3, 2.3], painted(wp)); back.position.set(X, 0, -2.4); g.add(back);
+  plane(7, 2.8, painted(wallpaperTex({ base: '#9ec2a8', motif: '#b8d6bf', line: '#5a8a6a', rep: [1 / .85, 1 / .85], seed: 72 })), X - 3.2, 1.4, -.5, Math.PI / 2, g);
+  plane(7, 2.8, painted(wp), X + 3.2, 1.4, -.5, -Math.PI / 2, g);
+  // tezgâh arası fayans (duvardan önde), arka tezgâh (dolaplar + üst tabla), üst dolaplar
+  plane(3.0, .6, painted(backsplashTex()), X - 1.0, 1.22, -2.37, 0, g);
+  const cab = flat('#e8dcc4'), cabD = flat('#c8b89a'), knob = flat('#c9a64a');
+  box(3.1, .86, .6, cab, X - 1.0, .43, -2.08, g);
+  box(3.2, .05, .66, flat('#5a4a5a'), X - 1.0, .885, -2.06, g);
+  for (let i = 0; i < 5; i++) { const cx = X - 2.25 + i * .62; box(.56, .7, .02, cabD, cx, .42, -1.77, g); box(.12, .025, .03, knob, cx, .7, -1.755, g); }
+  box(2.4, .72, .36, cab, X - 1.25, 2.02, -2.2, g);
+  for (let i = 0; i < 4; i++) { const cx = X - 2.15 + i * .6; box(.54, .64, .02, cabD, cx, 2.02, -2.01, g); box(.025, .12, .03, knob, cx + .2, 1.8, -1.995, g); }
+  // ocak üstündeki çaydanlık (iki katlı) — tezgâhın üstünde, solda
+  { const k = new THREE.Mesh(new THREE.CylinderGeometry(.12, .14, .2, 20), flat('#d84a3a')); k.position.set(X - 1.7, 1.01, -2.05); g.add(k);
+    const k2 = new THREE.Mesh(new THREE.CylinderGeometry(.08, .1, .14, 18), flat('#d84a3a')); k2.position.set(X - 1.7, 1.18, -2.05); g.add(k2);
+    const kl = new THREE.Mesh(new THREE.SphereGeometry(.025, 10, 8), flat('#2a2632')); kl.position.set(X - 1.7, 1.27, -2.05); g.add(kl); }
+  // saksıda fesleğen (tezgâhın sağ ucu)
+  { const p = new THREE.Mesh(new THREE.CylinderGeometry(.08, .06, .14, 14), flat('#c86a3a')); p.position.set(X + .35, .98, -2.1); g.add(p);
+    for (let i = 0; i < 7; i++) { const l = new THREE.Mesh(new THREE.SphereGeometry(.07, 10, 8), flat(i % 2 ? '#4f9a5a' : '#3a7a4a')); l.scale.set(.8, 1.1, .8); l.position.set(X + .35 + Math.cos(i) * .06, 1.1 + (i % 3) * .05, -2.1 + Math.sin(i) * .05); g.add(l); } }
+  // buzdolabı (solda)
+  box(.78, 1.95, .66, flat('#b9cbe0'), X - 2.85, .975, -1.95, g); box(.03, .4, .03, flat('#e8eef6'), X - 2.5, 1.3, -1.61, g);
+  box(.78, .02, .02, flat('#8a9ab4'), X - 2.85, 1.25, -1.615, g);
+  // pencere: kasa, cam arkası akşam şehri, perde
+  const winM = flat('#f2eef6');
+  box(1.32, .08, .14, winM, X + 1.7, .97, -2.35, g); box(1.32, .08, .1, winM, X + 1.7, 2.33, -2.37, g);
+  for (const x of [X + 1.08, X + 2.32]) box(.08, 1.4, .1, winM, x, 1.65, -2.37, g);
+  box(.04, 1.3, .04, winM, X + 1.7, 1.65, -2.4, g);
+  const camHold = [X, 1.5, 2.2];
+  const vis = new THREE.Mesh(new THREE.PlaneGeometry(1.4, 1.5), vistaMat(nightCityTex(), { yaw: Math.atan2(X + 1.7 - camHold[0], -2.7 - camHold[2]) + Math.PI, az: 70 * DEG, el: [-12 * DEG, 30 * DEG], gain: 1.2 }));
+  vis.position.set(X + 1.7, 1.65, -2.6); g.add(vis);
+  const curt = new THREE.Mesh(new THREE.PlaneGeometry(.45, 1.6, 8, 1), painted(curtainTex('#c8605a'))); curt.position.set(X + 2.55, 1.6, -2.3); g.add(curt);
+  { const pos = curt.geometry.attributes.position; for (let i = 0; i < pos.count; i++) pos.setZ(i, Math.sin(pos.getX(i) * 40) * .025); curt.geometry.computeVertexNormals(); }
+  // ada tezgâh: gövde (koyu yeşil, panelli), tabla (açık, gövdeden taşar)
+  const isl = flat('#5a8a78');
+  box(1.9, .86, .62, isl, X, .43, -.47, g);
+  for (const dx of [-.62, 0, .62]) box(.56, .66, .02, flat('#4f7f6e'), X + dx, .45, -.15, g);
+  box(2.04, .05, .76, flat('#a89478'), X, MT.top - .025, -.47, g);
+  box(2.06, .02, .78, flat('#c9bca4'), X, MT.top - .055, -.47, g);
+  // kurabiye tabağı
+  { const pl = new THREE.Mesh(new THREE.CylinderGeometry(.13, .11, .018, 24), flat('#f4f0ea')); pl.position.set(X + .02, MT.top + .009, -.36); g.add(pl);
+    for (let i = 0; i < 5; i++) { const ck = new THREE.Mesh(new THREE.CylinderGeometry(.035, .035, .014, 14), flat('#c8904a')); ck.position.set(X + .02 + Math.cos(i * 1.26) * .06, MT.top + .026 + (i % 2) * .006, -.36 + Math.sin(i * 1.26) * .06); ck.rotation.x = (i % 2 ? .15 : -.1); g.add(ck); } }
+  // çay bardakları (ince belli) + tabaklar: story taşır (api.glasses)
+  const glasses = [MT.glassA, MT.glassD].map(p => {
+    const gg = new THREE.Group(); gg.position.copy(p); g.add(gg);
+    const sau = new THREE.Mesh(new THREE.CylinderGeometry(.055, .045, .01, 20), flat('#f2f0f4')); sau.position.y = .005; gg.add(sau);
+    const prof = [[0, .01], [.022, .01], [.026, .03], [.019, .055], [.025, .085], [.028, .1]].map(([r, y]) => new THREE.Vector2(r, y));
+    const tea = new THREE.Mesh(new THREE.LatheGeometry(prof.slice(0, 5), 20), new THREE.MeshLambertMaterial({ color: '#b8401e', emissive: '#4a1206' })); tea.scale.setScalar(.96); gg.add(tea);
+    const gl = new THREE.Mesh(new THREE.LatheGeometry(prof, 20), new THREE.MeshLambertMaterial({ color: '#e8f0ff', transparent: true, opacity: .35, side: THREE.DoubleSide, depthWrite: false })); gl.userData.noShadow = true; gg.add(gl);
+    return gg;
+  });
+  // Derya'nın telefonu: adanın üstünde, ekranı yukarı
+  const phone = new THREE.Group(); phone.position.copy(MT.phone); phone.rotation.y = -.35; scene.add(phone);
+  const pbody = new THREE.Mesh(new THREE.BoxGeometry(.076, .012, .155), flat('#e8c8b8')); phone.add(pbody);         // pembe kılıf
+  const back2 = new THREE.Mesh(new THREE.BoxGeometry(.07, .002, .148), flat('#2a2632')); back2.position.y = -.0065; phone.add(back2);
+  const [pc] = cv(360, 720), pTex = texOf(pc); { const q = pc.getContext('2d'); q.fillStyle = '#0c0b12'; q.fillRect(0, 0, 360, 720); }
+  const ps = new THREE.Mesh(new THREE.PlaneGeometry(.068, .142), new THREE.MeshBasicMaterial({ map: pTex, color: HDR(.95, .95, .95) })); ps.rotation.x = -Math.PI / 2; ps.position.y = .0065; ps.layers.set(1); phone.add(ps);
+  const pglow = glow(scene, [MT.phone.x, MT.phone.y + .05, MT.phone.z], '#a8c4ff', .35, 0);
+  // sarkıt lamba (ANA IŞIK): tavandan kablo, sıcak kubbe, içi parlak
+  const lp = MT.lamp;
+  const cord = new THREE.Mesh(new THREE.CylinderGeometry(.006, .006, .8, 6), flat('#2a2632')); cord.position.set(lp.x, lp.y + .5, lp.z); g.add(cord);
+  const shadeM = flat('#d8a03a', { side: THREE.DoubleSide });
+  const dome = new THREE.Mesh(new THREE.SphereGeometry(.2, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2), shadeM); dome.position.set(lp.x, lp.y, lp.z); dome.userData.noShadow = true; g.add(dome);
+  const inner = new THREE.Mesh(new THREE.CircleGeometry(.19, 24), new THREE.MeshBasicMaterial({ color: HDR(2.2, 1.7, 1.0) })); inner.rotation.x = Math.PI / 2; inner.position.set(lp.x, lp.y + .002, lp.z); inner.layers.set(1); g.add(inner);
+  glow(g, [lp.x, lp.y - .05, lp.z], '#ffc070', 1.0, .6);
+  const key = keySpot('#ffc890', 4.2, [lp.x, lp.y - .05, lp.z + .1], [X + .05, .9, -1.0], 64 * DEG, { penumbra: .75 }); L.add(key); L.add(key.target);
+  // dolgu: pencereden soğuk akşam, gökyüzü; önden zayıf sıcak (yüzler için)
+  const win = new THREE.PointLight('#8fa8ff', 2.0, 0, 1.3); win.position.set(X + 1.7, 1.7, -1.8); L.add(win);
+  const hemi = new THREE.HemisphereLight('#8a9ad8', '#4a3a40', 1.0); L.add(hemi);
+  const front = new THREE.PointLight('#ffd8b0', 1.6, 0, 1.5); front.position.set(X - .2, 1.8, 1.4); L.add(front);
+  shadows(g);
+  phone.traverse(m => { if (m.isMesh) m.castShadow = false; });
+  return { g, L, key, phone, pc, pTex, pglow, glasses, hemi };
 }
