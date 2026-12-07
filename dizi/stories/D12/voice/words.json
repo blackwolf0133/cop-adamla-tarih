@@ -1,0 +1,728 @@
+{
+ "words": [
+  {
+   "word": "Derya'ya",
+   "start": 0.25,
+   "end": 0.85,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "hiçbir",
+   "start": 0.85,
+   "end": 1.17,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "şey",
+   "start": 1.17,
+   "end": 1.53,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "sormadım.",
+   "start": 1.53,
+   "end": 2.07,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "Soru",
+   "start": 2.623,
+   "end": 2.983,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "soran,",
+   "start": 2.983,
+   "end": 3.303,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "kendini",
+   "start": 3.303,
+   "end": 3.883,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "ele",
+   "start": 3.883,
+   "end": 4.023,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "verir.",
+   "start": 4.023,
+   "end": 4.383,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "Kaan'ı",
+   "start": 5.001,
+   "end": 5.501,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "nereden",
+   "start": 5.501,
+   "end": 5.961,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "tanıdığını",
+   "start": 5.961,
+   "end": 6.521,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "kendim",
+   "start": 6.521,
+   "end": 7.021,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "öğrenecektim.",
+   "start": 7.021,
+   "end": 7.721,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "Gece",
+   "start": 8.293,
+   "end": 8.513,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "otoparka",
+   "start": 8.513,
+   "end": 9.133,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "indim.",
+   "start": 9.133,
+   "end": 9.673,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "İkinci",
+   "start": 9.673,
+   "end": 10.193,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "telefon",
+   "start": 10.193,
+   "end": 10.513,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "yerindeydi.",
+   "start": 10.513,
+   "end": 11.273,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "Kaan'ın",
+   "start": 11.802,
+   "end": 12.282,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "o",
+   "start": 12.282,
+   "end": 12.422,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "gece",
+   "start": 12.422,
+   "end": 12.642,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "yazdığı",
+   "start": 12.642,
+   "end": 13.182,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "cümleyi,",
+   "start": 13.182,
+   "end": 13.842,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "bu",
+   "start": 13.842,
+   "end": 13.942,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "kez",
+   "start": 13.942,
+   "end": 14.242,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "ben",
+   "start": 14.242,
+   "end": 14.422,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "yazdım.",
+   "start": 14.422,
+   "end": 14.882,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "Yarın",
+   "start": 15.56,
+   "end": 15.94,
+   "line": "L06",
+   "kim": "ic"
+  },
+  {
+   "word": "aynı",
+   "start": 15.94,
+   "end": 16.3,
+   "line": "L06",
+   "kim": "ic"
+  },
+  {
+   "word": "yerde",
+   "start": 16.3,
+   "end": 16.58,
+   "line": "L06",
+   "kim": "ic"
+  },
+  {
+   "word": "mi?",
+   "start": 16.58,
+   "end": 16.8,
+   "line": "L06",
+   "kim": "ic"
+  },
+  {
+   "word": "Hadi.",
+   "start": 17.43,
+   "end": 17.691,
+   "line": "L07",
+   "kim": "ayca"
+  },
+  {
+   "word": "Cevap",
+   "start": 17.691,
+   "end": 18.55,
+   "line": "L07",
+   "kim": "ayca"
+  },
+  {
+   "word": "ver.",
+   "start": 18.55,
+   "end": 18.71,
+   "line": "L07",
+   "kim": "ayca"
+  },
+  {
+   "word": "İki",
+   "start": 19.293,
+   "end": 19.433,
+   "line": "L08",
+   "kim": "ic"
+  },
+  {
+   "word": "dakika",
+   "start": 19.433,
+   "end": 19.653,
+   "line": "L08",
+   "kim": "ic"
+  },
+  {
+   "word": "sonra",
+   "start": 19.653,
+   "end": 20.153,
+   "line": "L08",
+   "kim": "ic"
+  },
+  {
+   "word": "ekran",
+   "start": 20.153,
+   "end": 20.593,
+   "line": "L08",
+   "kim": "ic"
+  },
+  {
+   "word": "yandı.",
+   "start": 20.593,
+   "end": 21.033,
+   "line": "L08",
+   "kim": "ic"
+  },
+  {
+   "word": "Evet.",
+   "start": 21.571,
+   "end": 21.791,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "Sahildeki",
+   "start": 22.151,
+   "end": 22.851,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "Dalga",
+   "start": 22.851,
+   "end": 23.231,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "Kafe.",
+   "start": 23.231,
+   "end": 23.511,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "Saat",
+   "start": 23.751,
+   "end": 24.191,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "üçte.",
+   "start": 24.191,
+   "end": 24.695,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "Mesajları",
+   "start": 25.145,
+   "end": 25.685,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "sildim,",
+   "start": 25.685,
+   "end": 26.205,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "telefonu",
+   "start": 26.425,
+   "end": 26.885,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "yerine",
+   "start": 26.885,
+   "end": 27.205,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "koydum.",
+   "start": 27.205,
+   "end": 27.605,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "Sabah",
+   "start": 28.107,
+   "end": 28.467,
+   "line": "L11",
+   "kim": "ic"
+  },
+  {
+   "word": "hazırlandım.",
+   "start": 28.467,
+   "end": 29.407,
+   "line": "L11",
+   "kim": "ic"
+  },
+  {
+   "word": "Ses",
+   "start": 29.407,
+   "end": 29.667,
+   "line": "L11",
+   "kim": "ic"
+  },
+  {
+   "word": "kaydı,",
+   "start": 29.667,
+   "end": 30.227,
+   "line": "L11",
+   "kim": "ic"
+  },
+  {
+   "word": "yedek",
+   "start": 30.427,
+   "end": 30.847,
+   "line": "L11",
+   "kim": "ic"
+  },
+  {
+   "word": "şarj,",
+   "start": 30.847,
+   "end": 31.347,
+   "line": "L11",
+   "kim": "ic"
+  },
+  {
+   "word": "güneş",
+   "start": 31.447,
+   "end": 31.767,
+   "line": "L11",
+   "kim": "ic"
+  },
+  {
+   "word": "gözlüğü.",
+   "start": 31.767,
+   "end": 32.227,
+   "line": "L11",
+   "kim": "ic"
+  },
+  {
+   "word": "Sonra",
+   "start": 32.677,
+   "end": 32.937,
+   "line": "L12",
+   "kim": "ic"
+  },
+  {
+   "word": "Derya'yı",
+   "start": 32.937,
+   "end": 33.577,
+   "line": "L12",
+   "kim": "ic"
+  },
+  {
+   "word": "aradım.",
+   "start": 33.577,
+   "end": 33.857,
+   "line": "L12",
+   "kim": "ic"
+  },
+  {
+   "word": "Bugün",
+   "start": 34.412,
+   "end": 34.692,
+   "line": "L13",
+   "kim": "ayca"
+  },
+  {
+   "word": "saat",
+   "start": 34.692,
+   "end": 35.012,
+   "line": "L13",
+   "kim": "ayca"
+  },
+  {
+   "word": "üçte",
+   "start": 35.012,
+   "end": 35.512,
+   "line": "L13",
+   "kim": "ayca"
+  },
+  {
+   "word": "bir",
+   "start": 35.512,
+   "end": 35.592,
+   "line": "L13",
+   "kim": "ayca"
+  },
+  {
+   "word": "kahve",
+   "start": 35.592,
+   "end": 35.972,
+   "line": "L13",
+   "kim": "ayca"
+  },
+  {
+   "word": "içelim",
+   "start": 35.972,
+   "end": 36.252,
+   "line": "L13",
+   "kim": "ayca"
+  },
+  {
+   "word": "mi?",
+   "start": 36.252,
+   "end": 36.472,
+   "line": "L13",
+   "kim": "ayca"
+  },
+  {
+   "word": "Bugün",
+   "start": 36.959,
+   "end": 37.179,
+   "line": "L14",
+   "kim": "derya"
+  },
+  {
+   "word": "çıkamıyorum",
+   "start": 37.179,
+   "end": 37.839,
+   "line": "L14",
+   "kim": "derya"
+  },
+  {
+   "word": "canım.",
+   "start": 37.839,
+   "end": 38.199,
+   "line": "L14",
+   "kim": "derya"
+  },
+  {
+   "word": "Annemlere",
+   "start": 38.619,
+   "end": 39.139,
+   "line": "L14",
+   "kim": "derya"
+  },
+  {
+   "word": "gideceğim.",
+   "start": 39.139,
+   "end": 39.579,
+   "line": "L14",
+   "kim": "derya"
+  },
+  {
+   "word": "Derya'nın",
+   "start": 40.211,
+   "end": 40.731,
+   "line": "L15",
+   "kim": "ic"
+  },
+  {
+   "word": "annesi",
+   "start": 40.731,
+   "end": 41.251,
+   "line": "L15",
+   "kim": "ic"
+  },
+  {
+   "word": "iki",
+   "start": 41.251,
+   "end": 41.551,
+   "line": "L15",
+   "kim": "ic"
+  },
+  {
+   "word": "yıldır",
+   "start": 41.551,
+   "end": 41.971,
+   "line": "L15",
+   "kim": "ic"
+  },
+  {
+   "word": "İzmir'deydi.",
+   "start": 41.971,
+   "end": 42.651,
+   "line": "L15",
+   "kim": "ic"
+  },
+  {
+   "word": "Saat",
+   "start": 43.583,
+   "end": 43.983,
+   "line": "L16",
+   "kim": "ic"
+  },
+  {
+   "word": "üçte,",
+   "start": 43.983,
+   "end": 44.823,
+   "line": "L16",
+   "kim": "ic"
+  },
+  {
+   "word": "Dalga",
+   "start": 44.823,
+   "end": 45.163,
+   "line": "L16",
+   "kim": "ic"
+  },
+  {
+   "word": "Kafe'de",
+   "start": 45.163,
+   "end": 45.563,
+   "line": "L16",
+   "kim": "ic"
+  },
+  {
+   "word": "beni",
+   "start": 45.563,
+   "end": 45.783,
+   "line": "L16",
+   "kim": "ic"
+  },
+  {
+   "word": "kimler",
+   "start": 45.783,
+   "end": 46.223,
+   "line": "L16",
+   "kim": "ic"
+  },
+  {
+   "word": "bekliyordu?",
+   "start": 46.223,
+   "end": 46.997,
+   "line": "L16",
+   "kim": "ic"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "kim": "ic",
+   "start": 0.25,
+   "end": 2.273,
+   "text": "Derya'ya hiçbir şey sormadım."
+  },
+  {
+   "id": "L02",
+   "kim": "ic",
+   "start": 2.623,
+   "end": 4.551,
+   "text": "Soru soran, kendini ele verir."
+  },
+  {
+   "id": "L03",
+   "kim": "ic",
+   "start": 5.001,
+   "end": 7.893,
+   "text": "Kaan'ı nereden tanıdığını kendim öğrenecektim."
+  },
+  {
+   "id": "L04",
+   "kim": "ic",
+   "start": 8.293,
+   "end": 11.402,
+   "text": "Gece otoparka indim. İkinci telefon yerindeydi."
+  },
+  {
+   "id": "L05",
+   "kim": "ic",
+   "start": 11.802,
+   "end": 15.06,
+   "text": "Kaan'ın o gece yazdığı cümleyi, bu kez ben yazdım."
+  },
+  {
+   "id": "L06",
+   "kim": "ic",
+   "start": 15.56,
+   "end": 16.98,
+   "text": "Yarın aynı yerde mi?"
+  },
+  {
+   "id": "L07",
+   "kim": "ayca",
+   "start": 17.43,
+   "end": 18.893,
+   "text": "Hadi. Cevap ver."
+  },
+  {
+   "id": "L08",
+   "kim": "ic",
+   "start": 19.293,
+   "end": 21.121,
+   "text": "İki dakika sonra ekran yandı."
+  },
+  {
+   "id": "L09",
+   "kim": "ic",
+   "start": 21.571,
+   "end": 24.695,
+   "text": "Evet. Sahildeki Dalga Kafe. Saat üçte."
+  },
+  {
+   "id": "L10",
+   "kim": "ic",
+   "start": 25.145,
+   "end": 27.707,
+   "text": "Mesajları sildim, telefonu yerine koydum."
+  },
+  {
+   "id": "L11",
+   "kim": "ic",
+   "start": 28.107,
+   "end": 32.327,
+   "text": "Sabah hazırlandım. Ses kaydı, yedek şarj, güneş gözlüğü."
+  },
+  {
+   "id": "L12",
+   "kim": "ic",
+   "start": 32.677,
+   "end": 34.012,
+   "text": "Sonra Derya'yı aradım."
+  },
+  {
+   "id": "L13",
+   "kim": "ayca",
+   "start": 34.412,
+   "end": 36.509,
+   "text": "Bugün saat üçte bir kahve içelim mi?"
+  },
+  {
+   "id": "L14",
+   "kim": "derya",
+   "start": 36.959,
+   "end": 39.711,
+   "text": "Bugün çıkamıyorum canım. Annemlere gideceğim."
+  },
+  {
+   "id": "L15",
+   "kim": "ic",
+   "start": 40.211,
+   "end": 42.783,
+   "text": "Derya'nın annesi iki yıldır İzmir'deydi."
+  },
+  {
+   "id": "L16",
+   "kim": "ic",
+   "start": 43.583,
+   "end": 46.997,
+   "text": "Saat üçte, Dalga Kafe'de beni kimler bekliyordu?"
+  }
+ ],
+ "dur": 47.397
+}
