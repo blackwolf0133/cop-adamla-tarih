@@ -6,7 +6,7 @@ Tempo kuralı: D11'in sorusu ilk on saniyede cevaplanır (Ayça Derya'ya sormaz,
 
 | Sahne | Satır | Görüntü |
 |---|---|---|
-| Kanca | Derya'ya hiçbir şey sormadım. / Soru soran, kendini ele verir. / Kaan'ı nereden tanıdığını kendim öğrenecektim. | Ayça Derya'nın bardağını kaldırır, bakar, bırakır; geniş: Derya'nın yeri boş |
+| Kanca | Derya'ya hiçbir şey sormadım. / Soru soran, kendini ele verir. / Derya ile Kaan arasında ne vardı? Bunu ben bulacaktım. | Ayça Derya'nın bardağını kaldırır, bakar, bırakır; geniş: Derya'nın yeri boş |
 | Tuzak | Gece otoparka indim. İkinci telefon yerindeydi. | OTOPARK: telefonu lastikten alır |
 | | Kaan o gece bir cümle yazmıştı. Bu kez onu ben yazdım. / Yarın aynı yerde mi? | Sohbet ekranı (Kaan ❤), harf harf yazılır, gönderilir |
 | | (Ayça) Hadi. Cevap ver. | Ayça yakın |
