@@ -1,25 +1,117 @@
 {
  "sesler": {
-  "ic":    {"voice": "Vindemiatrix", "fx": "ic",  "tempo": 0.97},
-  "ayca":  {"voice": "Vindemiatrix", "fx": "oda", "tempo": 1.0},
-  "derya": {"voice": "Kore",         "fx": "oda", "tempo": 0.97}
+  "ic": {
+   "voice": "Vindemiatrix",
+   "fx": "ic",
+   "tempo": 0.97
+  },
+  "ayca": {
+   "voice": "Vindemiatrix",
+   "fx": "oda",
+   "tempo": 1.0
+  },
+  "derya": {
+   "voice": "Kore",
+   "fx": "oda",
+   "tempo": 0.97
+  }
  },
  "satirlar": [
-  {"id": "L01", "kim": "ic",    "metin": "Derya'ya hiçbir şey sormadım.", "ara": 0.3},
-  {"id": "L02", "kim": "ic",    "metin": "Soru soran, kendini ele verir.", "ara": 0.35},
-  {"id": "L03", "kim": "ic",    "metin": "Kaan'ı nereden tanıdığını kendim öğrenecektim.", "ara": 0.45},
-  {"id": "L04", "kim": "ic",    "metin": "Gece otoparka indim. İkinci telefon yerindeydi.", "ara": 0.4},
-  {"id": "L05", "kim": "ic",    "metin": "Kaan'ın o gece yazdığı cümleyi, bu kez ben yazdım.", "ara": 0.4},
-  {"id": "L06", "kim": "ic",    "metin": "Yarın aynı yerde mi?", "ara": 0.5},
-  {"id": "L07", "kim": "ayca",  "metin": "Hadi. Cevap ver.", "ara": 0.45},
-  {"id": "L08", "kim": "ic",    "metin": "İki dakika sonra ekran yandı.", "ara": 0.4},
-  {"id": "L09", "kim": "ic",    "metin": "Evet. Sahildeki Dalga Kafe. Saat üçte.", "ara": 0.45},
-  {"id": "L10", "kim": "ic",    "metin": "Mesajları sildim, telefonu yerine koydum.", "ara": 0.45},
-  {"id": "L11", "kim": "ic",    "metin": "Sabah hazırlandım. Ses kaydı, yedek şarj, güneş gözlüğü.", "ara": 0.4},
-  {"id": "L12", "kim": "ic",    "metin": "Sonra Derya'yı aradım.", "ara": 0.35},
-  {"id": "L13", "kim": "ayca",  "metin": "Bugün saat üçte bir kahve içelim mi?", "ara": 0.4},
-  {"id": "L14", "kim": "derya", "metin": "Bugün çıkamıyorum canım. Annemlere gideceğim.", "ara": 0.45},
-  {"id": "L15", "kim": "ic",    "metin": "Derya'nın annesi iki yıldır İzmir'deydi.", "ara": 0.5},
-  {"id": "L16", "kim": "ic",    "metin": "Saat üçte, Dalga Kafe'de beni kimler bekliyordu?", "ara": 0.8}
+  {
+   "id": "L01",
+   "kim": "ic",
+   "metin": "Derya'ya hiçbir şey sormadım.",
+   "ara": 0.3
+  },
+  {
+   "id": "L02",
+   "kim": "ic",
+   "metin": "Soru soran, kendini ele verir.",
+   "ara": 0.35
+  },
+  {
+   "id": "L03",
+   "kim": "ic",
+   "metin": "Kaan kimdi, Derya onu nereden tanıyordu? Bunu ben bulacaktım.",
+   "ara": 0.45
+  },
+  {
+   "id": "L04",
+   "kim": "ic",
+   "metin": "Gece otoparka indim. İkinci telefon yerindeydi.",
+   "ara": 0.4
+  },
+  {
+   "id": "L05",
+   "kim": "ic",
+   "metin": "Kaan o gece bir cümle yazmıştı. Bu kez onu ben yazdım.",
+   "ara": 0.4
+  },
+  {
+   "id": "L06",
+   "kim": "ic",
+   "metin": "Yarın aynı yerde mi?",
+   "ara": 0.5
+  },
+  {
+   "id": "L07",
+   "kim": "ayca",
+   "metin": "Hadi. Cevap ver.",
+   "ara": 0.45
+  },
+  {
+   "id": "L08",
+   "kim": "ic",
+   "metin": "İki dakika sonra ekran yandı.",
+   "ara": 0.4
+  },
+  {
+   "id": "L09",
+   "kim": "ic",
+   "metin": "Evet. Sahildeki Dalga Kafe. Saat üçte.",
+   "ara": 0.45
+  },
+  {
+   "id": "L10",
+   "kim": "ic",
+   "metin": "Mesajları sildim, telefonu yerine koydum.",
+   "ara": 0.45
+  },
+  {
+   "id": "L11",
+   "kim": "ic",
+   "metin": "Sabah hazırlandım. Ses kaydı, yedek şarj, güneş gözlüğü.",
+   "ara": 0.4
+  },
+  {
+   "id": "L12",
+   "kim": "ic",
+   "metin": "Sonra en yakın arkadaşımı aradım.",
+   "ara": 0.35
+  },
+  {
+   "id": "L13",
+   "kim": "ayca",
+   "metin": "Bugün saat üçte bir kahve içelim mi?",
+   "ara": 0.4
+  },
+  {
+   "id": "L14",
+   "kim": "derya",
+   "metin": "Bugün çıkamıyorum canım. Annemlere gideceğim.",
+   "ara": 0.45
+  },
+  {
+   "id": "L15",
+   "kim": "ic",
+   "metin": "Derya'nın annesi iki yıldır İzmir'deydi.",
+   "ara": 0.5
+  },
+  {
+   "id": "L16",
+   "kim": "ic",
+   "metin": "Saat üçte Dalga Kafe'de, beni kim bekliyordu?",
+   "ara": 0.8
+  }
  ]
 }
