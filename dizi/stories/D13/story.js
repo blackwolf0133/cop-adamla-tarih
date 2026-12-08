@@ -60,7 +60,7 @@ function cameraPath() {
   key(Lb('L11') - .1, [798.95, 1.3, 1.25], FACE(SE, 1.2), 37, 'whip', .3, { creep: .12, drift: .02, roll: -3 });
   // Ayça başını eğer -> kayıt sürüyor (sert kesme: telefon yakın)
   key(Lb('L12') - .1, [801.38, 1.3, -.45], FACE(AY, 1.12), 37, 'whip', .28, { creep: .1, drift: .02 });
-  key(Wd('L12', 2) - .05, [PH.x + .02, 1.36, PH.z + .9], [PH.x, PH.y, PH.z], 25, 'cut', 0, { creep: .06, drift: .01 });
+  key(Wd('L12', 3) - .05, [PH.x + .02, 1.36, PH.z + .9], [PH.x, PH.y, PH.z], 25, 'cut', 0, { creep: .06, drift: .01 });
   // Selin Derya'ya döner: ikili
   key(Lb('L13') - .1, [799.23, 1.45, 2.3], [799.23, 1.12, -1.0], 46, 'whip', .3, { creep: .1, drift: .02 });
   // Derya: soğuk cevap
@@ -118,7 +118,7 @@ export async function setup(ctx) {
   cue(Lb('L06') - .1, 'whoosh'); cue(Wd('L06', 6), 'vurgu');
   for (const id of ['L07', 'L08', 'L09', 'L10', 'L11', 'L13', 'L14']) cue(Lb(id) - .1, 'whoosh');
   cue(Wd('L07', 1), 'kumas'); cue(Wd('L10', 2), 'vurgu'); cue(Wd('L11', 3), 'vurgu');
-  cue(Lb('L12') - .1, 'whoosh'); cue(Wd('L12', 2), 'klik');
+  cue(Lb('L12') - .1, 'whoosh'); cue(Wd('L12', 3), 'klik');
   cue(Lb('L15') - .15, 'whoosh'); cue(Lb('L15'), 'kalp', { dur: Le('L15') - Lb('L15') + .4 });
   cue(Le('L15') + .3, 'vurgu'); cue(DUR - END, 'son', { dur: END });
 }
@@ -218,8 +218,8 @@ export function frame(t, ctx) {
   } else De.hide();
 
   // ---- odak
-  const onPhone = t < Lb('L02') - .1 || (t > Wd('L12', 2) - .05 && t < Lb('L13') - .1);
-  const onA = (t > Wd('L02', 6) - .1 && t < Lb('L03') - .1) || (t > Lb('L10') - .1 && t < Lb('L11') - .1) || (t > Lb('L12') - .1 && t < Wd('L12', 2) - .05) || t > Lb('L15') - .15;
+  const onPhone = t < Lb('L02') - .1 || (t > Wd('L12', 3) - .05 && t < Lb('L13') - .1);
+  const onA = (t > Wd('L02', 6) - .1 && t < Lb('L03') - .1) || (t > Lb('L10') - .1 && t < Lb('L11') - .1) || (t > Lb('L12') - .1 && t < Wd('L12', 3) - .05) || t > Lb('L15') - .15;
   const onS = (t > Lb('L08') - .1 && t < Lb('L09') - .1) || (t > Lb('L11') - .1 && t < Lb('L12') - .1) || (t > Wd('L04', 6) - .1 && t < Lb('L05') - .1);
   const onD = (t > Lb('L09') - .1 && t < Lb('L10') - .1) || (t > Lb('L14') - .1 && t < Lb('L15') - .15) || (t > Wd('L06', 6) - .1 && t < Lb('L07') - .1);
   const onDoor = (t > Lb('L03') - .1 && t < Lb('L04') - .1) || (t > Lb('L05') - .1 && t < Lb('L06') - .1);

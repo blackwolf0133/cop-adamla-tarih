@@ -8,18 +8,18 @@ Tempo kuralı: Ayça hamle yapar (erken gelir, arka masa, gizli ses kaydı). Nih
 
 | Sahne | Satır | Görüntü |
 |---|---|---|
-| Kanca | Saat üçe kırk dakika vardı. | Masadaki telefon yakın: Ses Kaydı, kayıt başlar |
+| Kanca | Saat ikiyi yirmi geçiyordu. | Masadaki telefon yakın: Ses Kaydı, kayıt başlar |
 | | Dalga Kafe'nin en arka masasına oturdum. Telefonum kayıttaydı. | Geniş: kafe, deniz penceresi, Ayça arka masada → Ayça orta plan |
 | Kapı | Kapı açıldı. Gelen Nihat değildi. | Kapı açılır, gün ışığında Selin |
 | | Kırmızı elbise, sarı saçlar. Alt kattaki komşumuz Selin. | Selin ön masaya yürür, oturur; Selin yakın |
 | | Arkasından biri daha girdi. | Kapı yeniden açılır |
 | | Annesine gidecek olan en yakın arkadaşım. Derya. | Derya yürür, oturur; Derya yakın |
 | İkili | Aynı masaya oturdular. Birbirlerini tanıyorlardı. | Geniş: önde ikisi, arkada saksının ardında Ayça |
-| | (Selin) Nihat nerede kaldı? Mesajı kendisi attı ama. | Selin yakın |
+| | (Selin) Nihat nerede kaldı? Mesajı o attı ama. | Selin yakın |
 | | (Derya) Gelir. Biraz sakin ol. | Derya yakın |
-| Ses | O sesi tanıdım. Telefonda bana, alo Nihat, diyen sesti. | Ayça yakın, pencere arkada |
+| Ses | O sesi tanıdım. Kaan'ı aradığımda telefonu açan sesti. | Ayça yakın, pencere arkada |
 | | Kaan diye kayıtlı kadın, Selin'di. | Selin'e yavaş yaklaşma (hafif eğik) |
-| Kayıt | Başımı eğdim. Kayıt sürüyordu. | Ayça başını eğer → telefon yakın: 38:44, KAYITTA (sert kesme) |
+| Kayıt | Başımı öne eğdim. Kayıt sürüyordu. | Ayça başını eğer → telefon yakın: 38:44, KAYITTA (sert kesme) |
 | | (Selin) Ayça'ya söylemeyecek misin? | İkili: Selin Derya'ya döner |
-| | (Derya) Önce Nihat'ın bitirmesi lazım. | Derya yakın, soğuk gülümseme |
+| | (Derya) Önce, Nihat'ın bitirmesi lazım. | Derya yakın, soğuk gülümseme |
 | Son | Neyi bitirmesi? Ve Derya bunu neden bekliyordu? | Ayça'ya yavaş yaklaş; son kart: 14. bölüm |
