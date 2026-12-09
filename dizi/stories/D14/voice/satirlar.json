@@ -1,0 +1,104 @@
+{
+ "sesler": {
+  "ic": {
+   "voice": "Vindemiatrix",
+   "fx": "ic",
+   "tempo": 0.97
+  },
+  "derya": {
+   "voice": "Kore",
+   "fx": "oda",
+   "tempo": 0.97
+  },
+  "selin": {
+   "voice": "Leda",
+   "fx": "oda",
+   "tempo": 1.0
+  },
+  "nihat": {
+   "voice": "Algenib",
+   "fx": "oda",
+   "tempo": 1.0
+  }
+ },
+ "satirlar": [
+  {
+   "id": "L01",
+   "kim": "ic",
+   "metin": "Kayıt sürüyordu. Derya sesini alçalttı.",
+   "ara": 0.35
+  },
+  {
+   "id": "L02",
+   "kim": "derya",
+   "metin": "Nihat bu akşam boşanmak istediğini söyleyecek. Ben söylettim.",
+   "ara": 0.4
+  },
+  {
+   "id": "L03",
+   "kim": "selin",
+   "metin": "Bana sadece onunla görüş demiştin. Gerisini bilmiyordum.",
+   "ara": 0.35
+  },
+  {
+   "id": "L04",
+   "kim": "derya",
+   "metin": "Nihat bana borçlu. Ne dersem onu yapar.",
+   "ara": 0.35
+  },
+  {
+   "id": "L05",
+   "kim": "derya",
+   "metin": "On beş yıldır hep Ayça. Biraz da o yalnız kalsın.",
+   "ara": 0.5
+  },
+  {
+   "id": "L06",
+   "kim": "ic",
+   "metin": "Kocamı bana karşı kullanan, en yakın arkadaşımdı.",
+   "ara": 0.6
+  },
+  {
+   "id": "L07",
+   "kim": "ic",
+   "metin": "Gece mutfakta kaydı baştan dinledim.",
+   "ara": 0.4
+  },
+  {
+   "id": "L08",
+   "kim": "ic",
+   "metin": "Ellerim bir an titredi. Sonra durdu.",
+   "ara": 0.45
+  },
+  {
+   "id": "L09",
+   "kim": "ic",
+   "metin": "Kaydı üç yere yedekledim. Biri artık avukatımdaydı.",
+   "ara": 0.4
+  },
+  {
+   "id": "L10",
+   "kim": "ic",
+   "metin": "Boşanmak mı istiyordu? Olur. Ama şartları ben koyacaktım.",
+   "ara": 0.5
+  },
+  {
+   "id": "L11",
+   "kim": "ic",
+   "metin": "Saat dokuzda kapıda anahtar sesi.",
+   "ara": 0.4
+  },
+  {
+   "id": "L12",
+   "kim": "nihat",
+   "metin": "Ayça... konuşmamız lazım.",
+   "ara": 0.5
+  },
+  {
+   "id": "L13",
+   "kim": "ic",
+   "metin": "Derya'nın ezberlettiği cümleyi mi söyleyecekti... yoksa gerçeği mi?",
+   "ara": 0.8
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "DUR": 55.15,
+ "cues": [
+  {
+   "t": 0,
+   "type": "sabah",
+   "dur": 24.775
+  },
+  {
+   "t": 24.775,
+   "type": "gece",
+   "dur": 27.174999999999997
+  },
+  {
+   "t": 0.3,
+   "type": "kumas"
+  },
+  {
+   "t": 0.735,
+   "type": "whoosh"
+  },
+  {
+   "t": 1.905,
+   "type": "whoosh"
+  },
+  {
+   "t": 3.475,
+   "type": "whoosh"
+  },
+  {
+   "t": 8.4,
+   "type": "whoosh"
+  },
+  {
+   "t": 12.95,
+   "type": "whoosh"
+  },
+  {
+   "t": 16.375,
+   "type": "whoosh"
+  },
+  {
+   "t": 20.65,
+   "type": "whoosh"
+  },
+  {
+   "t": 27.875,
+   "type": "whoosh"
+  },
+  {
+   "t": 30.975,
+   "type": "whoosh"
+  },
+  {
+   "t": 35.3,
+   "type": "whoosh"
+  },
+  {
+   "t": 42.95,
+   "type": "whoosh"
+  },
+  {
+   "t": 7.006,
+   "type": "vurgu"
+  },
+  {
+   "t": 18.212,
+   "type": "whoosh"
+  },
+  {
+   "t": 19.415,
+   "type": "vurgu"
+  },
+  {
+   "t": 22.85,
+   "type": "kalp",
+   "dur": 1.8749999999999993
+  },
+  {
+   "t": 24.925,
+   "type": "klik"
+  },
+  {
+   "t": 27.975,
+   "type": "kumas"
+  },
+  {
+   "t": 31.275,
+   "type": "bildirim"
+  },
+  {
+   "t": 32.168,
+   "type": "bildirim"
+  },
+  {
+   "t": 32.714,
+   "type": "bildirim"
+  },
+  {
+   "t": 33.807,
+   "type": "vurgu"
+  },
+  {
+   "t": 37.537,
+   "type": "vurgu"
+  },
+  {
+   "t": 41.36,
+   "type": "kapi"
+  },
+  {
+   "t": 43.55,
+   "type": "kapi_kapan"
+  },
+  {
+   "t": 45.575,
+   "type": "whoosh"
+  },
+  {
+   "t": 45.725,
+   "type": "kalp",
+   "dur": 5.424999999999999
+  },
+  {
+   "t": 51.05,
+   "type": "vurgu"
+  },
+  {
+   "t": 51.95,
+   "type": "son",
+   "dur": 3.2
+  }
+ ]
+}
