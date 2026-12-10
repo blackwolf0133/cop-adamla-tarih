@@ -1,0 +1,24 @@
+{
+ "sesler": {
+  "ic":    {"voice": "Vindemiatrix", "fx": "ic",  "tempo": 0.97},
+  "ayca":  {"voice": "Vindemiatrix", "fx": "oda", "tempo": 1.0},
+  "nihat": {"voice": "Algenib",      "fx": "oda", "tempo": 1.0},
+  "derya": {"voice": "Kore",         "fx": "oda", "tempo": 0.97}
+ },
+ "satirlar": [
+  {"id": "L01", "kim": "nihat", "metin": "Ben... boşanmak istiyorum.", "ara": 0.4},
+  {"id": "L02", "kim": "ic",    "metin": "Derya'nın cümlesi. Kelimesi kelimesine.", "ara": 0.4},
+  {"id": "L03", "kim": "ayca",  "metin": "Önce mutfağa gel. Sana bir şey göstereceğim.", "ara": 0.5},
+  {"id": "L04", "kim": "ic",    "metin": "Adaya dört şey koydum. Tek tek.", "ara": 0.35},
+  {"id": "L05", "kim": "ic",    "metin": "Stepnedeki telefon.", "ara": 0.3},
+  {"id": "L06", "kim": "ic",    "metin": "İki tiramisunun fişi.", "ara": 0.3},
+  {"id": "L07", "kim": "ic",    "metin": "Selin'in bileğindeki bileziğin fotoğrafı.", "ara": 0.35},
+  {"id": "L08", "kim": "nihat", "metin": "Ayça, o bilezik... yanlış anlıyorsun.", "ara": 0.35},
+  {"id": "L09", "kim": "ic",    "metin": "Son olarak kaydı açtım.", "ara": 0.3},
+  {"id": "L10", "kim": "derya", "metin": "Nihat bana borçlu. Ne dersem onu yapar.", "ara": 0.45},
+  {"id": "L11", "kim": "ic",    "metin": "Nihat'ın yüzünün rengi gitti. Bu kez yalan bulamadı.", "ara": 0.45},
+  {"id": "L12", "kim": "ayca",  "metin": "Bağırmayacağım. Boşanacağız. Ama benim avukatım, benim şartlarım.", "ara": 0.5},
+  {"id": "L13", "kim": "nihat", "metin": "Peki ya sen? Sen de hiçbir şey söylemedin...", "ara": 0.5},
+  {"id": "L14", "kim": "ic",    "metin": "Neden bu kadar sakindi? Yoksa o da benim sakladığım şeyi mi biliyordu?", "ara": 0.8}
+ ]
+}
