@@ -1,0 +1,104 @@
+{
+ "sesler": {
+  "ic": {
+   "voice": "Vindemiatrix",
+   "fx": "ic",
+   "tempo": 0.97
+  },
+  "ayca": {
+   "voice": "Vindemiatrix",
+   "fx": "oda",
+   "tempo": 1.0
+  },
+  "nihat": {
+   "voice": "Algenib",
+   "fx": "oda",
+   "tempo": 1.0
+  },
+  "yabanci": {
+   "voice": "Charon",
+   "fx": "oda",
+   "tempo": 0.95
+  }
+ },
+ "satirlar": [
+  {
+   "id": "L01",
+   "kim": "ic",
+   "metin": "Sakladığım şey bir ihanet değildi. Bir anahtardı.",
+   "ara": 0.4
+  },
+  {
+   "id": "L02",
+   "kim": "ic",
+   "metin": "Üç aydır biriktiriyordum. Bir dükkân kiralamıştım.",
+   "ara": 0.4
+  },
+  {
+   "id": "L03",
+   "kim": "nihat",
+   "metin": "Benden habersiz dükkân mı tuttun?",
+   "ara": 0.35
+  },
+  {
+   "id": "L04",
+   "kim": "ayca",
+   "metin": "Sen benden habersiz koca bir hayat kurdun.",
+   "ara": 0.6
+  },
+  {
+   "id": "L05",
+   "kim": "ic",
+   "metin": "Ertesi sabah bavulumu kapıya koydum.",
+   "ara": 0.35
+  },
+  {
+   "id": "L06",
+   "kim": "nihat",
+   "metin": "Gitme. Derya'yı da Selin'i de silerim. Söz.",
+   "ara": 0.4
+  },
+  {
+   "id": "L07",
+   "kim": "ic",
+   "metin": "Son hamlesi bir sözdü. Ben artık kanıtlara inanıyordum.",
+   "ara": 0.4
+  },
+  {
+   "id": "L08",
+   "kim": "ic",
+   "metin": "Derya'nın numarasını sildim. On beş yıl, tek tuşla.",
+   "ara": 0.6
+  },
+  {
+   "id": "L09",
+   "kim": "ic",
+   "metin": "Bir hafta sonra tabelada kendi adım vardı.",
+   "ara": 0.35
+  },
+  {
+   "id": "L10",
+   "kim": "ic",
+   "metin": "İlk tatlım tiramisuydu. Bu kez benim için.",
+   "ara": 0.5
+  },
+  {
+   "id": "L11",
+   "kim": "ic",
+   "metin": "Akşam kapanırken kapı çaldı.",
+   "ara": 0.45
+  },
+  {
+   "id": "L12",
+   "kim": "yabanci",
+   "metin": "Ayça Hanım? Nihat Bey hakkında bilmediğiniz bir şey var.",
+   "ara": 0.5
+  },
+  {
+   "id": "L13",
+   "kim": "ic",
+   "metin": "Kapıdaki kimdi? Ve Nihat'ın daha kaç sırrı vardı?",
+   "ara": 0.8
+  }
+ ]
+}

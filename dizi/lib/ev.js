@@ -1,4 +1,4 @@
-// ev.js — Ayça ile Nihat'ın evi: bölümlerin ortak setleri (yatak odası, antre, salon penceresi, merdiven, sahil kafe, asansör, otopark, mutfak, kafe içi).
+// ev.js — Ayça ile Nihat'ın evi: bölümlerin ortak setleri (yatak odası, antre, salon penceresi, merdiven, sahil kafe, asansör, otopark, mutfak, kafe içi, atölye).
 // Kurallar (yumurta-stili): her sette görünen BİR ana ışık, sıcak-soğuk karşıtlığı, gerçek gölgeler, büyük duvarlarda desen,
 // hiçbir yüzey başka bir yüzeyle aynı düzlemde değil (titreme), saf siyah yok.
 import * as THREE from 'three';
@@ -979,4 +979,103 @@ export function kafeIc(scene) {
   phone.traverse(m => { if (m.isMesh) m.castShadow = false; });
   return { g, L, sun, hemi, pivot, doorL, outside, phone, pc, pTex, cups, pend,
     setDoor(k) { pivot.rotation.y = -k * 1.35; doorL.intensity = 2.2 * k; } };
+}
+
+// ---------------------------------------------------------------- ATÖLYE (x ≈ 900), akşam, D16 "Yeni Sayfa"
+// Ayça'nın kendi küçük tatlı atölyesi; kamera önden (+z) bakar. Önde tezgâh (üstü y = AT.top), Ayça tezgâhın ARKASINDA durur.
+// Arka duvarda (z = -2.6) solda buzlu camlı giriş kapısı: ardında akşam mavisi (soğuk karşıt); camın ardında belirecek bir siluet
+// (api.kisi, başta gizli). Tezgâhın üstünde, arka duvarda tabela "AYÇA'NIN ATÖLYESİ". ANA IŞIK: tezgâhın üstündeki iki sarkıt lamba
+// (görünür, sıcak). Tezgâhta cam vitrin (pastalar) ve sağda bir tepsi tiramisu + tabakta bir dilim.
+export const AT = { x: 900, top: .975, ayca: V(900.55, 0, -1.68), door: V(898.5, 0, -2.6), slice: V(900.98, .975, -.98), sign: V(900.5, 2.32, -2.55) };
+function atolyeSign() {
+  const [c, g] = cv(1024, 288); g.fillStyle = D('#2f5a54'); g.fillRect(0, 0, 1024, 288);
+  g.strokeStyle = D('#e8c46a'); g.lineWidth = 12; g.strokeRect(14, 14, 996, 260);
+  g.fillStyle = D('#f8ecd6'); g.textAlign = 'center'; g.font = '800 104px Poppins, sans-serif'; g.fillText("AYÇA'NIN", 512, 128);
+  g.font = '700 84px Poppins, sans-serif'; g.fillText('ATÖLYESİ', 512, 222);
+  g.fillStyle = D('#e8c46a'); for (const x of [120, 904]) { g.beginPath(); g.arc(x, 150, 26, 0, 6.29); g.fill(); g.fillStyle = D('#f8ecd6'); g.beginPath(); g.arc(x, 136, 10, 0, 6.29); g.fill(); g.fillStyle = D('#e8c46a'); }
+  return texOf(c);
+}
+export function atolye(scene) {
+  const g = new THREE.Group(); scene.add(g); const L = new THREE.Group(); scene.add(L);
+  const X = AT.x, BZ = -2.6, dX = AT.door.x;
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(8, 6.5), painted(tileFloorTex({ a: '#ecdcca', b: '#c89a94', line: '#8a5a5a', rep: [6, 5] }))); floor.rotation.x = -Math.PI / 2; floor.position.set(X, 0, -.4); g.add(floor);
+  // duvarlar: pudra pembe zeminde açık motifli duvar kâğıdı; altta nane yeşili lambri
+  const wp = wallpaperTex({ base: '#d8a4a8', motif: '#ecc4c4', line: '#9a5e66', rep: [1 / .8, 1 / .8], seed: 91 });
+  const back = holedWall(8, 2.9, [dX - X - .5, 0, dX - X + .5, 2.15], painted(wp)); back.position.set(X, 0, BZ); g.add(back);
+  plane(6.5, 2.9, painted(wallpaperTex({ base: '#d8a4a8', motif: '#ecc4c4', line: '#9a5e66', rep: [1 / .8, 1 / .8], seed: 92 })), X - 3.6, 1.45, -.4, Math.PI / 2, g);
+  plane(6.5, 2.9, painted(wp), X + 3.6, 1.45, -.4, -Math.PI / 2, g);
+  const lam = flat('#7aa894');
+  box(dX - .5 - (X - 4), .9, .03, lam, (X - 4 + dX - .5) / 2, .45, BZ + .03, g);
+  box(X + 4 - (dX + .5), .9, .03, lam, (X + 4 + dX + .5) / 2, .45, BZ + .03, g);
+  box(8, .05, .06, flat('#f4ece0'), X, .92, BZ + .05, g);
+  box(.03, .9, 6.5, lam, X - 3.57, .45, -.4, g); box(.03, .9, 6.5, lam, X + 3.57, .45, -.4, g);
+  // kapı: kasa, çerçeveli kanat, buzlu cam; ardında akşam mavisi; camın üstünde küçük zil
+  const kasa = flat('#f4ece0');
+  box(.1, 2.24, .14, kasa, dX - .55, 1.12, BZ + .05, g); box(.1, 2.24, .14, kasa, dX + .55, 1.12, BZ + .05, g); box(1.2, .1, .14, kasa, dX, 2.2, BZ + .05, g);
+  const outside = plane(1.0, 2.15, new THREE.MeshBasicMaterial({ color: HDR(.42, .55, 1.05) }), dX, 1.07, BZ - .5, 0, g);
+  const fr = flat('#2f5a54');
+  box(.96, .55, .05, fr, dX, .3, BZ + .02, g); box(.96, .32, .05, fr, dX, 1.96, BZ + .02, g);
+  box(.17, 1.3, .05, fr, dX - .395, 1.15, BZ + .02, g); box(.17, 1.3, .05, fr, dX + .395, 1.15, BZ + .02, g);
+  box(.04, .16, .05, flat('#d8b44a'), dX + .37, 1.0, BZ + .07, g);
+  const glass = new THREE.Mesh(new THREE.PlaneGeometry(.62, 1.3), new THREE.MeshLambertMaterial({ color: '#dce6f4', emissive: '#3a4a74', transparent: true, opacity: .55, depthWrite: false }));
+  glass.position.set(dX, 1.15, BZ + .02); glass.userData.noShadow = true; g.add(glass);
+  { const b = new THREE.Mesh(new THREE.SphereGeometry(.05, 14, 10, 0, Math.PI * 2, 0, Math.PI / 2), flat('#d8b44a', { side: THREE.DoubleSide })); b.position.set(dX, 2.3, BZ + .12); b.userData.noShadow = true; g.add(b); }
+  // camın ardındaki siluet (başta gizli): gövde + yumurta baş, koyu ve düz
+  const kisi = new THREE.Group(); kisi.position.set(dX, 0, BZ - .25); g.add(kisi);
+  const km = new THREE.MeshBasicMaterial({ color: HDR(.13, .12, .24) });
+  { const b = new THREE.Mesh(new THREE.CapsuleGeometry(.24, .7, 6, 16), km); b.position.y = .95; b.scale.z = .5; kisi.add(b);
+    const h = new THREE.Mesh(new THREE.SphereGeometry(.24, 18, 14), km); h.scale.set(1, 1.15, .7); h.position.y = 1.62; kisi.add(h); }
+  kisi.traverse(o => { o.userData.noShadow = true; }); kisi.visible = false;
+  // tabela (arka duvarda, tezgâhın üstünde)
+  box(1.72, .5, .05, flat('#e8c46a'), AT.sign.x, AT.sign.y, BZ + .04, g);
+  plane(1.64, .44, painted(atolyeSign()), AT.sign.x, AT.sign.y, BZ + .068, 0, g);
+  // sağda raflar: kavanozlar, pasta standı
+  const shelfM = painted(woodTex({ base: '#e8d4b8', rep: [1, 1] }));
+  for (const y of [1.35, 1.75]) box(1.3, .04, .28, shelfM, X + 2.6, y, BZ + .15, g);
+  const jarC = ['#e8a05a', '#c86a6a', '#f2d68a', '#8ab49a', '#d4a0c8'];
+  for (let i = 0; i < 5; i++) for (const y of [1.37, 1.77]) { const j = new THREE.Mesh(new THREE.CylinderGeometry(.06, .06, .16, 14), flat(jarC[(i + (y > 1.5 ? 2 : 0)) % 5])); j.position.set(X + 2.1 + i * .25, y + .08, BZ + .15); g.add(j);
+    const lid = new THREE.Mesh(new THREE.CylinderGeometry(.065, .065, .03, 14), flat('#f4ece0')); lid.position.set(X + 2.1 + i * .25, y + .175, BZ + .15); g.add(lid); }
+  // tezgâh: gövde (krem, panelli), koyu tabla
+  const cab = flat('#f0e2cc');
+  box(2.3, AT.top - .04, .6, cab, X + .4, (AT.top - .04) / 2, -1.1, g);
+  for (const dx of [-.75, 0, .75]) box(.66, .7, .02, flat('#7aa894'), X + .4 + dx, .48, -.79, g);
+  box(2.42, .05, .72, flat('#5a4a5a'), X + .4, AT.top - .025, -1.08, g);
+  // cam vitrin (solda), içinde pastalar
+  const vit = new THREE.Mesh(new THREE.BoxGeometry(.9, .32, .5), new THREE.MeshLambertMaterial({ color: '#e8f4ff', transparent: true, opacity: .3, depthWrite: false })); vit.position.set(X - .25, AT.top + .16, -1.1); vit.userData.noShadow = true; g.add(vit);
+  box(.92, .02, .52, flat('#c9a64a'), X - .25, AT.top + .33, -1.1, g);
+  for (const [dx, col, top] of [[-.28, '#f4d0d8', '#e85a7a'], [0, '#f2e2b8', '#7a4a2a'], [.28, '#e8f0d8', '#8ab45a']]) {
+    const ck = new THREE.Mesh(new THREE.CylinderGeometry(.1, .1, .1, 20), flat(col)); ck.position.set(X - .25 + dx, AT.top + .06, -1.1); g.add(ck);
+    const tp = new THREE.Mesh(new THREE.CylinderGeometry(.1, .1, .02, 20), flat(top)); tp.position.set(X - .25 + dx, AT.top + .12, -1.1); g.add(tp); }
+  // tiramisu tepsisi + tabakta bir dilim (önde, sağda)
+  box(.3, .07, .2, flat('#e8d2a8'), X + .7, AT.top + .035, -1.12, g); box(.3, .015, .2, flat('#6a3e2a'), X + .7, AT.top + .077, -1.12, g);
+  box(.32, .02, .22, flat('#c9c4cc'), X + .7, AT.top + .01, -1.12, g);
+  const sl = AT.slice;
+  { const pl = new THREE.Mesh(new THREE.CylinderGeometry(.1, .085, .015, 24), flat('#cfc4c0')); pl.position.set(sl.x, sl.y + .008, sl.z); g.add(pl);
+    const s1 = box(.09, .03, .07, flat('#f2e2c0'), sl.x, sl.y + .03, sl.z, g); s1.rotation.y = .3;
+    const s2 = box(.09, .022, .07, flat('#b88a5a'), sl.x, sl.y + .056, sl.z, g); s2.rotation.y = .3;
+    const s3 = box(.09, .012, .07, flat('#5a3424'), sl.x, sl.y + .073, sl.z, g); s3.rotation.y = .3;
+    const sp = box(.012, .006, .12, flat('#c8ccd4'), sl.x + .07, sl.y + .02, sl.z + .02, g); sp.rotation.y = -.4; }
+  // tezgâhın sağ ucunda vazoda çiçek
+  { const v = new THREE.Mesh(new THREE.CylinderGeometry(.05, .04, .18, 14), flat('#3a7ab8')); v.position.set(X + 1.42, AT.top + .09, -1.18); g.add(v);
+    for (let i = 0; i < 5; i++) { const f = new THREE.Mesh(new THREE.SphereGeometry(.035, 10, 8), flat(i % 2 ? '#f2d04a' : '#f4f0ea')); f.position.set(X + 1.42 + Math.cos(i * 1.3) * .05, AT.top + .24 + (i % 2) * .04, -1.18 + Math.sin(i * 1.3) * .04); g.add(f); } }
+  // önde solda büyük saksı
+  { const pot = new THREE.Mesh(new THREE.CylinderGeometry(.2, .15, .42, 18), flat('#e8e0d4')); pot.position.set(X - 2.5, .21, -1.4); g.add(pot);
+    for (let i = 0; i < 10; i++) { const l = new THREE.Mesh(new THREE.SphereGeometry(.18, 10, 8), flat(i % 2 ? '#4f9a5a' : '#3a7a4a')); l.scale.set(.45, 1.6, .45); const a = i * 2.4;
+      l.position.set(X - 2.5 + Math.cos(a) * .16, .7 + (i % 3) * .15, -1.4 + Math.sin(a) * .12); l.rotation.z = Math.cos(a) * .5; g.add(l); } }
+  // tavan (geniş planlarda üstte boşluk kalmasın)
+  { const c = new THREE.Mesh(new THREE.PlaneGeometry(8, 6.5), flat('#e8d8cc')); c.rotation.x = Math.PI / 2; c.position.set(X, 2.9, -.4); g.add(c); }
+  // sarkıt lambalar (ANA IŞIK): tezgâhın üstünde iki sıcak kubbe
+  for (const px of [X - .05, X + .95]) {
+    const cord = new THREE.Mesh(new THREE.CylinderGeometry(.006, .006, .7, 6), flat('#2a2632')); cord.position.set(px, 2.6, -1.15); g.add(cord);
+    const dome = new THREE.Mesh(new THREE.SphereGeometry(.16, 20, 10, 0, Math.PI * 2, 0, Math.PI / 2), flat('#2f5a54', { side: THREE.DoubleSide })); dome.position.set(px, 2.25, -1.15); dome.userData.noShadow = true; g.add(dome);
+    const inner = new THREE.Mesh(new THREE.CircleGeometry(.15, 20), new THREE.MeshBasicMaterial({ color: HDR(2.1, 1.6, .95) })); inner.rotation.x = Math.PI / 2; inner.position.set(px, 2.252, -1.15); inner.layers.set(1); g.add(inner);
+    glow(g, [px, 2.2, -1.15], '#ffc070', .7, .45);
+  }
+  const key = keySpot('#ffc890', 4.0, [X + .45, 2.3, -.9], [X + .4, .6, -1.5], 62 * DEG, { penumbra: .75 }); L.add(key); L.add(key.target);
+  // dolgu: kapı camından soğuk akşam mavisi, gökyüzü yarıküresi; önden zayıf sıcak (yüzler için)
+  const doorL = new THREE.PointLight('#8fa8ff', 2.0, 0, 1.3); doorL.position.set(dX, 1.5, BZ + .5); L.add(doorL);
+  const hemi = new THREE.HemisphereLight('#9aa8e0', '#5a4048', 1.0); L.add(hemi);
+  const front = new THREE.PointLight('#ffd8b0', 1.5, 0, 1.5); front.position.set(X + .2, 1.8, 1.5); L.add(front);
+  shadows(g);
+  return { g, L, key, hemi, kisi, outside, glass, doorL };
 }
