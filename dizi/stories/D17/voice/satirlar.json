@@ -1,0 +1,22 @@
+{
+ "sesler": {
+  "ic": {"voice": "Vindemiatrix", "fx": "ic", "tempo": 0.97},
+  "ayca": {"voice": "Vindemiatrix", "fx": "oda", "tempo": 1.0},
+  "nihat": {"voice": "Algenib", "fx": "oda", "tempo": 1.0},
+  "kaan": {"voice": "Charon", "fx": "oda", "tempo": 0.95}
+ },
+ "satirlar": [
+  {"id": "L01", "kim": "ic", "metin": "Kapıyı açmadım. Önce telefonumda kaydı başlattım.", "ara": 0.4},
+  {"id": "L02", "kim": "ayca", "metin": "Kimsiniz? Ne getirdiyseniz kapının altından verin.", "ara": 0.35},
+  {"id": "L03", "kim": "kaan", "metin": "Bu zarf size ait. Bankadan geldi.", "ara": 0.5},
+  {"id": "L04", "kim": "ic", "metin": "İçinde bir ipotek kâğıdı vardı. Evimiz bankaya rehin verilmişti.", "ara": 0.4},
+  {"id": "L05", "kim": "ic", "metin": "Altında benim imzam vardı. Ama ben o kâğıdı hiç görmemiştim.", "ara": 0.45},
+  {"id": "L06", "kim": "ic", "metin": "Kira sözleşmemi yanına koydum. İki imza hiç benzemiyordu.", "ara": 0.4},
+  {"id": "L07", "kim": "ic", "metin": "Fotoğrafını çekip avukatım Leyla Hanım'a yolladım.", "ara": 0.45},
+  {"id": "L08", "kim": "ayca", "metin": "Bunu bana neden getirdiniz?", "ara": 0.35},
+  {"id": "L09", "kim": "kaan", "metin": "Çünkü benim adımı da kullandı. Ben Kaan.", "ara": 0.45},
+  {"id": "L10", "kim": "ic", "metin": "Telefondaki Kaan, Selin çıkmıştı. Bu ise gerçek bir adamdı.", "ara": 0.4},
+  {"id": "L11", "kim": "kaan", "metin": "Bu zarfı bana karım verdi. Derya.", "ara": 0.6},
+  {"id": "L12", "kim": "ic", "metin": "Derya neden şimdi bana yardım ediyordu? Yoksa bu da yeni bir oyun muydu?", "ara": 0.8}
+ ]
+}
