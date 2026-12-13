@@ -1,0 +1,22 @@
+{
+ "sesler": {
+  "ic": {"voice": "Vindemiatrix", "fx": "ic", "tempo": 0.97},
+  "ayca": {"voice": "Vindemiatrix", "fx": "oda", "tempo": 1.0},
+  "nihat": {"voice": "Algenib", "fx": "oda", "tempo": 1.0},
+  "derya": {"voice": "Kore", "fx": "oda", "tempo": 0.97}
+ },
+ "satirlar": [
+  {"id": "L01", "kim": "ic", "metin": "Yardım mı, oyun mu? Öğrenmek için Derya'yı atölyeye ben çağırdım.", "ara": 0.4},
+  {"id": "L02", "kim": "ic", "metin": "Önüne bir tiramisu koydum. Telefonum vitrinin arkasında kayıttaydı.", "ara": 0.45},
+  {"id": "L03", "kim": "derya", "metin": "Ayça, ben senin tarafındayım. Nihat beni de kandırdı.", "ara": 0.4},
+  {"id": "L04", "kim": "ic", "metin": "Sesi yine fazla sakindi. Ben de sakin kaldım.", "ara": 0.35},
+  {"id": "L05", "kim": "ayca", "metin": "Sabah bankayı aradım. Kredi donduruldu.", "ara": 0.35},
+  {"id": "L06", "kim": "derya", "metin": "Donduruldu mu? Ama o paranın yarısı benimdi!", "ara": 0.5},
+  {"id": "L07", "kim": "ic", "metin": "Birden sustu. Ağzından kaçmıştı.", "ara": 0.35},
+  {"id": "L08", "kim": "ayca", "metin": "Teşekkürler Derya. Hepsi kayıtta.", "ara": 0.45},
+  {"id": "L09", "kim": "ic", "metin": "Yardım değildi. Payını alamayınca Nihat'ı bana satmıştı.", "ara": 0.4},
+  {"id": "L10", "kim": "ic", "metin": "Tiramisuya dokunmadan çıktı. Ama camın ardında durup birini aradı.", "ara": 0.4},
+  {"id": "L11", "kim": "derya", "metin": "Kaan, plan değişti. Ayça avukata gitmiş.", "ara": 0.6},
+  {"id": "L12", "kim": "ic", "metin": "Plan mı? Zarfı kapıma getiren Kaan da mı bu oyunun içindeydi?", "ara": 0.8}
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "DUR": 54.78,
+ "cues": [
+  {
+   "t": 0,
+   "type": "gece",
+   "dur": 51.58
+  },
+  {
+   "t": 0.738,
+   "type": "klik"
+  },
+  {
+   "t": 1.125,
+   "type": "whoosh"
+  },
+  {
+   "t": 2.1,
+   "type": "whoosh"
+  },
+  {
+   "t": 5.475,
+   "type": "whoosh"
+  },
+  {
+   "t": 6.203,
+   "type": "kumas"
+  },
+  {
+   "t": 7.987,
+   "type": "whoosh"
+  },
+  {
+   "t": 10.9,
+   "type": "whoosh"
+  },
+  {
+   "t": 15.225,
+   "type": "whoosh"
+  },
+  {
+   "t": 18.95,
+   "type": "whoosh"
+  },
+  {
+   "t": 22.375,
+   "type": "whoosh"
+  },
+  {
+   "t": 28.875,
+   "type": "whoosh"
+  },
+  {
+   "t": 31.75,
+   "type": "whoosh"
+  },
+  {
+   "t": 36.35,
+   "type": "whoosh"
+  },
+  {
+   "t": 45.7,
+   "type": "whoosh"
+  },
+  {
+   "t": 20.705,
+   "type": "whoosh"
+  },
+  {
+   "t": 21.39,
+   "type": "vurgu"
+  },
+  {
+   "t": 25.304,
+   "type": "vurgu"
+  },
+  {
+   "t": 27.225,
+   "type": "whoosh"
+  },
+  {
+   "t": 30.112,
+   "type": "whoosh"
+  },
+  {
+   "t": 30.831,
+   "type": "klik"
+  },
+  {
+   "t": 32.95,
+   "type": "whoosh"
+  },
+  {
+   "t": 37.55,
+   "type": "kapi"
+  },
+  {
+   "t": 38,
+   "type": "whoosh"
+  },
+  {
+   "t": 38.65,
+   "type": "kapi_kapan"
+  },
+  {
+   "t": 42.5,
+   "type": "vurgu"
+  },
+  {
+   "t": 45.8,
+   "type": "kalp",
+   "dur": 4.975000000000003
+  },
+  {
+   "t": 50.675,
+   "type": "vurgu"
+  },
+  {
+   "t": 51.58,
+   "type": "son",
+   "dur": 3.2
+  }
+ ]
+}
