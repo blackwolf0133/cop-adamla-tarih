@@ -1,0 +1,700 @@
+{
+ "words": [
+  {
+   "word": "Yardım",
+   "start": 0.25,
+   "end": 0.81,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "mı,",
+   "start": 0.81,
+   "end": 0.99,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "oyun",
+   "start": 0.99,
+   "end": 1.37,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "mu?",
+   "start": 1.37,
+   "end": 1.69,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "Öğrenmek",
+   "start": 2.05,
+   "end": 2.75,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "için",
+   "start": 2.75,
+   "end": 2.99,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "Derya'yı",
+   "start": 2.99,
+   "end": 3.59,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "atölyeye",
+   "start": 3.59,
+   "end": 4.13,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "ben",
+   "start": 4.13,
+   "end": 4.33,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "çağırdım.",
+   "start": 4.33,
+   "end": 4.91,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "Önüne",
+   "start": 5.451,
+   "end": 5.771,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "bir",
+   "start": 5.771,
+   "end": 5.911,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "tiramisu",
+   "start": 5.911,
+   "end": 6.351,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "koydum.",
+   "start": 6.351,
+   "end": 7.131,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "Telefonum",
+   "start": 7.131,
+   "end": 7.751,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "vitrinin",
+   "start": 7.751,
+   "end": 8.211,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "arkasında",
+   "start": 8.211,
+   "end": 8.731,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "kayıttaydı.",
+   "start": 8.731,
+   "end": 9.451,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "Ayça,",
+   "start": 9.98,
+   "end": 10.4,
+   "line": "L03",
+   "kim": "derya"
+  },
+  {
+   "word": "ben",
+   "start": 10.62,
+   "end": 10.96,
+   "line": "L03",
+   "kim": "derya"
+  },
+  {
+   "word": "senin",
+   "start": 10.96,
+   "end": 11.26,
+   "line": "L03",
+   "kim": "derya"
+  },
+  {
+   "word": "tarafındayım.",
+   "start": 11.26,
+   "end": 12.08,
+   "line": "L03",
+   "kim": "derya"
+  },
+  {
+   "word": "Nihat",
+   "start": 12.38,
+   "end": 12.8,
+   "line": "L03",
+   "kim": "derya"
+  },
+  {
+   "word": "beni",
+   "start": 12.8,
+   "end": 13.04,
+   "line": "L03",
+   "kim": "derya"
+  },
+  {
+   "word": "de",
+   "start": 13.04,
+   "end": 13.24,
+   "line": "L03",
+   "kim": "derya"
+  },
+  {
+   "word": "kandırdı.",
+   "start": 13.24,
+   "end": 13.8,
+   "line": "L03",
+   "kim": "derya"
+  },
+  {
+   "word": "Sesi",
+   "start": 14.267,
+   "end": 14.647,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "yine",
+   "start": 14.647,
+   "end": 14.887,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "fazla",
+   "start": 14.887,
+   "end": 15.207,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "sakindi.",
+   "start": 15.207,
+   "end": 15.947,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "Ben",
+   "start": 16.367,
+   "end": 16.627,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "de",
+   "start": 16.627,
+   "end": 16.747,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "sakin",
+   "start": 16.747,
+   "end": 17.107,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "kaldım.",
+   "start": 17.107,
+   "end": 17.507,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "Sabah",
+   "start": 17.933,
+   "end": 18.333,
+   "line": "L05",
+   "kim": "ayca"
+  },
+  {
+   "word": "bankayı",
+   "start": 18.333,
+   "end": 18.833,
+   "line": "L05",
+   "kim": "ayca"
+  },
+  {
+   "word": "aradım.",
+   "start": 18.833,
+   "end": 19.193,
+   "line": "L05",
+   "kim": "ayca"
+  },
+  {
+   "word": "Kredi",
+   "start": 19.473,
+   "end": 19.913,
+   "line": "L05",
+   "kim": "ayca"
+  },
+  {
+   "word": "donduruldu.",
+   "start": 19.913,
+   "end": 20.613,
+   "line": "L05",
+   "kim": "ayca"
+  },
+  {
+   "word": "Donduruldu",
+   "start": 21.145,
+   "end": 21.885,
+   "line": "L06",
+   "kim": "derya"
+  },
+  {
+   "word": "mu?",
+   "start": 21.885,
+   "end": 21.985,
+   "line": "L06",
+   "kim": "derya"
+  },
+  {
+   "word": "Ama",
+   "start": 21.985,
+   "end": 22.665,
+   "line": "L06",
+   "kim": "derya"
+  },
+  {
+   "word": "o",
+   "start": 22.665,
+   "end": 22.905,
+   "line": "L06",
+   "kim": "derya"
+  },
+  {
+   "word": "paranın",
+   "start": 22.905,
+   "end": 23.265,
+   "line": "L06",
+   "kim": "derya"
+  },
+  {
+   "word": "yarısı",
+   "start": 23.265,
+   "end": 23.805,
+   "line": "L06",
+   "kim": "derya"
+  },
+  {
+   "word": "benimdi!",
+   "start": 23.805,
+   "end": 24.445,
+   "line": "L06",
+   "kim": "derya"
+  },
+  {
+   "word": "Birden",
+   "start": 24.953,
+   "end": 25.293,
+   "line": "L07",
+   "kim": "ic"
+  },
+  {
+   "word": "sustu.",
+   "start": 25.293,
+   "end": 25.993,
+   "line": "L07",
+   "kim": "ic"
+  },
+  {
+   "word": "Ağzından",
+   "start": 26.093,
+   "end": 26.613,
+   "line": "L07",
+   "kim": "ic"
+  },
+  {
+   "word": "kaçmıştı.",
+   "start": 26.613,
+   "end": 27.253,
+   "line": "L07",
+   "kim": "ic"
+  },
+  {
+   "word": "Teşekkürler",
+   "start": 27.825,
+   "end": 28.465,
+   "line": "L08",
+   "kim": "ayca"
+  },
+  {
+   "word": "Derya.",
+   "start": 28.465,
+   "end": 29.085,
+   "line": "L08",
+   "kim": "ayca"
+  },
+  {
+   "word": "Hepsi",
+   "start": 29.185,
+   "end": 29.445,
+   "line": "L08",
+   "kim": "ayca"
+  },
+  {
+   "word": "kayıtta.",
+   "start": 29.445,
+   "end": 29.885,
+   "line": "L08",
+   "kim": "ayca"
+  },
+  {
+   "word": "Yardım",
+   "start": 30.313,
+   "end": 30.713,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "değildi.",
+   "start": 30.713,
+   "end": 31.273,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "Payını",
+   "start": 31.793,
+   "end": 32.253,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "alamayınca",
+   "start": 32.253,
+   "end": 33.013,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "Nihat'ı",
+   "start": 33.013,
+   "end": 33.533,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "bana",
+   "start": 33.533,
+   "end": 33.693,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "satmıştı.",
+   "start": 33.693,
+   "end": 34.313,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "Tiramisuya",
+   "start": 34.835,
+   "end": 35.795,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "dokunmadan",
+   "start": 35.795,
+   "end": 36.315,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "çıktı.",
+   "start": 36.315,
+   "end": 36.635,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "Ama",
+   "start": 36.635,
+   "end": 37.093,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "camın",
+   "start": 37.093,
+   "end": 37.855,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "ardında",
+   "start": 37.855,
+   "end": 38.235,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "durup",
+   "start": 38.235,
+   "end": 38.595,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "birini",
+   "start": 38.595,
+   "end": 38.955,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "aradı.",
+   "start": 38.955,
+   "end": 39.275,
+   "line": "L10",
+   "kim": "ic"
+  },
+  {
+   "word": "Kaan,",
+   "start": 40.014,
+   "end": 40.374,
+   "line": "L11",
+   "kim": "derya"
+  },
+  {
+   "word": "plan",
+   "start": 40.374,
+   "end": 40.894,
+   "line": "L11",
+   "kim": "derya"
+  },
+  {
+   "word": "değişti.",
+   "start": 40.894,
+   "end": 41.514,
+   "line": "L11",
+   "kim": "derya"
+  },
+  {
+   "word": "Ayça",
+   "start": 41.894,
+   "end": 42.254,
+   "line": "L11",
+   "kim": "derya"
+  },
+  {
+   "word": "avukata",
+   "start": 42.254,
+   "end": 42.654,
+   "line": "L11",
+   "kim": "derya"
+  },
+  {
+   "word": "gitmiş.",
+   "start": 42.654,
+   "end": 43.014,
+   "line": "L11",
+   "kim": "derya"
+  },
+  {
+   "word": "Plan",
+   "start": 43.961,
+   "end": 44.241,
+   "line": "L12",
+   "kim": "ic"
+  },
+  {
+   "word": "mı?",
+   "start": 44.241,
+   "end": 44.521,
+   "line": "L12",
+   "kim": "ic"
+  },
+  {
+   "word": "Zarfı",
+   "start": 45.181,
+   "end": 45.621,
+   "line": "L12",
+   "kim": "ic"
+  },
+  {
+   "word": "kapıma",
+   "start": 45.621,
+   "end": 45.981,
+   "line": "L12",
+   "kim": "ic"
+  },
+  {
+   "word": "getiren",
+   "start": 45.981,
+   "end": 46.381,
+   "line": "L12",
+   "kim": "ic"
+  },
+  {
+   "word": "Kaan",
+   "start": 46.381,
+   "end": 46.821,
+   "line": "L12",
+   "kim": "ic"
+  },
+  {
+   "word": "da",
+   "start": 46.821,
+   "end": 46.901,
+   "line": "L12",
+   "kim": "ic"
+  },
+  {
+   "word": "mı",
+   "start": 46.901,
+   "end": 47.021,
+   "line": "L12",
+   "kim": "ic"
+  },
+  {
+   "word": "bu",
+   "start": 47.021,
+   "end": 47.161,
+   "line": "L12",
+   "kim": "ic"
+  },
+  {
+   "word": "oyunun",
+   "start": 47.161,
+   "end": 47.461,
+   "line": "L12",
+   "kim": "ic"
+  },
+  {
+   "word": "içindeydi?",
+   "start": 47.461,
+   "end": 48.101,
+   "line": "L12",
+   "kim": "ic"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "kim": "ic",
+   "start": 0.25,
+   "end": 5.001,
+   "text": "Yardım mı, oyun mu? Öğrenmek için Derya'yı atölyeye ben çağırdım."
+  },
+  {
+   "id": "L02",
+   "kim": "ic",
+   "start": 5.451,
+   "end": 9.58,
+   "text": "Önüne bir tiramisu koydum. Telefonum vitrinin arkasında kayıttaydı."
+  },
+  {
+   "id": "L03",
+   "kim": "derya",
+   "start": 9.98,
+   "end": 13.917,
+   "text": "Ayça, ben senin tarafındayım. Nihat beni de kandırdı."
+  },
+  {
+   "id": "L04",
+   "kim": "ic",
+   "start": 14.267,
+   "end": 17.583,
+   "text": "Sesi yine fazla sakindi. Ben de sakin kaldım."
+  },
+  {
+   "id": "L05",
+   "kim": "ayca",
+   "start": 17.933,
+   "end": 20.645,
+   "text": "Sabah bankayı aradım. Kredi donduruldu."
+  },
+  {
+   "id": "L06",
+   "kim": "derya",
+   "start": 21.145,
+   "end": 24.603,
+   "text": "Donduruldu mu? Ama o paranın yarısı benimdi!"
+  },
+  {
+   "id": "L07",
+   "kim": "ic",
+   "start": 24.953,
+   "end": 27.375,
+   "text": "Birden sustu. Ağzından kaçmıştı."
+  },
+  {
+   "id": "L08",
+   "kim": "ayca",
+   "start": 27.825,
+   "end": 29.913,
+   "text": "Teşekkürler Derya. Hepsi kayıtta."
+  },
+  {
+   "id": "L09",
+   "kim": "ic",
+   "start": 30.313,
+   "end": 34.435,
+   "text": "Yardım değildi. Payını alamayınca Nihat'ı bana satmıştı."
+  },
+  {
+   "id": "L10",
+   "kim": "ic",
+   "start": 34.835,
+   "end": 39.414,
+   "text": "Tiramisuya dokunmadan çıktı. Ama camın ardında durup birini aradı."
+  },
+  {
+   "id": "L11",
+   "kim": "derya",
+   "start": 40.014,
+   "end": 43.161,
+   "text": "Kaan, plan değişti. Ayça avukata gitmiş."
+  },
+  {
+   "id": "L12",
+   "kim": "ic",
+   "start": 43.961,
+   "end": 48.2,
+   "text": "Plan mı? Zarfı kapıma getiren Kaan da mı bu oyunun içindeydi?"
+  }
+ ],
+ "dur": 48.6
+}
