@@ -1,0 +1,52 @@
+{
+ "sesler": {
+  "adam": {
+   "voice": "Orus",
+   "fx": "oda",
+   "tempo": 1.0
+  },
+  "azrail": {
+   "voice": "Charon",
+   "fx": "oda",
+   "tempo": 0.97
+  }
+ },
+ "satirlar": [
+  {
+   "id": "L01",
+   "kim": "adam",
+   "metin": "Dur! Lütfen! Sana para veririm. Hepsini al!",
+   "ara": 0.5
+  },
+  {
+   "id": "L02",
+   "kim": "azrail",
+   "metin": "Paranın burada hiçbir değeri yok.",
+   "ara": 0.5
+  },
+  {
+   "id": "L03",
+   "kim": "adam",
+   "metin": "O zaman bir yıl daha ver. Aileme hiç vakit ayıramadım.",
+   "ara": 0.5
+  },
+  {
+   "id": "L04",
+   "kim": "azrail",
+   "metin": "Binlerce günün vardı. Hepsini para sayarak harcadın.",
+   "ara": 0.5
+  },
+  {
+   "id": "L05",
+   "kim": "adam",
+   "metin": "O zaman bir dakika. Sadece annemi arayayım.",
+   "ara": 0.5
+  },
+  {
+   "id": "L06",
+   "kim": "azrail",
+   "metin": "O senin aramanı yıllarca bekledi.",
+   "ara": 0.5
+  }
+ ]
+}
