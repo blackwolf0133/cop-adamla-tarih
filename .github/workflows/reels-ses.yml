@@ -8,7 +8,7 @@ on:
         description: "reels_ses altındaki klasör (ör. 901)"
         required: true
 permissions:
-  contents: read
+  contents: write
 jobs:
   ses:
     runs-on: ubuntu-latest
@@ -25,7 +25,11 @@ jobs:
           PYTHONUNBUFFERED: "1"
           BOLUM: ${{ inputs.bolum }}
         run: python dizi/tools/ses_uret.py "reels_ses/$BOLUM"
-      - uses: actions/upload-artifact@v4
-        with:
-          name: ses-${{ inputs.bolum }}
-          path: reels_ses/${{ inputs.bolum }}/voice
+      - name: Geçici sürüme koy
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BOLUM: ${{ inputs.bolum }}
+        run: |
+          cd "reels_ses/$BOLUM/voice" && zip -q -r /tmp/ses.zip satir words.json
+          gh release delete "reels-ses-$BOLUM" --cleanup-tag -y --repo "${{ github.repository }}" 2>/dev/null || true
+          gh release create "reels-ses-$BOLUM" /tmp/ses.zip --prerelease --title "Reels sesi $BOLUM" --notes "Geçici ses dosyaları; paylaşım yapılmaz." --repo "${{ github.repository }}"
