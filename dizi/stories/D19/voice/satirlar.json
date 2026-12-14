@@ -1,0 +1,22 @@
+{
+ "sesler": {
+  "ic": {"voice": "Vindemiatrix", "fx": "ic", "tempo": 0.97},
+  "ayca": {"voice": "Vindemiatrix", "fx": "oda", "tempo": 1.0},
+  "nihat": {"voice": "Algenib", "fx": "oda", "tempo": 1.0},
+  "kaan": {"voice": "Charon", "fx": "oda", "tempo": 0.95}
+ },
+ "satirlar": [
+  {"id": "L01", "kim": "ic", "metin": "Kaan oyunun içinde miydi? Bunu ona doğrudan sordum.", "ara": 0.4},
+  {"id": "L02", "kim": "ayca", "metin": "Derya dün akşam sizi aradı mı?", "ara": 0.4},
+  {"id": "L03", "kim": "kaan", "metin": "Aradı. Ben de kaydettim. Ona çoktan güvenmiyorum.", "ara": 0.4},
+  {"id": "L04", "kim": "ic", "metin": "Demek Kaan da benim gibi sessizce kanıt topluyordu.", "ara": 0.35},
+  {"id": "L05", "kim": "kaan", "metin": "Bir şey daha. O imzayı Nihat atmadı. Derya attı.", "ara": 0.45},
+  {"id": "L06", "kim": "ic", "metin": "Ben söze değil, kanıta inanırdım.", "ara": 0.5},
+  {"id": "L07", "kim": "ic", "metin": "Gece eski evden doğum günü kartlarımı aldım. Hepsini Derya yazmıştı.", "ara": 0.4},
+  {"id": "L08", "kim": "ic", "metin": "Sahte imzayı bir kartın yanına koydum. Aynı kıvrık A harfi.", "ara": 0.5},
+  {"id": "L09", "kim": "ic", "metin": "Kutunun dibinde bir fotoğraf daha vardı.", "ara": 0.35},
+  {"id": "L10", "kim": "ic", "metin": "Derya ile Nihat, sahilde. Arkasında Derya'nın yazısı: İlk yıl dönümümüz.", "ara": 0.45},
+  {"id": "L11", "kim": "ic", "metin": "Ama beni Nihat'la Derya tanıştırmıştı.", "ara": 0.4},
+  {"id": "L12", "kim": "ic", "metin": "Onlar bir zamanlar sevgili miydi? Peki beni Nihat'a neden vermişti?", "ara": 0.8}
+ ]
+}
