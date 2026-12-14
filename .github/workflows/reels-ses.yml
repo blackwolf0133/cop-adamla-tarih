@@ -23,6 +23,7 @@ jobs:
       - env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PYTHONUNBUFFERED: "1"
+          TOPLU: "0"
           BOLUM: ${{ inputs.bolum }}
         run: python dizi/tools/ses_uret.py "reels_ses/$BOLUM"
       - name: Geçici sürüme koy
