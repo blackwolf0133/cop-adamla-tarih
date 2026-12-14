@@ -1,0 +1,51 @@
+{
+ "sesler": {
+  "adam": {
+   "voice": "Orus",
+   "fx": "oda",
+   "tempo": 1.0
+  },
+  "azrail": {
+   "voice": "Charon",
+   "fx": "oda",
+   "tempo": 0.97
+  },
+  "kadin": {
+   "voice": "Kore",
+   "fx": "oda",
+   "tempo": 1.0
+  }
+ },
+ "satirlar": [
+  {
+   "id": "L01",
+   "kim": "kadin",
+   "metin": "Mutfakta böcek var!",
+   "ara": 0.5
+  },
+  {
+   "id": "L02",
+   "kim": "adam",
+   "metin": "Ben varken korkma.",
+   "ara": 0.5
+  },
+  {
+   "id": "L03",
+   "kim": "adam",
+   "metin": "Uçuyor! Bu uçuyor!",
+   "ara": 0.5
+  },
+  {
+   "id": "L04",
+   "kim": "kadin",
+   "metin": "Hani sen vardın?",
+   "ara": 0.5
+  },
+  {
+   "id": "L05",
+   "kim": "azrail",
+   "metin": "Ben bile girmem oraya.",
+   "ara": 0.5
+  }
+ ]
+}

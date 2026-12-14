@@ -1,0 +1,46 @@
+{
+ "sesler": {
+  "adam": {
+   "voice": "Orus",
+   "fx": "oda",
+   "tempo": 1.0
+  },
+  "cocuk": {
+   "voice": "Leda",
+   "fx": "oda",
+   "tempo": 1.0
+  }
+ },
+ "satirlar": [
+  {
+   "id": "L01",
+   "kim": "cocuk",
+   "metin": "Baba, bir saatin kaç para?",
+   "ara": 0.5
+  },
+  {
+   "id": "L02",
+   "kim": "adam",
+   "metin": "Neden sordun? İşim var.",
+   "ara": 0.5
+  },
+  {
+   "id": "L03",
+   "kim": "cocuk",
+   "metin": "Kumbaramda biraz param var.",
+   "ara": 0.5
+  },
+  {
+   "id": "L04",
+   "kim": "adam",
+   "metin": "Ne alacaksın?",
+   "ara": 0.5
+  },
+  {
+   "id": "L05",
+   "kim": "cocuk",
+   "metin": "Senin bir saatini.",
+   "ara": 0.5
+  }
+ ]
+}

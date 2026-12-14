@@ -1,0 +1,50 @@
+{
+ "sesler": {
+  "adam": {
+   "voice": "Orus",
+   "fx": "oda",
+   "tempo": 1.0
+  },
+  "adam2": {
+   "voice": "Orus",
+   "fx": "oda",
+   "tempo": 1.0
+  },
+  "kadin": {
+   "voice": "Kore",
+   "fx": "oda",
+   "tempo": 1.0
+  },
+  "kadin2": {
+   "voice": "Kore",
+   "fx": "oda",
+   "tempo": 1.0
+  }
+ },
+ "satirlar": [
+  {
+   "id": "L01",
+   "kim": "kadin",
+   "metin": "Neredeydin? Yine mi geç kaldın?",
+   "ara": 0.5
+  },
+  {
+   "id": "L02",
+   "kim": "adam",
+   "metin": "Keşke gelmeseydim.",
+   "ara": 0.5
+  },
+  {
+   "id": "L03",
+   "kim": "kadin2",
+   "metin": "Yorulmuşsun. Gel, çay koydum.",
+   "ara": 0.5
+  },
+  {
+   "id": "L04",
+   "kim": "adam2",
+   "metin": "İyi ki evim var.",
+   "ara": 0.5
+  }
+ ]
+}

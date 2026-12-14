@@ -1,0 +1,45 @@
+{
+ "sesler": {
+  "a1": {
+   "voice": "Puck",
+   "fx": "oda",
+   "tempo": 1.0
+  },
+  "a2": {
+   "voice": "Enceladus",
+   "fx": "oda",
+   "tempo": 1.0
+  },
+  "adam": {
+   "voice": "Orus",
+   "fx": "oda",
+   "tempo": 1.0
+  }
+ },
+ "satirlar": [
+  {
+   "id": "L01",
+   "kim": "adam",
+   "metin": "Durun! Önünüze bakın!",
+   "ara": 0.5
+  },
+  {
+   "id": "L02",
+   "kim": "a1",
+   "metin": "Herkes gidiyor, demek doğru yol.",
+   "ara": 0.5
+  },
+  {
+   "id": "L03",
+   "kim": "adam",
+   "metin": "Herkesin gitmesi onu doğru yapmaz.",
+   "ara": 0.5
+  },
+  {
+   "id": "L04",
+   "kim": "a2",
+   "metin": "Bir dakika. Ben neredeyim?",
+   "ara": 0.5
+  }
+ ]
+}

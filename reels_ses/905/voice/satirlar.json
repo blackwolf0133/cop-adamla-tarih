@@ -1,0 +1,50 @@
+{
+ "sesler": {
+  "adam": {
+   "voice": "Orus",
+   "fx": "oda",
+   "tempo": 1.0
+  },
+  "adam2": {
+   "voice": "Orus",
+   "fx": "oda",
+   "tempo": 1.0
+  },
+  "kadin": {
+   "voice": "Kore",
+   "fx": "oda",
+   "tempo": 1.0
+  },
+  "kadin2": {
+   "voice": "Kore",
+   "fx": "oda",
+   "tempo": 1.0
+  }
+ },
+ "satirlar": [
+  {
+   "id": "L01",
+   "kim": "adam",
+   "metin": "Ben hallederim, sen karışma.",
+   "ara": 0.5
+  },
+  {
+   "id": "L02",
+   "kim": "kadin",
+   "metin": "İyi, tek başına it.",
+   "ara": 0.5
+  },
+  {
+   "id": "L03",
+   "kim": "kadin2",
+   "metin": "Ağır mı? Ver, birlikte itelim.",
+   "ara": 0.5
+  },
+  {
+   "id": "L04",
+   "kim": "adam2",
+   "metin": "Seninle hafifledi.",
+   "ara": 0.5
+  }
+ ]
+}
