@@ -1,0 +1,21 @@
+{
+ "sesler": {
+  "ic": {"voice": "Vindemiatrix", "fx": "ic", "tempo": 0.97},
+  "ayca": {"voice": "Vindemiatrix", "fx": "oda", "tempo": 1.0},
+  "nihat": {"voice": "Algenib", "fx": "oda", "tempo": 1.0}
+ },
+ "satirlar": [
+  {"id": "L01", "kim": "ic", "metin": "Sevgili miydiler? Nihat'ı, o fotoğraftaki sahile çağırdım.", "ara": 0.4},
+  {"id": "L02", "kim": "nihat", "metin": "Senden önceydi Ayça. Unutmuştum bile.", "ara": 0.4},
+  {"id": "L03", "kim": "ic", "metin": "Fotoğrafa yeniden baktım. Kolunda bir saat vardı.", "ara": 0.4},
+  {"id": "L04", "kim": "ayca", "metin": "Bu saati sana ben aldım. Beşinci yıl dönümümüzde.", "ara": 0.6},
+  {"id": "L05", "kim": "ic", "metin": "Derya beni ona vermemişti. Onu benden almıştı.", "ara": 0.45},
+  {"id": "L06", "kim": "nihat", "metin": "Ben bitirmek istedim. Derya susmak için para istedi.", "ara": 0.4},
+  {"id": "L07", "kim": "ic", "metin": "Demek borç dediği buydu. Evimiz, bir sırrın bedeliydi.", "ara": 0.4},
+  {"id": "L08", "kim": "ayca", "metin": "Şimdi bunların hepsini yaz. Altına da kendi imzanı at.", "ara": 0.4},
+  {"id": "L09", "kim": "ic", "metin": "Yazdı, imzaladı. Avukatım için artık gerçek bir itiraf vardı.", "ara": 0.5},
+  {"id": "L10", "kim": "ic", "metin": "O gidince fotoğrafa büyüteçle baktım.", "ara": 0.35},
+  {"id": "L11", "kim": "ic", "metin": "Saatin camında biri yansıyordu. Elinde bir fotoğraf makinesi vardı.", "ara": 0.5},
+  {"id": "L12", "kim": "ic", "metin": "Demek o gün sahilde üçüncü biri daha vardı. Onları çeken kimdi?", "ara": 0.8}
+ ]
+}

@@ -1,4 +1,4 @@
-// ev.js — Ayça ile Nihat'ın evi: bölümlerin ortak setleri (yatak odası, antre, salon penceresi, merdiven, sahil kafe, asansör, otopark, mutfak, kafe içi, atölye).
+// ev.js — Ayça ile Nihat'ın evi: bölümlerin ortak setleri (yatak odası, antre, salon penceresi, merdiven, sahil kafe, asansör, otopark, mutfak, kafe içi, atölye, sahil).
 // Kurallar (yumurta-stili): her sette görünen BİR ana ışık, sıcak-soğuk karşıtlığı, gerçek gölgeler, büyük duvarlarda desen,
 // hiçbir yüzey başka bir yüzeyle aynı düzlemde değil (titreme), saf siyah yok.
 import * as THREE from 'three';
@@ -1078,4 +1078,78 @@ export function atolye(scene) {
   const front = new THREE.PointLight('#ffd8b0', 1.5, 0, 1.5); front.position.set(X + .2, 1.8, 1.5); L.add(front);
   shadows(g);
   return { g, L, key, hemi, kisi, outside, glass, doorL };
+}
+
+// ---------------------------------------------------------------- SAHİL (x ≈ 1000), gün batımı, D20 "Saat"
+// Derya ile Nihat'ın eski fotoğrafındaki sahil; kamera önden (+z) bakar. Önde bele kadar taş duvar (üstü y = SH.top, masa gibi kullanılır),
+// Ayça (sağ) ve Nihat (sol) duvarın ARKASINDA durur. Arkada korkuluk, deniz ve ANA IŞIK: ufka inen güneş (görünür, sıcak);
+// soğuk karşıt: mor gökyüzü ve denizden gelen mavi dolgu. Solda sokak feneri, korkulukta can simidi, sağda bank.
+export const SH = { x: 1000, top: .95, ayca: V(1000.5, 0, -1.65), nihat: V(999.55, 0, -1.65), sun: V(1000.3, 4.2, -14) };
+function sunsetSeaTex(w = 4096, h = 2048) {
+  // panorama: 100° geniş, yükseklik -12°…30°; ufuk 0°'de; güneş ortada, alçakta; denizde ışık yolu
+  const [c, g] = cv(w, h), az = 100, e0 = -12, e1 = 30, X = r => w * (.5 + r / az), Y = e => h * (1 - (e - e0) / (e1 - e0)), s = w / az, R = rng(107);
+  const INK = 'rgba(52,26,64,.8)';
+  let gr = g.createLinearGradient(0, Y(e1), 0, Y(0));
+  gr.addColorStop(0, D('#5a5ab0')); gr.addColorStop(.4, D('#a878b8')); gr.addColorStop(.72, D('#f09a88')); gr.addColorStop(1, D('#ffd48a'));
+  g.fillStyle = gr; g.fillRect(0, 0, w, Y(0));
+  const sx = X(-1), sy = Y(6.5), sr = 2.3 * s;
+  const halo = g.createRadialGradient(sx, sy, sr * .7, sx, sy, sr * 6); halo.addColorStop(0, 'rgba(255,226,150,.85)'); halo.addColorStop(1, 'rgba(255,170,110,0)');
+  g.fillStyle = halo; g.fillRect(sx - sr * 7, sy - sr * 7, sr * 14, sr * 14);
+  g.fillStyle = D('#fff0b8'); g.beginPath(); g.arc(sx, sy, sr, 0, 6.29); g.fill();
+  // ince, yatay akşam bulutları
+  for (const [r, e, k] of [[-18, 13, 1.5], [10, 15, 1.2], [26, 9, 1.4], [-34, 8, 1.2], [-7, 20, 1.3], [38, 19, 1.5], [15, 23, 1]]) {
+    const x = X(r), y = Y(e), u = s * k; g.fillStyle = D(e > 14 ? '#d89ac0' : '#ffc0a0');
+    for (const [dx, dy, a, b] of [[0, 0, 4, .45], [-1.6, -.4, 2.2, .4], [1.8, .35, 2.6, .35]]) { g.beginPath(); g.ellipse(x + dx * u, y + dy * u, a * u, b * u, 0, 0, 6.29); g.fill(); } }
+  // karşı kıyı
+  g.fillStyle = D('#8a5a92'); g.beginPath(); g.moveTo(0, Y(0));
+  for (let x = 0; x <= w; x += 32) g.lineTo(x, Y(1.3 + Math.sin(x / 280) * .8 + Math.sin(x / 100) * .3)); g.lineTo(w, Y(0)); g.closePath(); g.fill();
+  g.strokeStyle = INK; g.lineWidth = 4; g.stroke();
+  for (let i = 0; i < 200; i++) { g.fillStyle = D('#ffd88a'); g.globalAlpha = .5 + R() * .5; g.fillRect(R() * w, Y(.15 + R()), 5, 5); } g.globalAlpha = 1;
+  // deniz + güneş yolu
+  gr = g.createLinearGradient(0, Y(0), 0, h); gr.addColorStop(0, D('#c87a98')); gr.addColorStop(.35, D('#6a5aa8')); gr.addColorStop(1, D('#3a4488'));
+  g.fillStyle = gr; g.fillRect(0, Y(0), w, h - Y(0));
+  for (let i = 0; i < 800; i++) { const y = Y(-R() * 12), x = R() * w; g.strokeStyle = D(R() < .5 ? '#a878b8' : '#4a4a98'); g.lineWidth = 2 + R() * 3; g.beginPath(); g.moveTo(x, y); g.lineTo(x + 20 + R() * 80, y); g.stroke(); }
+  for (let i = 0; i < 380; i++) { const e = -R() * 12, sp = (1 + -e * .7) * s * .7; g.fillStyle = D(R() < .6 ? '#ffe09a' : '#ffb880'); g.globalAlpha = .5 + R() * .5; g.fillRect(sx + (R() - .5) * sp * 2, Y(e), 14 + R() * 40, 4 + R() * 3); }
+  g.globalAlpha = 1;
+  g.strokeStyle = INK; g.lineWidth = 5; g.lineCap = 'round';
+  for (const [r, e] of [[-6, 11], [-4, 12.6], [7, 11.5], [-22, 10]]) { const x = X(r), y = Y(e), u = s * .55; g.beginPath(); g.moveTo(x - u, y); g.quadraticCurveTo(x - u * .5, y - u * .6, x, y); g.quadraticCurveTo(x + u * .5, y - u * .6, x + u, y); g.stroke(); }
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t;
+}
+function stoneTex({ w = 512, h = 256, rep = [1, 1] } = {}) {
+  const [c, g] = cv(w, h), R = rng(61); g.fillStyle = '#8a7a86'; g.fillRect(0, 0, w, h);
+  const rows = 4, rh = h / rows;
+  for (let r = 0; r < rows; r++) { let x = r % 2 ? -50 : 0; const sh = [128, 96, 144, 80, 64]; for (let i = 0; x < w; i++) { const bw = sh[(i + r * 2) % 5]; g.fillStyle = shade(['#d8bca8', '#c8a89c', '#e0c8b0', '#bca0a0'][Math.floor(R() * 4)], .95 + R() * .08); g.beginPath(); g.roundRect(x + 3, r * rh + 3, bw - 6, rh - 6, 10); g.fill(); g.strokeStyle = '#6a5566'; g.lineWidth = 3; g.stroke(); x += bw; } }
+  return texOf(c, rep);
+}
+export function sahil(scene) {
+  const g = new THREE.Group(); scene.add(g); const L = new THREE.Group(); scene.add(L);
+  const X = SH.x;
+  const fl = new THREE.Mesh(new THREE.PlaneGeometry(16, 9), painted(tileFloorTex({ a: '#d0a894', b: '#b88e88', line: '#7a5a68', rep: [10, 5.6] }))); fl.rotation.x = -Math.PI / 2; fl.position.set(X, 0, -.2); g.add(fl);
+  const vis = new THREE.Mesh(new THREE.PlaneGeometry(46, 18), vistaMat(sunsetSeaTex(), { yaw: Math.PI, az: 100 * DEG, el: [-12 * DEG, 30 * DEG], gain: 1.05 }));
+  vis.position.set(X, 6, -11); g.add(vis);
+  // arka korkuluk: alçak taş set, direkler, küpeşte
+  box(16, .3, .35, painted(stoneTex({ rep: [8, .5] })), X, .15, -4.6, g);
+  const bar = flat('#4a3a5e');
+  for (let x = X - 7.75; x < X + 8; x += .5) box(.035, .6, .035, bar, x, .6, -4.6, g);
+  box(16, .06, .09, flat('#7a4a52'), X, .93, -4.6, g);
+  // öndeki taş duvar (masa yüksekliğinde) + düz kapak taşı
+  box(5.2, SH.top - .06, .46, painted(stoneTex({ rep: [3, 1] })), X, (SH.top - .06) / 2, -1.08, g);
+  box(5.36, .06, .6, flat('#d2c8c4'), X, SH.top - .03, -1.08, g);
+  // sokak feneri (solda, sönük)
+  const post = new THREE.Mesh(new THREE.CylinderGeometry(.045, .07, 2.9, 12), bar); post.position.set(X - 2.1, 1.45, -3.6); g.add(post);
+  const lan = new THREE.Mesh(new THREE.CylinderGeometry(.16, .1, .32, 8), flat('#f4dca8')); lan.position.set(X - 2.1, 3.05, -3.6); g.add(lan);
+  const cap = new THREE.Mesh(new THREE.CylinderGeometry(.02, .2, .12, 8), bar); cap.position.set(X - 2.1, 3.27, -3.6); g.add(cap);
+  // can simidi (korkulukta, solda)
+  for (let i = 0; i < 8; i++) { const t = new THREE.Mesh(new THREE.TorusGeometry(.22, .06, 10, 8, Math.PI / 4), flat(i % 2 ? '#f4ece0' : '#d8484a')); t.position.set(X - 1.25, .68, -4.48); t.rotation.z = i * Math.PI / 4; g.add(t); }
+  // bank (sağda)
+  const wd = painted(woodTex({ base: '#a8684a', rep: [2, 1] }));
+  for (const z of [-3.5, -3.34, -3.18]) box(1.3, .04, .13, wd, X + 1.9, .46, z, g);
+  for (const y of [.66, .84]) box(1.3, .12, .04, wd, X + 1.9, y, -3.6, g);
+  for (const dx of [-.55, .55]) { box(.05, .46, .4, bar, X + 1.9 + dx, .23, -3.35, g); box(.05, .5, .05, bar, X + 1.9 + dx, .68, -3.64, g); }
+  // ışık: güneş (arkadan, sıcak), gök dolgusu (mor-mavi), önden yumuşak sıcak
+  const key = keySpot('#ffb070', 3.6, [SH.sun.x, SH.sun.y, SH.sun.z + 4], [X, 0, -1.2], 40 * DEG, { penumbra: .6, far: 30 }); L.add(key); L.add(key.target);
+  const hemi = new THREE.HemisphereLight('#d0c0f0', '#b08a90', 2.6); L.add(hemi);
+  const front = new THREE.PointLight('#ffe4d0', 5.5, 0, 1.1); front.position.set(X - .4, 2.6, 2.6); L.add(front);
+  shadows(g);
+  return { g, L, key, hemi, front };
 }
