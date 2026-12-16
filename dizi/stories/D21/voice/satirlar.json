@@ -1,0 +1,23 @@
+{
+ "sesler": {
+  "ic": {"voice": "Vindemiatrix", "fx": "ic", "tempo": 0.97},
+  "ayca": {"voice": "Vindemiatrix", "fx": "oda", "tempo": 1.0},
+  "nihat": {"voice": "Algenib", "fx": "oda", "tempo": 1.0},
+  "selin": {"voice": "Leda", "fx": "oda", "tempo": 1.0}
+ },
+ "satirlar": [
+  {"id": "L01", "kim": "ic", "metin": "Fotoğrafı çeken kimdi? Tezgâha eski bir fotoğraf makinesi koydum.", "ara": 0.4},
+  {"id": "L02", "kim": "ic", "metin": "Sonra alt kat komşumuz Selin'i kahveye çağırdım.", "ara": 0.4},
+  {"id": "L03", "kim": "selin", "metin": "Ay, ne tatlı! Benim de aynısından vardı.", "ara": 0.45},
+  {"id": "L04", "kim": "ic", "metin": "Kimse sormadan söyledi. Tam tahmin ettiğim gibi.", "ara": 0.35},
+  {"id": "L05", "kim": "ayca", "metin": "Bu fotoğrafı da onunla mı çektin?", "ara": 0.6},
+  {"id": "L06", "kim": "selin", "metin": "Derya para verdi. Hatıra için değil, kanıt için.", "ara": 0.45},
+  {"id": "L07", "kim": "ic", "metin": "Demek aşk değildi. Derya, Nihat'a en baştan tuzak kurmuştu.", "ara": 0.4},
+  {"id": "L08", "kim": "selin", "metin": "Sizin alt kata da beni o taşıdı.", "ara": 0.4},
+  {"id": "L09", "kim": "ayca", "metin": "İki yolun var Selin. Ya tanık olursun, ya sanık.", "ara": 0.6},
+  {"id": "L10", "kim": "ic", "metin": "Önce bileziği çıkardı. Sonra yanına bir anahtar koydu.", "ara": 0.4},
+  {"id": "L11", "kim": "selin", "metin": "Derya'nın deposu. Yarın sabah boşaltacak.", "ara": 0.6},
+  {"id": "L12", "kim": "ic", "metin": "Sabahı beklemedim. Gece yarısı o kapının önündeydim.", "ara": 0.45},
+  {"id": "L13", "kim": "ic", "metin": "Ama kapının altından ışık sızıyordu. İçeride kim vardı?", "ara": 0.8}
+ ]
+}
