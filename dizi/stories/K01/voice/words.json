@@ -1,0 +1,581 @@
+{
+ "words": [
+  {
+   "word": "Abim",
+   "start": 0.25,
+   "end": 0.668,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "on",
+   "start": 0.668,
+   "end": 0.877,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "iki",
+   "start": 0.877,
+   "end": 1.19,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "yıl",
+   "start": 1.19,
+   "end": 1.41,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "önce",
+   "start": 1.41,
+   "end": 1.69,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "öldü.",
+   "start": 1.69,
+   "end": 2.35,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "Bu",
+   "start": 2.99,
+   "end": 3.11,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "kayıt,",
+   "start": 3.11,
+   "end": 3.53,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "ölümünden",
+   "start": 3.53,
+   "end": 4.63,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "on",
+   "start": 4.63,
+   "end": 4.85,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "yedi",
+   "start": 4.85,
+   "end": 5.29,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "dakika",
+   "start": 5.29,
+   "end": 5.65,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "sonra",
+   "start": 5.65,
+   "end": 6.11,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "çekilmiş.",
+   "start": 6.11,
+   "end": 6.73,
+   "line": "L01",
+   "kim": "ic"
+  },
+  {
+   "word": "Bugün",
+   "start": 7.462,
+   "end": 7.702,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "annemi",
+   "start": 7.702,
+   "end": 8.302,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "gömdüm.",
+   "start": 8.302,
+   "end": 9.562,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "Gece",
+   "start": 9.642,
+   "end": 10.042,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "on",
+   "start": 10.042,
+   "end": 10.219,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "bir",
+   "start": 10.219,
+   "end": 10.485,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "kırk",
+   "start": 10.485,
+   "end": 10.839,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "birde",
+   "start": 10.839,
+   "end": 11.282,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "telefonum",
+   "start": 11.282,
+   "end": 11.802,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "titredi.",
+   "start": 11.802,
+   "end": 12.362,
+   "line": "L02",
+   "kim": "ic"
+  },
+  {
+   "word": "Adı",
+   "start": 13.748,
+   "end": 14.028,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "bile",
+   "start": 14.028,
+   "end": 14.168,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "olmayan",
+   "start": 14.168,
+   "end": 14.748,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "bir",
+   "start": 14.748,
+   "end": 14.868,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "hesap.",
+   "start": 14.868,
+   "end": 15.308,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "Tek",
+   "start": 15.848,
+   "end": 16.248,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "bir",
+   "start": 16.248,
+   "end": 16.488,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "video.",
+   "start": 16.488,
+   "end": 16.768,
+   "line": "L03",
+   "kim": "ic"
+  },
+  {
+   "word": "Saat",
+   "start": 17.894,
+   "end": 18.294,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "yirmi",
+   "start": 18.294,
+   "end": 18.969,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "üç",
+   "start": 18.969,
+   "end": 19.239,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "elli",
+   "start": 19.239,
+   "end": 19.779,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "sekiz.",
+   "start": 19.779,
+   "end": 20.454,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "Abim",
+   "start": 20.454,
+   "end": 20.974,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "ıslak,",
+   "start": 20.974,
+   "end": 21.494,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "titriyor.",
+   "start": 22.054,
+   "end": 22.594,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "Ve",
+   "start": 23.054,
+   "end": 23.574,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "ıslık",
+   "start": 23.574,
+   "end": 24.014,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "çalıyor.",
+   "start": 24.014,
+   "end": 24.414,
+   "line": "L04",
+   "kim": "ic"
+  },
+  {
+   "word": "Aynı",
+   "start": 26.16,
+   "end": 26.44,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "anda,",
+   "start": 26.44,
+   "end": 26.76,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "kasabada",
+   "start": 26.76,
+   "end": 27.82,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "altı",
+   "start": 27.82,
+   "end": 28.26,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "telefon",
+   "start": 28.26,
+   "end": 28.62,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "daha",
+   "start": 28.62,
+   "end": 28.9,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "titredi.",
+   "start": 28.9,
+   "end": 29.5,
+   "line": "L05",
+   "kim": "ic"
+  },
+  {
+   "word": "Biri",
+   "start": 30.998,
+   "end": 31.336,
+   "line": "L06",
+   "kim": "ic"
+  },
+  {
+   "word": "hariç",
+   "start": 31.336,
+   "end": 31.758,
+   "line": "L06",
+   "kim": "ic"
+  },
+  {
+   "word": "hepsi",
+   "start": 31.758,
+   "end": 32.618,
+   "line": "L06",
+   "kim": "ic"
+  },
+  {
+   "word": "açtı.",
+   "start": 32.618,
+   "end": 32.958,
+   "line": "L06",
+   "kim": "ic"
+  },
+  {
+   "word": "Sonra",
+   "start": 34.892,
+   "end": 35.152,
+   "line": "L07",
+   "kim": "ic"
+  },
+  {
+   "word": "ikinci",
+   "start": 35.152,
+   "end": 35.612,
+   "line": "L07",
+   "kim": "ic"
+  },
+  {
+   "word": "mesaj",
+   "start": 35.612,
+   "end": 36.012,
+   "line": "L07",
+   "kim": "ic"
+  },
+  {
+   "word": "geldi.",
+   "start": 36.012,
+   "end": 36.232,
+   "line": "L07",
+   "kim": "ic"
+  },
+  {
+   "word": "O",
+   "start": 37.243,
+   "end": 37.363,
+   "line": "L08",
+   "kim": "ic"
+  },
+  {
+   "word": "gece",
+   "start": 37.363,
+   "end": 37.563,
+   "line": "L08",
+   "kim": "ic"
+  },
+  {
+   "word": "birinin",
+   "start": 37.563,
+   "end": 38.023,
+   "line": "L08",
+   "kim": "ic"
+  },
+  {
+   "word": "ellerini",
+   "start": 38.023,
+   "end": 38.683,
+   "line": "L08",
+   "kim": "ic"
+  },
+  {
+   "word": "gördüm.",
+   "start": 38.683,
+   "end": 39.243,
+   "line": "L08",
+   "kim": "ic"
+  },
+  {
+   "word": "Yıllarca,",
+   "start": 40.143,
+   "end": 40.963,
+   "line": "L08",
+   "kim": "ic"
+  },
+  {
+   "word": "kendi",
+   "start": 40.963,
+   "end": 41.923,
+   "line": "L08",
+   "kim": "ic"
+  },
+  {
+   "word": "ellerim",
+   "start": 41.923,
+   "end": 42.423,
+   "line": "L08",
+   "kim": "ic"
+  },
+  {
+   "word": "sandım.",
+   "start": 42.423,
+   "end": 42.903,
+   "line": "L08",
+   "kim": "ic"
+  },
+  {
+   "word": "Peki",
+   "start": 43.334,
+   "end": 43.674,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "o",
+   "start": 43.674,
+   "end": 44.014,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "on",
+   "start": 44.014,
+   "end": 44.334,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "yedi",
+   "start": 44.334,
+   "end": 44.881,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "dakika,",
+   "start": 44.881,
+   "end": 45.701,
+   "line": "L09",
+   "kim": "ic"
+  },
+  {
+   "word": "kimindi?",
+   "start": 45.701,
+   "end": 46.658,
+   "line": "L09",
+   "kim": "ic"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "kim": "ic",
+   "start": 0.25,
+   "end": 6.962,
+   "text": "Abim on iki yıl önce öldü. Bu kayıt, ölümünden on yedi dakika sonra çekilmiş."
+  },
+  {
+   "id": "L02",
+   "kim": "ic",
+   "start": 7.462,
+   "end": 12.448,
+   "text": "Bugün annemi gömdüm. Gece on bir kırk birde telefonum titredi."
+  },
+  {
+   "id": "L03",
+   "kim": "ic",
+   "start": 13.748,
+   "end": 16.994,
+   "text": "Adı bile olmayan bir hesap. Tek bir video."
+  },
+  {
+   "id": "L04",
+   "kim": "ic",
+   "start": 17.894,
+   "end": 24.56,
+   "text": "Saat yirmi üç elli sekiz. Abim ıslak, titriyor. Ve ıslık çalıyor."
+  },
+  {
+   "id": "L05",
+   "kim": "ic",
+   "start": 26.16,
+   "end": 29.598,
+   "text": "Aynı anda, kasabada altı telefon daha titredi."
+  },
+  {
+   "id": "L06",
+   "kim": "ic",
+   "start": 30.998,
+   "end": 33.092,
+   "text": "Biri hariç hepsi açtı."
+  },
+  {
+   "id": "L07",
+   "kim": "ic",
+   "start": 34.892,
+   "end": 36.543,
+   "text": "Sonra ikinci mesaj geldi."
+  },
+  {
+   "id": "L08",
+   "kim": "ic",
+   "start": 37.243,
+   "end": 42.934,
+   "text": "O gece birinin ellerini gördüm. Yıllarca, kendi ellerim sandım."
+  },
+  {
+   "id": "L09",
+   "kim": "ic",
+   "start": 43.334,
+   "end": 46.658,
+   "text": "Peki o on yedi dakika, kimindi?"
+  }
+ ],
+ "dur": 47.058
+}
