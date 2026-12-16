@@ -1,0 +1,16 @@
+{
+ "sesler": {
+  "ic": {"voice": "Aoede", "fx": "ic", "tempo": 0.95}
+ },
+ "satirlar": [
+  {"id": "L01", "kim": "ic", "metin": "Abim on iki yıl önce öldü. Bu kayıt, ölümünden on yedi dakika sonra çekilmiş.", "ara": 0.6},
+  {"id": "L02", "kim": "ic", "metin": "Bugün annemi gömdüm. Gece on bir kırk birde telefonum titredi.", "ara": 0.5},
+  {"id": "L03", "kim": "ic", "metin": "Adı bile olmayan bir hesap. Tek bir video.", "ara": 1.3},
+  {"id": "L04", "kim": "ic", "metin": "Saat yirmi üç elli sekiz. Abim ıslak, titriyor. Ve ıslık çalıyor.", "ara": 0.9},
+  {"id": "L05", "kim": "ic", "metin": "Aynı anda, kasabada altı telefon daha titredi.", "ara": 1.6},
+  {"id": "L06", "kim": "ic", "metin": "Biri hariç hepsi açtı.", "ara": 1.4},
+  {"id": "L07", "kim": "ic", "metin": "Sonra ikinci mesaj geldi.", "ara": 1.8},
+  {"id": "L08", "kim": "ic", "metin": "O gece birinin ellerini gördüm. Yıllarca, kendi ellerim sandım.", "ara": 0.7},
+  {"id": "L09", "kim": "ic", "metin": "Peki o on yedi dakika, kimindi?", "ara": 0.4}
+ ]
+}
