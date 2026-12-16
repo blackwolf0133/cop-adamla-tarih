@@ -1,0 +1,23 @@
+{
+ "sesler": {
+  "ic": {"voice": "Vindemiatrix", "fx": "ic", "tempo": 0.97},
+  "ayca": {"voice": "Vindemiatrix", "fx": "oda", "tempo": 1.0},
+  "nihat": {"voice": "Algenib", "fx": "oda", "tempo": 1.0},
+  "derya": {"voice": "Kore", "fx": "oda", "tempo": 0.97}
+ },
+ "satirlar": [
+  {"id": "L01", "kim": "ic", "metin": "Eğilip kepengin altından baktım. Sarı bir kazak. Derya.", "ara": 0.4},
+  {"id": "L02", "kim": "ic", "metin": "Duvarlar benimle doluydu. On beş yıllık fotoğraflarım.", "ara": 0.4},
+  {"id": "L03", "kim": "ic", "metin": "Masada sayfalarca imza. Benim adım, onun eli.", "ara": 0.4},
+  {"id": "L04", "kim": "derya", "metin": "Sabaha hiçbir şey kalmayacak.", "ara": 0.4},
+  {"id": "L05", "kim": "ic", "metin": "Kanıtları yok etmeye gelmişti. Telefonumu uzatıp hepsini çektim.", "ara": 0.4},
+  {"id": "L06", "kim": "ic", "metin": "Sonra açık duran kilidi yerine taktım.", "ara": 0.6},
+  {"id": "L07", "kim": "derya", "metin": "Kim var orada? Ayça, sen misin?", "ara": 0.4},
+  {"id": "L08", "kim": "ayca", "metin": "On beş yıl beni sen izledin. Bu gece sıra bendeydi.", "ara": 0.4},
+  {"id": "L09", "kim": "derya", "metin": "Aç şu kapıyı! Nihat gelir, beni çıkarır!", "ara": 0.4},
+  {"id": "L10", "kim": "ayca", "metin": "Nihat itiraf etti. Selin de tanık. Polis yolda.", "ara": 0.5},
+  {"id": "L11", "kim": "ic", "metin": "Hep sakin olan Derya, ilk kez bağırıyordu.", "ara": 0.4},
+  {"id": "L12", "kim": "ic", "metin": "Koridora mavi ışıklar doldu. Kepenk açıldı. Oyun bitti.", "ara": 0.5},
+  {"id": "L13", "kim": "ic", "metin": "Geriye tek bir kişi kalmıştı. Ona son sözüm ne olacaktı?", "ara": 0.8}
+ ]
+}

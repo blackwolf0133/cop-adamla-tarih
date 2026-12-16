@@ -4,6 +4,9 @@ Kanal: @cizgidendizi.tr (Instagram, eski @copadamlatarih). Her akşam **20.00**'
 İlham: sabit karakterli, duygusal, bölüm bölüm ilerleyen dikey çizgi diziler (örnek hesaplar @cizgihayat.tr, @ciraktanpatrona —
 yalnızca yapı dersi; hikâye, karakter, metin ASLA kopyalanmaz). Görsel motor: yumurta-stili (MIT, dizi/engine).
 
+> **DİZİ BİTTİ (16 Aralık 2026, kullanıcı isteği):** "Çapkın Nihat" D23 "Son Sayfa" ile final yaptı. D24 yazılmaz. Yeni dizinin senaryosunu kullanıcı verecek;
+> üretim, set ve kadraj kuralları yeni dizi için de geçerlidir.
+
 ## Hikâye
 Ayça (34) ile Nihat (38) on iki yıllık evli. Ayça kocasının onu aldattığını D10'da kesin anlar; bundan sonrası "ne yapacak?" hikâyesidir (aşağıdaki tempo kurallarına bak).
 Nihat gerçekten çapkın ama ustaca yalan söyler. Her bölüm "acaba mı?" duygusuyla, bir sonrakini bekletecek bir merakla biter.

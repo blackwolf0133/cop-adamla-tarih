@@ -1,4 +1,4 @@
-// ev.js — Ayça ile Nihat'ın evi: bölümlerin ortak setleri (yatak odası, antre, salon penceresi, merdiven, sahil kafe, asansör, otopark, mutfak, kafe içi, atölye, sahil, depo).
+// ev.js — Ayça ile Nihat'ın evi: bölümlerin ortak setleri (yatak odası, antre, salon penceresi, merdiven, sahil kafe, asansör, otopark, mutfak, kafe içi, atölye, sahil, depo, depo içi).
 // Kurallar (yumurta-stili): her sette görünen BİR ana ışık, sıcak-soğuk karşıtlığı, gerçek gölgeler, büyük duvarlarda desen,
 // hiçbir yüzey başka bir yüzeyle aynı düzlemde değil (titreme), saf siyah yok.
 import * as THREE from 'three';
@@ -1219,4 +1219,55 @@ export function depo(scene) {
   const api = { g, L, key, lock, feet, halo, setLight(k) { inM.color.setRGB(.12 + 1.35 * k, .09 + .82 * k, .12 + .26 * k); spM.opacity = .42 * k; warm.intensity = 1.0 * k; } };
   api.setLight(1);
   return api;
+}
+
+// ---------------------------------------------------------------- DEPO 12'NİN İÇİ (x ≈ 1200), gece, D22 "Depo 12"
+// Derya'nın gizli deposu; kamera önden (+z) bakar. Arka duvarda mantar pano: Ayça'nın on beş yıllık fotoğrafları, kırmızı ipler.
+// Önde masa (üstü y = DI.top): imza denemeleri (api.sheets) ve çöp torbası (sağda). Derya masanın ARKASINDA durur.
+// ANA IŞIK: masanın üstünde sarkan çıplak sıcak ampul (görünür); soğuk karşıt: soldan koridorun mavi ışığı.
+export const DI = { x: 1200, top: .86, derya: V(1200.12, 0, -1.72), sheet: V(1199.86, .866, -1.0), bag: V(1200.66, .86, -1.08), lamp: V(1199.8, 2.12, -1.35) };
+function panoTex() {
+  const [c, g] = cv(1800, 1000), R = rng(77); g.fillStyle = '#b88a5c'; g.fillRect(0, 0, 1800, 1000);
+  for (let i = 0; i < 1500; i++) { g.fillStyle = R() < .5 ? '#a67a4e' : '#c89a6c'; g.fillRect(R() * 1800, R() * 1000, 8, 5); }
+  const ink = '#2a1a2c', P = [];
+  const foto = (x, y, w, h, bg, cloth, yil, rot) => { g.save(); g.translate(x, y); g.rotate(rot); g.fillStyle = 'rgba(60,30,30,.35)'; g.fillRect(-w / 2 + 8, -h / 2 + 10, w, h); g.fillStyle = '#f8f2e8'; g.fillRect(-w / 2, -h / 2, w, h); g.strokeStyle = ink; g.lineWidth = 4; g.strokeRect(-w / 2, -h / 2, w, h);
+    g.save(); g.beginPath(); g.rect(-w / 2 + 14, -h / 2 + 14, w - 28, h - 62); g.clip(); g.fillStyle = bg; g.fillRect(-w / 2, -h / 2, w, h);
+    const r = w * .23; g.fillStyle = '#4a2a1e'; g.beginPath(); g.ellipse(0, -8, r * 1.28, r * 1.35, 0, 0, 6.29); g.fill(); g.fillRect(-r * 1.2, -8, r * 2.4, h * .3);
+    g.fillStyle = cloth; g.lineWidth = 5; g.beginPath(); g.roundRect(-r * .8, r * .7, r * 1.6, h, 24); g.fill(); g.stroke();
+    g.fillStyle = '#fff'; g.beginPath(); g.ellipse(0, 0, r, r * .93, 0, 0, 6.29); g.fill(); g.stroke(); g.fillStyle = ink; for (const s of [-1, 1]) { g.beginPath(); g.arc(s * r * .32, -r * .05, r * .13, 0, Math.PI); g.fill(); } g.lineWidth = 4; g.beginPath(); g.arc(0, r * .28, r * .24, .3, Math.PI - .3); g.stroke(); g.restore();
+    g.fillStyle = '#b8323a'; g.textAlign = 'center'; g.font = '800 34px Poppins, sans-serif'; g.fillText(yil, 0, h / 2 - 14); g.fillStyle = '#e8394a'; g.beginPath(); g.arc(0, -h / 2 + 6, 11, 0, 6.29); g.fill(); g.stroke(); g.restore(); P.push([x, y - h / 2 + 8]); };
+  const bg = ['#8ac0e0', '#f0c88a', '#c8a0d8', '#a0d0a0', '#f0a898'], cl = ['#4f8a78', '#d6c2e6', '#c86a7a', '#5a7ac0', '#e0a050'];
+  let k = 0; for (const [y, xs] of [[250, [180, 480, 790, 1090, 1370, 1640]], [690, [260, 590, 900, 1210, 1540]]]) for (const x of xs) { foto(x, y, 230, 300, bg[k % 5], cl[(k * 2) % 5], String(2012 + k + (k > 5 ? 2 : 0)), (R() - .5) * .16); k++; }
+  g.strokeStyle = '#d8303a'; g.lineWidth = 5; g.beginPath(); [0, 6, 1, 7, 2, 8, 3, 9, 4, 10, 5].forEach((i, n) => n ? g.lineTo(...P[i]) : g.moveTo(...P[i])); g.stroke();
+  return texOf(c);
+}
+function imzaTex(seed = 1) {
+  const [c, g] = cv(420, 560), R = rng(seed); g.fillStyle = '#f8f4ec'; g.fillRect(0, 0, 420, 560); g.lineCap = 'round'; g.lineJoin = 'round';
+  for (let r = 0; r < 6; r++) { const y = 62 + r * 84, j = () => (R() - .5) * 10; g.strokeStyle = '#2a3a8a'; g.lineWidth = 6; g.beginPath(); g.moveTo(60 + j(), y + 24); g.bezierCurveTo(90, y - 60 + j(), 112, y - 46, 116 + j(), y + 26); g.moveTo(74, y + 4); g.lineTo(122, y); g.moveTo(140, y - 4); g.quadraticCurveTo(152, y + 34 + j(), 172, y); g.quadraticCurveTo(166, y + 60, 146, y + 44); g.moveTo(206, y - 2); g.quadraticCurveTo(180, y + 10, 206, y + 24); g.quadraticCurveTo(232, y - 20, 246, y + 10); g.quadraticCurveTo(270, y + 40, 360 + j(), y + j()); g.stroke();
+    if (r < 5) { g.strokeStyle = '#d8394a'; g.lineWidth = 7; g.beginPath(); g.moveTo(374, y - 14); g.lineTo(402, y + 18); g.moveTo(402, y - 14); g.lineTo(374, y + 18); g.stroke(); } else { g.strokeStyle = '#3a9a5a'; g.lineWidth = 9; g.beginPath(); g.moveTo(368, y + 4); g.lineTo(382, y + 20); g.lineTo(408, y - 18); g.stroke(); } }
+  return texOf(c);
+}
+export function depoIc(scene) {
+  const g = new THREE.Group(); scene.add(g); const L = new THREE.Group(); scene.add(L); const X = DI.x, BZ = -2.6;
+  const fl = new THREE.Mesh(new THREE.PlaneGeometry(6, 6), painted(tileFloorTex({ a: '#7a6a78', b: '#70606e', line: '#4a3a50', rep: [4, 4] }))); fl.rotation.x = -Math.PI / 2; fl.position.set(X, 0, 0); g.add(fl);
+  plane(6, 3, painted(wallpaperTex({ base: '#6a5a82', motif: '#7a6a94', line: '#4a3c60', rep: [4, 2], seed: 14 })), X, 1.5, BZ, 0, g);
+  const cl = new THREE.Mesh(new THREE.PlaneGeometry(6, 6), flat('#4a3e5e')); cl.rotation.x = Math.PI / 2; cl.position.set(X, 2.9, 0); g.add(cl);
+  box(3.0, 1.72, .05, flat('#7a4a32'), X, 1.72, BZ + .04, g); plane(2.88, 1.6, new THREE.MeshLambertMaterial({ map: panoTex(), emissive: '#2a2024' }), X, 1.72, BZ + .07, 0, g);
+  // kartonlar
+  const kt = flat('#c8986a'), bant = flat('#a87648');
+  for (const [x, y, z, s] of [[-1.35, 0, -2.0, .62], [-1.4, .5, -2.05, .5], [1.4, 0, -2.05, .6], [1.36, .48, -2.1, .48]]) { box(s, s * .8, s * .8, kt, X + x, y + s * .4, z, g); box(s * .16, s * .81, s * .81, bant, X + x, y + s * .4, z, g); }
+  // masa
+  box(2.3, .06, .78, painted(woodTex({ base: '#a8764e', rep: [2, 1] })), X, DI.top - .03, -1.0, g); box(2.16, .12, .68, flat('#6a4636'), X, DI.top - .12, -1.0, g);
+  for (const dx of [-1.03, 1.03]) for (const z of [-1.3, -.7]) box(.07, DI.top - .1, .07, flat('#6a4636'), X + dx, (DI.top - .1) / 2, z, g);
+  const sheets = []; [[0, 0, .08], [-.27, .03, -.16], [.25, -.07, -.1]].forEach(([dx, dz, r], i) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(.21, .28), new THREE.MeshBasicMaterial({ map: imzaTex(i + 3), color: HDR(.92, .86, .8) })); m.rotation.order = 'YXZ'; m.rotation.set(-Math.PI / 2, r, 0); m.position.set(DI.sheet.x + dx, DI.sheet.y + i * .0015, DI.sheet.z + dz); g.add(m); sheets.push(m); });
+  // çöp torbası (masanın üstünde, ağzı açık)
+  { const b = new THREE.Mesh(new THREE.SphereGeometry(.2, 18, 12), flat('#4a4a72')); b.scale.set(1, .95, .8); b.position.set(DI.bag.x, DI.top + .17, DI.bag.z); g.add(b); const n = new THREE.Mesh(new THREE.CylinderGeometry(.17, .1, .12, 18, 1, true), flat('#5c5c88', { side: THREE.DoubleSide })); n.position.set(DI.bag.x, DI.top + .38, DI.bag.z); g.add(n); }
+  // çıplak ampul (ANA IŞIK)
+  const P = DI.lamp; { const co = new THREE.Mesh(new THREE.CylinderGeometry(.006, .006, .74, 6), flat('#2a2632')); co.position.set(P.x, P.y + .43, P.z); g.add(co); const so = new THREE.Mesh(new THREE.CylinderGeometry(.028, .028, .07, 12), flat('#8a7a5a')); so.position.set(P.x, P.y + .07, P.z); g.add(so); }
+  const bulb = new THREE.Mesh(new THREE.SphereGeometry(.055, 16, 12), new THREE.MeshBasicMaterial({ color: HDR(2.3, 1.7, .9) })); bulb.position.copy(P); bulb.layers.set(1); bulb.userData.noShadow = true; g.add(bulb); glow(g, [P.x, P.y, P.z], '#ffc070', 1.0, .55);
+  const key = keySpot('#ffc890', 4.4, [P.x, P.y + .25, P.z + .5], [X, .9, -2.1], 74 * DEG, { penumbra: .8 }); L.add(key); L.add(key.target);
+  const cool = new THREE.PointLight('#7a94ff', 1.8, 0, 1.3); cool.position.set(X - 2.2, 1.2, .8); L.add(cool);
+  const hemi = new THREE.HemisphereLight('#a0a0e0', '#5a4048', 1.3); L.add(hemi);
+  const front = new THREE.PointLight('#ffd8b0', 1.8, 0, 1.4); front.position.set(X, 1.9, 1.2); L.add(front);
+  shadows(g); return { g, L, key, sheets };
 }

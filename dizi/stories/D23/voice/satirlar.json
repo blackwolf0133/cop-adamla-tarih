@@ -1,0 +1,24 @@
+{
+ "sesler": {
+  "ic": {"voice": "Vindemiatrix", "fx": "ic", "tempo": 0.97},
+  "ayca": {"voice": "Vindemiatrix", "fx": "oda", "tempo": 1.0},
+  "nihat": {"voice": "Algenib", "fx": "oda", "tempo": 1.0},
+  "derya": {"voice": "Kore", "fx": "oda", "tempo": 0.97}
+ },
+ "satirlar": [
+  {"id": "L01", "kim": "ic", "metin": "Nihat'a son sözüm iki kelimeydi. Ama önce mahkeme vardı.", "ara": 0.4},
+  {"id": "L02", "kim": "ic", "metin": "Selin tanıklık etti. Kaan kayıtları verdi. Derya tutuklandı.", "ara": 0.4},
+  {"id": "L03", "kim": "ic", "metin": "Sahte ipotek iptal oldu. Aynı gün boşandık.", "ara": 0.5},
+  {"id": "L04", "kim": "ic", "metin": "Bir ay sonra atölyede boş yer kalmamıştı.", "ara": 0.4},
+  {"id": "L05", "kim": "ic", "metin": "Bir akşam kapı çaldı. Bu kez açtım.", "ara": 0.5},
+  {"id": "L06", "kim": "nihat", "metin": "Ayça... Her şeyimi kaybettim. Bir şans daha ver.", "ara": 0.4},
+  {"id": "L07", "kim": "ic", "metin": "Eskiden kalbim hızlanırdı. Şimdi aklım fırındaki kekteydi.", "ara": 0.4},
+  {"id": "L08", "kim": "nihat", "metin": "Ben değiştim. Artık tatlı bile yiyorum.", "ara": 0.4},
+  {"id": "L09", "kim": "ayca", "metin": "Öyle mi? O zaman bu senin.", "ara": 0.4},
+  {"id": "L10", "kim": "ic", "metin": "Bir dilim tiramisu. Tek kişilik. Paket.", "ara": 0.5},
+  {"id": "L11", "kim": "ayca", "metin": "Afiyet olsun.", "ara": 0.6},
+  {"id": "L12", "kim": "ic", "metin": "Kapıyı arkasından ben kapattım.", "ara": 0.6},
+  {"id": "L13", "kim": "ic", "metin": "Gece iki on dört. Telefonum titredi. Bakmadım.", "ara": 0.5},
+  {"id": "L14", "kim": "ic", "metin": "On iki yıldır ilk kez bu kadar güzel uyudum.", "ara": 0.8}
+ ]
+}
